@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="EngFlow 2.0 — Aprende inglés pensando y hablando desde el día uno. Funciona sin conexión." />
+  <meta name="description" content="EngFlow — Aprende inglés leyendo historias, escuchando cada lectura y dominando nuevo vocabulario." />
   <meta name="theme-color" content="#0F9D58" />
   <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="src/assets/icons/icon-192.png" />
   <link rel="apple-touch-icon" href="src/assets/icons/apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="EngFlow" />
-  <title>EngFlow – Aprende Inglés</title>
+  <title>EngFlow – Reading &amp; Listening Studio</title>
   <link rel="stylesheet" href="src/css/styles.css" />
 </head>
 <body>
@@ -23,14 +24,14 @@
         <span class="brand__logo" aria-hidden="true">E</span>
         <div>
           <div class="brand__name">EngFlow</div>
-          <div class="brand__tag">Studio 2.0</div>
+          <div class="brand__tag">Reading Studio</div>
         </div>
       </div>
-      <nav class="nav nav--side">
-        <a href="#/home" class="nav__item" data-route="home"><span class="nav__icon">🎯</span><span data-i18n="nav.today">Hoy</span></a>
-        <a href="#/practice" class="nav__item" data-route="practice"><span class="nav__icon">🎙️</span><span data-i18n="nav.practice">Practicar</span></a>
-        <a href="#/notebook" class="nav__item" data-route="notebook"><span class="nav__icon">📓</span><span data-i18n="nav.notebook">Cuaderno</span></a>
-        <a href="#/profile" class="nav__item" data-route="profile"><span class="nav__icon">👤</span><span data-i18n="nav.profile">Perfil</span></a>
+      <nav class="nav nav--side" aria-label="Menú principal">
+        <a href="#/home" class="nav__item" data-route="home"><span class="nav__icon" aria-hidden="true">🎯</span><span data-i18n="nav.home">Hoy</span></a>
+        <a href="#/library" class="nav__item" data-route="library"><span class="nav__icon" aria-hidden="true">📚</span><span data-i18n="nav.library">Biblioteca</span></a>
+        <a href="#/vocab" class="nav__item" data-route="vocab"><span class="nav__icon" aria-hidden="true">🗂️</span><span data-i18n="nav.vocab">Vocabulario</span></a>
+        <a href="#/profile" class="nav__item" data-route="profile"><span class="nav__icon" aria-hidden="true">👤</span><span data-i18n="nav.profile">Perfil</span></a>
       </nav>
     </aside>
 
@@ -40,10 +41,10 @@
 
     <!-- Mobile frosted-glass bottom navigation -->
     <nav class="nav nav--bottom" aria-label="Navegación inferior">
-      <a href="#/home" class="nav__item" data-route="home"><span class="nav__icon">🎯</span><span data-i18n="nav.today">Hoy</span></a>
-      <a href="#/practice" class="nav__item" data-route="practice"><span class="nav__icon">🎙️</span><span data-i18n="nav.practice">Practicar</span></a>
-      <a href="#/notebook" class="nav__item" data-route="notebook"><span class="nav__icon">📓</span><span data-i18n="nav.notebook">Cuaderno</span></a>
-      <a href="#/profile" class="nav__item" data-route="profile"><span class="nav__icon">👤</span><span data-i18n="nav.profile">Perfil</span></a>
+      <a href="#/home" class="nav__item" data-route="home"><span class="nav__icon" aria-hidden="true">🎯</span><span data-i18n="nav.home">Hoy</span></a>
+      <a href="#/library" class="nav__item" data-route="library"><span class="nav__icon" aria-hidden="true">📚</span><span data-i18n="nav.library">Biblioteca</span></a>
+      <a href="#/vocab" class="nav__item" data-route="vocab"><span class="nav__icon" aria-hidden="true">🗂️</span><span data-i18n="nav.vocab">Vocabulario</span></a>
+      <a href="#/profile" class="nav__item" data-route="profile"><span class="nav__icon" aria-hidden="true">👤</span><span data-i18n="nav.profile">Perfil</span></a>
     </nav>
   </div>
 
@@ -56,8 +57,8 @@
   <!-- Install prompt banner -->
   <div id="install-banner" class="install-banner" hidden>
     <span data-i18n="install.text">Instala EngFlow en tu dispositivo</span>
-    <button id="install-btn" class="btn btn--small" data-i18n="install.button">Instalar</button>
-    <button id="install-dismiss" class="btn btn--ghost btn--small" aria-label="Cerrar">✕</button>
+    <button id="install-btn" type="button" class="btn btn--small" data-i18n="install.button">Instalar</button>
+    <button id="install-dismiss" type="button" class="btn btn--ghost btn--small" aria-label="Cerrar">✕</button>
   </div>
 
   <script type="module" src="src/js/app.js"></script>

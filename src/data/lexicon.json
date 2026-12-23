@@ -1,0 +1,7112 @@
+[
+  {
+    "en": "Hello",
+    "es": "Hola",
+    "level": "A1"
+  },
+  {
+    "en": "Goodbye",
+    "es": "Adiós",
+    "level": "A1"
+  },
+  {
+    "en": "Good morning",
+    "es": "Buenos días",
+    "level": "A1"
+  },
+  {
+    "en": "Good afternoon",
+    "es": "Buenas tardes",
+    "level": "A1"
+  },
+  {
+    "en": "Good night",
+    "es": "Buenas noches",
+    "level": "A1"
+  },
+  {
+    "en": "Please",
+    "es": "Por favor",
+    "level": "A1"
+  },
+  {
+    "en": "Thank you",
+    "es": "Gracias",
+    "level": "A1"
+  },
+  {
+    "en": "You're welcome",
+    "es": "De nada",
+    "level": "A1"
+  },
+  {
+    "en": "Excuse me",
+    "es": "Disculpe",
+    "level": "A1"
+  },
+  {
+    "en": "Sorry",
+    "es": "Lo siento",
+    "level": "A1"
+  },
+  {
+    "en": "Yes",
+    "es": "Sí",
+    "level": "A1"
+  },
+  {
+    "en": "No",
+    "es": "No",
+    "level": "A1"
+  },
+  {
+    "en": "I",
+    "es": "Yo",
+    "level": "A1"
+  },
+  {
+    "en": "You",
+    "es": "Tú / Usted",
+    "level": "A1"
+  },
+  {
+    "en": "He",
+    "es": "Él",
+    "level": "A1"
+  },
+  {
+    "en": "She",
+    "es": "Ella",
+    "level": "A1"
+  },
+  {
+    "en": "It",
+    "es": "Ello (cosa/animal)",
+    "level": "A1"
+  },
+  {
+    "en": "We",
+    "es": "Nosotros",
+    "level": "A1"
+  },
+  {
+    "en": "They",
+    "es": "Ellos",
+    "level": "A1"
+  },
+  {
+    "en": "My",
+    "es": "Mi",
+    "level": "A1"
+  },
+  {
+    "en": "Your",
+    "es": "Tu",
+    "level": "A1"
+  },
+  {
+    "en": "His",
+    "es": "Su (de él)",
+    "level": "A1"
+  },
+  {
+    "en": "Her",
+    "es": "Su (de ella)",
+    "level": "A1"
+  },
+  {
+    "en": "Our",
+    "es": "Nuestro",
+    "level": "A1"
+  },
+  {
+    "en": "Red",
+    "es": "Rojo",
+    "level": "A1"
+  },
+  {
+    "en": "Blue",
+    "es": "Azul",
+    "level": "A1"
+  },
+  {
+    "en": "Green",
+    "es": "Verde",
+    "level": "A1"
+  },
+  {
+    "en": "Yellow",
+    "es": "Amarillo",
+    "level": "A1"
+  },
+  {
+    "en": "Black",
+    "es": "Negro",
+    "level": "A1"
+  },
+  {
+    "en": "White",
+    "es": "Blanco",
+    "level": "A1"
+  },
+  {
+    "en": "Orange",
+    "es": "Naranja",
+    "level": "A1"
+  },
+  {
+    "en": "Purple",
+    "es": "Morado",
+    "level": "A1"
+  },
+  {
+    "en": "Pink",
+    "es": "Rosa",
+    "level": "A1"
+  },
+  {
+    "en": "Brown",
+    "es": "Marrón",
+    "level": "A1"
+  },
+  {
+    "en": "Gray",
+    "es": "Gris",
+    "level": "A1"
+  },
+  {
+    "en": "One",
+    "es": "Uno",
+    "level": "A1"
+  },
+  {
+    "en": "Two",
+    "es": "Dos",
+    "level": "A1"
+  },
+  {
+    "en": "Three",
+    "es": "Tres",
+    "level": "A1"
+  },
+  {
+    "en": "Four",
+    "es": "Cuatro",
+    "level": "A1"
+  },
+  {
+    "en": "Five",
+    "es": "Cinco",
+    "level": "A1"
+  },
+  {
+    "en": "Six",
+    "es": "Seis",
+    "level": "A1"
+  },
+  {
+    "en": "Seven",
+    "es": "Siete",
+    "level": "A1"
+  },
+  {
+    "en": "Eight",
+    "es": "Ocho",
+    "level": "A1"
+  },
+  {
+    "en": "Nine",
+    "es": "Nueve",
+    "level": "A1"
+  },
+  {
+    "en": "Ten",
+    "es": "Diez",
+    "level": "A1"
+  },
+  {
+    "en": "Twenty",
+    "es": "Veinte",
+    "level": "A1"
+  },
+  {
+    "en": "Hundred",
+    "es": "Cien",
+    "level": "A1"
+  },
+  {
+    "en": "Mother",
+    "es": "Madre",
+    "level": "A1"
+  },
+  {
+    "en": "Father",
+    "es": "Padre",
+    "level": "A1"
+  },
+  {
+    "en": "Brother",
+    "es": "Hermano",
+    "level": "A1"
+  },
+  {
+    "en": "Sister",
+    "es": "Hermana",
+    "level": "A1"
+  },
+  {
+    "en": "Son",
+    "es": "Hijo",
+    "level": "A1"
+  },
+  {
+    "en": "Daughter",
+    "es": "Hija",
+    "level": "A1"
+  },
+  {
+    "en": "Grandmother",
+    "es": "Abuela",
+    "level": "A1"
+  },
+  {
+    "en": "Grandfather",
+    "es": "Abuelo",
+    "level": "A1"
+  },
+  {
+    "en": "Husband",
+    "es": "Esposo",
+    "level": "A1"
+  },
+  {
+    "en": "Wife",
+    "es": "Esposa",
+    "level": "A1"
+  },
+  {
+    "en": "Child",
+    "es": "Niño/a",
+    "level": "A1"
+  },
+  {
+    "en": "Family",
+    "es": "Familia",
+    "level": "A1"
+  },
+  {
+    "en": "To be",
+    "es": "Ser / Estar",
+    "level": "A1"
+  },
+  {
+    "en": "To have",
+    "es": "Tener",
+    "level": "A1"
+  },
+  {
+    "en": "To do",
+    "es": "Hacer",
+    "level": "A1"
+  },
+  {
+    "en": "To go",
+    "es": "Ir",
+    "level": "A1"
+  },
+  {
+    "en": "To eat",
+    "es": "Comer",
+    "level": "A1"
+  },
+  {
+    "en": "To drink",
+    "es": "Beber",
+    "level": "A1"
+  },
+  {
+    "en": "To want",
+    "es": "Querer",
+    "level": "A1"
+  },
+  {
+    "en": "To like",
+    "es": "Gustar",
+    "level": "A1"
+  },
+  {
+    "en": "To live",
+    "es": "Vivir",
+    "level": "A1"
+  },
+  {
+    "en": "To speak",
+    "es": "Hablar",
+    "level": "A1"
+  },
+  {
+    "en": "To work",
+    "es": "Trabajar",
+    "level": "A1"
+  },
+  {
+    "en": "To see",
+    "es": "Ver",
+    "level": "A1"
+  },
+  {
+    "en": "House",
+    "es": "Casa",
+    "level": "A1"
+  },
+  {
+    "en": "Door",
+    "es": "Puerta",
+    "level": "A1"
+  },
+  {
+    "en": "Table",
+    "es": "Mesa",
+    "level": "A1"
+  },
+  {
+    "en": "Chair",
+    "es": "Silla",
+    "level": "A1"
+  },
+  {
+    "en": "Bed",
+    "es": "Cama",
+    "level": "A1"
+  },
+  {
+    "en": "Phone",
+    "es": "Teléfono",
+    "level": "A1"
+  },
+  {
+    "en": "Book",
+    "es": "Libro",
+    "level": "A1"
+  },
+  {
+    "en": "Car",
+    "es": "Coche",
+    "level": "A1"
+  },
+  {
+    "en": "Key",
+    "es": "Llave",
+    "level": "A1"
+  },
+  {
+    "en": "Money",
+    "es": "Dinero",
+    "level": "A1"
+  },
+  {
+    "en": "Water",
+    "es": "Agua",
+    "level": "A1"
+  },
+  {
+    "en": "Window",
+    "es": "Ventana",
+    "level": "A1"
+  },
+  {
+    "en": "Monday",
+    "es": "Lunes",
+    "level": "A1"
+  },
+  {
+    "en": "Tuesday",
+    "es": "Martes",
+    "level": "A1"
+  },
+  {
+    "en": "Wednesday",
+    "es": "Miércoles",
+    "level": "A1"
+  },
+  {
+    "en": "Thursday",
+    "es": "Jueves",
+    "level": "A1"
+  },
+  {
+    "en": "Friday",
+    "es": "Viernes",
+    "level": "A1"
+  },
+  {
+    "en": "Saturday",
+    "es": "Sábado",
+    "level": "A1"
+  },
+  {
+    "en": "Sunday",
+    "es": "Domingo",
+    "level": "A1"
+  },
+  {
+    "en": "Today",
+    "es": "Hoy",
+    "level": "A1"
+  },
+  {
+    "en": "Tomorrow",
+    "es": "Mañana",
+    "level": "A1"
+  },
+  {
+    "en": "Yesterday",
+    "es": "Ayer",
+    "level": "A1"
+  },
+  {
+    "en": "Week",
+    "es": "Semana",
+    "level": "A1"
+  },
+  {
+    "en": "Hour",
+    "es": "Hora",
+    "level": "A1"
+  },
+  {
+    "en": "School",
+    "es": "Escuela",
+    "level": "A1"
+  },
+  {
+    "en": "Store",
+    "es": "Tienda",
+    "level": "A1"
+  },
+  {
+    "en": "City",
+    "es": "Ciudad",
+    "level": "A1"
+  },
+  {
+    "en": "Street",
+    "es": "Calle",
+    "level": "A1"
+  },
+  {
+    "en": "Park",
+    "es": "Parque",
+    "level": "A1"
+  },
+  {
+    "en": "Here",
+    "es": "Aquí",
+    "level": "A1"
+  },
+  {
+    "en": "There",
+    "es": "Allí",
+    "level": "A1"
+  },
+  {
+    "en": "In",
+    "es": "En (dentro)",
+    "level": "A1"
+  },
+  {
+    "en": "On",
+    "es": "Sobre",
+    "level": "A1"
+  },
+  {
+    "en": "Under",
+    "es": "Debajo",
+    "level": "A1"
+  },
+  {
+    "en": "Next to",
+    "es": "Al lado de",
+    "level": "A1"
+  },
+  {
+    "en": "Near",
+    "es": "Cerca",
+    "level": "A1"
+  },
+  {
+    "en": "Bread",
+    "es": "Pan",
+    "level": "A1"
+  },
+  {
+    "en": "Milk",
+    "es": "Leche",
+    "level": "A1"
+  },
+  {
+    "en": "Egg",
+    "es": "Huevo",
+    "level": "A1"
+  },
+  {
+    "en": "Apple",
+    "es": "Manzana",
+    "level": "A1"
+  },
+  {
+    "en": "Rice",
+    "es": "Arroz",
+    "level": "A1"
+  },
+  {
+    "en": "Chicken",
+    "es": "Pollo",
+    "level": "A1"
+  },
+  {
+    "en": "Coffee",
+    "es": "Café",
+    "level": "A1"
+  },
+  {
+    "en": "Tea",
+    "es": "Té",
+    "level": "A1"
+  },
+  {
+    "en": "Fruit",
+    "es": "Fruta",
+    "level": "A1"
+  },
+  {
+    "en": "Sugar",
+    "es": "Azúcar",
+    "level": "A1"
+  },
+  {
+    "en": "Salt",
+    "es": "Sal",
+    "level": "A1"
+  },
+  {
+    "en": "Food",
+    "es": "Comida",
+    "level": "A1"
+  },
+  {
+    "en": "Head",
+    "es": "Cabeza",
+    "level": "A1"
+  },
+  {
+    "en": "Hair",
+    "es": "Cabello",
+    "level": "A1"
+  },
+  {
+    "en": "Eye",
+    "es": "Ojo",
+    "level": "A1"
+  },
+  {
+    "en": "Nose",
+    "es": "Nariz",
+    "level": "A1"
+  },
+  {
+    "en": "Mouth",
+    "es": "Boca",
+    "level": "A1"
+  },
+  {
+    "en": "Ear",
+    "es": "Oreja",
+    "level": "A1"
+  },
+  {
+    "en": "Hand",
+    "es": "Mano",
+    "level": "A1"
+  },
+  {
+    "en": "Arm",
+    "es": "Brazo",
+    "level": "A1"
+  },
+  {
+    "en": "Leg",
+    "es": "Pierna",
+    "level": "A1"
+  },
+  {
+    "en": "Foot",
+    "es": "Pie",
+    "level": "A1"
+  },
+  {
+    "en": "Heart",
+    "es": "Corazón",
+    "level": "A1"
+  },
+  {
+    "en": "Face",
+    "es": "Cara",
+    "level": "A1"
+  },
+  {
+    "en": "Shirt",
+    "es": "Camisa",
+    "level": "A1"
+  },
+  {
+    "en": "Pants",
+    "es": "Pantalones",
+    "level": "A1"
+  },
+  {
+    "en": "Dress",
+    "es": "Vestido",
+    "level": "A1"
+  },
+  {
+    "en": "Shoes",
+    "es": "Zapatos",
+    "level": "A1"
+  },
+  {
+    "en": "Hat",
+    "es": "Sombrero",
+    "level": "A1"
+  },
+  {
+    "en": "Jacket",
+    "es": "Chaqueta",
+    "level": "A1"
+  },
+  {
+    "en": "Socks",
+    "es": "Calcetines",
+    "level": "A1"
+  },
+  {
+    "en": "Skirt",
+    "es": "Falda",
+    "level": "A1"
+  },
+  {
+    "en": "Coat",
+    "es": "Abrigo",
+    "level": "A1"
+  },
+  {
+    "en": "Glasses",
+    "es": "Gafas",
+    "level": "A1"
+  },
+  {
+    "en": "Watch",
+    "es": "Reloj",
+    "level": "A1"
+  },
+  {
+    "en": "Bag",
+    "es": "Bolsa",
+    "level": "A1"
+  },
+  {
+    "en": "Dog",
+    "es": "Perro",
+    "level": "A1"
+  },
+  {
+    "en": "Cat",
+    "es": "Gato",
+    "level": "A1"
+  },
+  {
+    "en": "Bird",
+    "es": "Pájaro",
+    "level": "A1"
+  },
+  {
+    "en": "Fish",
+    "es": "Pez",
+    "level": "A1"
+  },
+  {
+    "en": "Horse",
+    "es": "Caballo",
+    "level": "A1"
+  },
+  {
+    "en": "Cow",
+    "es": "Vaca",
+    "level": "A1"
+  },
+  {
+    "en": "Pig",
+    "es": "Cerdo",
+    "level": "A1"
+  },
+  {
+    "en": "Rabbit",
+    "es": "Conejo",
+    "level": "A1"
+  },
+  {
+    "en": "Mouse",
+    "es": "Ratón",
+    "level": "A1"
+  },
+  {
+    "en": "Lion",
+    "es": "León",
+    "level": "A1"
+  },
+  {
+    "en": "Bear",
+    "es": "Oso",
+    "level": "A1"
+  },
+  {
+    "en": "Sun",
+    "es": "Sol",
+    "level": "A1"
+  },
+  {
+    "en": "Rain",
+    "es": "Lluvia",
+    "level": "A1"
+  },
+  {
+    "en": "Snow",
+    "es": "Nieve",
+    "level": "A1"
+  },
+  {
+    "en": "Wind",
+    "es": "Viento",
+    "level": "A1"
+  },
+  {
+    "en": "Cloud",
+    "es": "Nube",
+    "level": "A1"
+  },
+  {
+    "en": "Hot",
+    "es": "Caluroso",
+    "level": "A1"
+  },
+  {
+    "en": "Cold",
+    "es": "Frío",
+    "level": "A1"
+  },
+  {
+    "en": "Warm",
+    "es": "Cálido",
+    "level": "A1"
+  },
+  {
+    "en": "Summer",
+    "es": "Verano",
+    "level": "A1"
+  },
+  {
+    "en": "Winter",
+    "es": "Invierno",
+    "level": "A1"
+  },
+  {
+    "en": "Spring",
+    "es": "Primavera",
+    "level": "A1"
+  },
+  {
+    "en": "Autumn",
+    "es": "Otoño",
+    "level": "A1"
+  },
+  {
+    "en": "Kitchen",
+    "es": "Cocina",
+    "level": "A1"
+  },
+  {
+    "en": "Bedroom",
+    "es": "Dormitorio",
+    "level": "A1"
+  },
+  {
+    "en": "Bathroom",
+    "es": "Baño",
+    "level": "A1"
+  },
+  {
+    "en": "Living room",
+    "es": "Sala de estar",
+    "level": "A1"
+  },
+  {
+    "en": "Floor",
+    "es": "Suelo",
+    "level": "A1"
+  },
+  {
+    "en": "Wall",
+    "es": "Pared",
+    "level": "A1"
+  },
+  {
+    "en": "Roof",
+    "es": "Techo",
+    "level": "A1"
+  },
+  {
+    "en": "Garden",
+    "es": "Jardín",
+    "level": "A1"
+  },
+  {
+    "en": "Stairs",
+    "es": "Escaleras",
+    "level": "A1"
+  },
+  {
+    "en": "Lamp",
+    "es": "Lámpara",
+    "level": "A1"
+  },
+  {
+    "en": "Mirror",
+    "es": "Espejo",
+    "level": "A1"
+  },
+  {
+    "en": "Clock",
+    "es": "Reloj (de pared)",
+    "level": "A1"
+  },
+  {
+    "en": "What",
+    "es": "Qué",
+    "level": "A1"
+  },
+  {
+    "en": "Who",
+    "es": "Quién",
+    "level": "A1"
+  },
+  {
+    "en": "Where",
+    "es": "Dónde",
+    "level": "A1"
+  },
+  {
+    "en": "When",
+    "es": "Cuándo",
+    "level": "A1"
+  },
+  {
+    "en": "Why",
+    "es": "Por qué",
+    "level": "A1"
+  },
+  {
+    "en": "How",
+    "es": "Cómo",
+    "level": "A1"
+  },
+  {
+    "en": "Which",
+    "es": "Cuál",
+    "level": "A1"
+  },
+  {
+    "en": "How much",
+    "es": "Cuánto",
+    "level": "A1"
+  },
+  {
+    "en": "How many",
+    "es": "Cuántos",
+    "level": "A1"
+  },
+  {
+    "en": "Whose",
+    "es": "De quién",
+    "level": "A1"
+  },
+  {
+    "en": "What time",
+    "es": "A qué hora",
+    "level": "A1"
+  },
+  {
+    "en": "How old",
+    "es": "Qué edad",
+    "level": "A1"
+  },
+  {
+    "en": "January",
+    "es": "Enero",
+    "level": "A1"
+  },
+  {
+    "en": "February",
+    "es": "Febrero",
+    "level": "A1"
+  },
+  {
+    "en": "March",
+    "es": "Marzo",
+    "level": "A1"
+  },
+  {
+    "en": "April",
+    "es": "Abril",
+    "level": "A1"
+  },
+  {
+    "en": "May",
+    "es": "Mayo",
+    "level": "A1"
+  },
+  {
+    "en": "June",
+    "es": "Junio",
+    "level": "A1"
+  },
+  {
+    "en": "July",
+    "es": "Julio",
+    "level": "A1"
+  },
+  {
+    "en": "August",
+    "es": "Agosto",
+    "level": "A1"
+  },
+  {
+    "en": "September",
+    "es": "Septiembre",
+    "level": "A1"
+  },
+  {
+    "en": "October",
+    "es": "Octubre",
+    "level": "A1"
+  },
+  {
+    "en": "November",
+    "es": "Noviembre",
+    "level": "A1"
+  },
+  {
+    "en": "December",
+    "es": "Diciembre",
+    "level": "A1"
+  },
+  {
+    "en": "Big",
+    "es": "Grande",
+    "level": "A1"
+  },
+  {
+    "en": "Small",
+    "es": "Pequeño",
+    "level": "A1"
+  },
+  {
+    "en": "Good",
+    "es": "Bueno",
+    "level": "A1"
+  },
+  {
+    "en": "Bad",
+    "es": "Malo",
+    "level": "A1"
+  },
+  {
+    "en": "New",
+    "es": "Nuevo",
+    "level": "A1"
+  },
+  {
+    "en": "Old",
+    "es": "Viejo",
+    "level": "A1"
+  },
+  {
+    "en": "Fast",
+    "es": "Rápido",
+    "level": "A1"
+  },
+  {
+    "en": "Slow",
+    "es": "Lento",
+    "level": "A1"
+  },
+  {
+    "en": "Easy",
+    "es": "Fácil",
+    "level": "A1"
+  },
+  {
+    "en": "Hard",
+    "es": "Difícil",
+    "level": "A1"
+  },
+  {
+    "en": "Clean",
+    "es": "Limpio",
+    "level": "A1"
+  },
+  {
+    "en": "Dirty",
+    "es": "Sucio",
+    "level": "A1"
+  },
+  {
+    "en": "Soup",
+    "es": "Sopa",
+    "level": "A1"
+  },
+  {
+    "en": "Salad",
+    "es": "Ensalada",
+    "level": "A1"
+  },
+  {
+    "en": "Sandwich",
+    "es": "Sándwich",
+    "level": "A1"
+  },
+  {
+    "en": "Pizza",
+    "es": "Pizza",
+    "level": "A1"
+  },
+  {
+    "en": "Cake",
+    "es": "Pastel",
+    "level": "A1"
+  },
+  {
+    "en": "Banana",
+    "es": "Plátano",
+    "level": "A1"
+  },
+  {
+    "en": "Potato",
+    "es": "Papa",
+    "level": "A1"
+  },
+  {
+    "en": "Tomato",
+    "es": "Tomate",
+    "level": "A1"
+  },
+  {
+    "en": "Butter",
+    "es": "Mantequilla",
+    "level": "A1"
+  },
+  {
+    "en": "Juice",
+    "es": "Jugo",
+    "level": "A1"
+  },
+  {
+    "en": "Breakfast",
+    "es": "Desayuno",
+    "level": "A1"
+  },
+  {
+    "en": "Teacher",
+    "es": "Profesor",
+    "level": "A1"
+  },
+  {
+    "en": "Student",
+    "es": "Estudiante",
+    "level": "A1"
+  },
+  {
+    "en": "Pen",
+    "es": "Bolígrafo",
+    "level": "A1"
+  },
+  {
+    "en": "Pencil",
+    "es": "Lápiz",
+    "level": "A1"
+  },
+  {
+    "en": "Notebook",
+    "es": "Cuaderno",
+    "level": "A1"
+  },
+  {
+    "en": "Board",
+    "es": "Pizarra",
+    "level": "A1"
+  },
+  {
+    "en": "Desk",
+    "es": "Pupitre",
+    "level": "A1"
+  },
+  {
+    "en": "Paper",
+    "es": "Papel",
+    "level": "A1"
+  },
+  {
+    "en": "Question",
+    "es": "Pregunta",
+    "level": "A1"
+  },
+  {
+    "en": "Answer",
+    "es": "Respuesta",
+    "level": "A1"
+  },
+  {
+    "en": "Lesson",
+    "es": "Lección",
+    "level": "A1"
+  },
+  {
+    "en": "Homework",
+    "es": "Tarea",
+    "level": "A1"
+  },
+  {
+    "en": "Open",
+    "es": "Abrir",
+    "level": "A1"
+  },
+  {
+    "en": "Close",
+    "es": "Cerrar",
+    "level": "A1"
+  },
+  {
+    "en": "Walk",
+    "es": "Caminar",
+    "level": "A1"
+  },
+  {
+    "en": "Run",
+    "es": "Correr",
+    "level": "A1"
+  },
+  {
+    "en": "Jump",
+    "es": "Saltar",
+    "level": "A1"
+  },
+  {
+    "en": "Sit",
+    "es": "Sentarse",
+    "level": "A1"
+  },
+  {
+    "en": "Stand",
+    "es": "Pararse",
+    "level": "A1"
+  },
+  {
+    "en": "Give",
+    "es": "Dar",
+    "level": "A1"
+  },
+  {
+    "en": "Take",
+    "es": "Tomar",
+    "level": "A1"
+  },
+  {
+    "en": "Buy",
+    "es": "Comprar",
+    "level": "A1"
+  },
+  {
+    "en": "Help",
+    "es": "Ayudar",
+    "level": "A1"
+  },
+  {
+    "en": "Stop",
+    "es": "Parar",
+    "level": "A1"
+  },
+  {
+    "en": "Happy",
+    "es": "Feliz",
+    "level": "A1"
+  },
+  {
+    "en": "Sad",
+    "es": "Triste",
+    "level": "A1"
+  },
+  {
+    "en": "Tired",
+    "es": "Cansado",
+    "level": "A1"
+  },
+  {
+    "en": "Hungry",
+    "es": "Hambriento",
+    "level": "A1"
+  },
+  {
+    "en": "Thirsty",
+    "es": "Sediento",
+    "level": "A1"
+  },
+  {
+    "en": "Scared",
+    "es": "Asustado",
+    "level": "A1"
+  },
+  {
+    "en": "Angry",
+    "es": "Enojado",
+    "level": "A1"
+  },
+  {
+    "en": "Fine",
+    "es": "Bien",
+    "level": "A1"
+  },
+  {
+    "en": "Sick",
+    "es": "Enfermo",
+    "level": "A1"
+  },
+  {
+    "en": "Bored",
+    "es": "Aburrido",
+    "level": "A1"
+  },
+  {
+    "en": "Soccer",
+    "es": "Fútbol",
+    "level": "A1"
+  },
+  {
+    "en": "Basketball",
+    "es": "Baloncesto",
+    "level": "A1"
+  },
+  {
+    "en": "Tennis",
+    "es": "Tenis",
+    "level": "A1"
+  },
+  {
+    "en": "Swimming",
+    "es": "Natación",
+    "level": "A1"
+  },
+  {
+    "en": "Running",
+    "es": "Correr (deporte)",
+    "level": "A1"
+  },
+  {
+    "en": "Ball",
+    "es": "Pelota",
+    "level": "A1"
+  },
+  {
+    "en": "Team",
+    "es": "Equipo",
+    "level": "A1"
+  },
+  {
+    "en": "Game",
+    "es": "Partido",
+    "level": "A1"
+  },
+  {
+    "en": "Win",
+    "es": "Ganar",
+    "level": "A1"
+  },
+  {
+    "en": "Lose",
+    "es": "Perder",
+    "level": "A1"
+  },
+  {
+    "en": "Player",
+    "es": "Jugador",
+    "level": "A1"
+  },
+  {
+    "en": "Coach",
+    "es": "Entrenador",
+    "level": "A1"
+  },
+  {
+    "en": "Bank",
+    "es": "Banco",
+    "level": "A1"
+  },
+  {
+    "en": "Restaurant",
+    "es": "Restaurante",
+    "level": "A1"
+  },
+  {
+    "en": "Hotel",
+    "es": "Hotel",
+    "level": "A1"
+  },
+  {
+    "en": "Hospital",
+    "es": "Hospital",
+    "level": "A1"
+  },
+  {
+    "en": "Church",
+    "es": "Iglesia",
+    "level": "A1"
+  },
+  {
+    "en": "Market",
+    "es": "Mercado",
+    "level": "A1"
+  },
+  {
+    "en": "Station",
+    "es": "Estación",
+    "level": "A1"
+  },
+  {
+    "en": "Bridge",
+    "es": "Puente",
+    "level": "A1"
+  },
+  {
+    "en": "Corner",
+    "es": "Esquina",
+    "level": "A1"
+  },
+  {
+    "en": "Square",
+    "es": "Plaza",
+    "level": "A1"
+  },
+  {
+    "en": "Building",
+    "es": "Edificio",
+    "level": "A1"
+  },
+  {
+    "en": "Road",
+    "es": "Carretera",
+    "level": "A1"
+  },
+  {
+    "en": "First",
+    "es": "Primero",
+    "level": "A1"
+  },
+  {
+    "en": "Second",
+    "es": "Segundo",
+    "level": "A1"
+  },
+  {
+    "en": "Third",
+    "es": "Tercero",
+    "level": "A1"
+  },
+  {
+    "en": "O'clock",
+    "es": "En punto",
+    "level": "A1"
+  },
+  {
+    "en": "Half past",
+    "es": "Y media",
+    "level": "A1"
+  },
+  {
+    "en": "Quarter",
+    "es": "Cuarto",
+    "level": "A1"
+  },
+  {
+    "en": "Minute",
+    "es": "Minuto",
+    "level": "A1"
+  },
+  {
+    "en": "Morning",
+    "es": "Mañana",
+    "level": "A1"
+  },
+  {
+    "en": "Noon",
+    "es": "Mediodía",
+    "level": "A1"
+  },
+  {
+    "en": "Evening",
+    "es": "Noche (temprano)",
+    "level": "A1"
+  },
+  {
+    "en": "Midnight",
+    "es": "Medianoche",
+    "level": "A1"
+  },
+  {
+    "en": "Early",
+    "es": "Temprano",
+    "level": "A1"
+  },
+  {
+    "en": "Soda",
+    "es": "Refresco",
+    "level": "A1"
+  },
+  {
+    "en": "Beer",
+    "es": "Cerveza",
+    "level": "A1"
+  },
+  {
+    "en": "Wine",
+    "es": "Vino",
+    "level": "A1"
+  },
+  {
+    "en": "Lemonade",
+    "es": "Limonada",
+    "level": "A1"
+  },
+  {
+    "en": "Hot chocolate",
+    "es": "Chocolate caliente",
+    "level": "A1"
+  },
+  {
+    "en": "Ice",
+    "es": "Hielo",
+    "level": "A1"
+  },
+  {
+    "en": "Cup",
+    "es": "Taza",
+    "level": "A1"
+  },
+  {
+    "en": "Plate",
+    "es": "Plato",
+    "level": "A1"
+  },
+  {
+    "en": "Glass",
+    "es": "Vaso",
+    "level": "A1"
+  },
+  {
+    "en": "Spoon",
+    "es": "Cuchara",
+    "level": "A1"
+  },
+  {
+    "en": "Fork",
+    "es": "Tenedor",
+    "level": "A1"
+  },
+  {
+    "en": "Knife",
+    "es": "Cuchillo",
+    "level": "A1"
+  },
+  {
+    "en": "Bottle",
+    "es": "Botella",
+    "level": "A1"
+  },
+  {
+    "en": "Bowl",
+    "es": "Tazón",
+    "level": "A1"
+  },
+  {
+    "en": "Pan",
+    "es": "Sartén",
+    "level": "A1"
+  },
+  {
+    "en": "Napkin",
+    "es": "Servilleta",
+    "level": "A1"
+  },
+  {
+    "en": "Box",
+    "es": "Caja",
+    "level": "A1"
+  },
+  {
+    "en": "Man",
+    "es": "Hombre",
+    "level": "A1"
+  },
+  {
+    "en": "Woman",
+    "es": "Mujer",
+    "level": "A1"
+  },
+  {
+    "en": "Boy",
+    "es": "Niño",
+    "level": "A1"
+  },
+  {
+    "en": "Girl",
+    "es": "Niña",
+    "level": "A1"
+  },
+  {
+    "en": "Baby",
+    "es": "Bebé",
+    "level": "A1"
+  },
+  {
+    "en": "Friend",
+    "es": "Amigo",
+    "level": "A1"
+  },
+  {
+    "en": "Neighbor",
+    "es": "Vecino",
+    "level": "A1"
+  },
+  {
+    "en": "People",
+    "es": "Gente",
+    "level": "A1"
+  },
+  {
+    "en": "Name",
+    "es": "Nombre",
+    "level": "A1"
+  },
+  {
+    "en": "Age",
+    "es": "Edad",
+    "level": "A1"
+  },
+  {
+    "en": "Young",
+    "es": "Joven",
+    "level": "A1"
+  },
+  {
+    "en": "Some",
+    "es": "Algunos",
+    "level": "A1"
+  },
+  {
+    "en": "Many",
+    "es": "Muchos",
+    "level": "A1"
+  },
+  {
+    "en": "Much",
+    "es": "Mucho",
+    "level": "A1"
+  },
+  {
+    "en": "A lot",
+    "es": "Mucho",
+    "level": "A1"
+  },
+  {
+    "en": "Few",
+    "es": "Pocos",
+    "level": "A1"
+  },
+  {
+    "en": "Little",
+    "es": "Poco",
+    "level": "A1"
+  },
+  {
+    "en": "All",
+    "es": "Todo",
+    "level": "A1"
+  },
+  {
+    "en": "None",
+    "es": "Ninguno",
+    "level": "A1"
+  },
+  {
+    "en": "More",
+    "es": "Más",
+    "level": "A1"
+  },
+  {
+    "en": "Less",
+    "es": "Menos",
+    "level": "A1"
+  },
+  {
+    "en": "Every",
+    "es": "Cada",
+    "level": "A1"
+  },
+  {
+    "en": "Half",
+    "es": "Mitad",
+    "level": "A1"
+  },
+  {
+    "en": "Wake up",
+    "es": "Despertarse",
+    "level": "A2"
+  },
+  {
+    "en": "Get up",
+    "es": "Levantarse",
+    "level": "A2"
+  },
+  {
+    "en": "Work",
+    "es": "Trabajar",
+    "level": "A2"
+  },
+  {
+    "en": "Lunch",
+    "es": "Almuerzo",
+    "level": "A2"
+  },
+  {
+    "en": "Study",
+    "es": "Estudiar",
+    "level": "A2"
+  },
+  {
+    "en": "Sleep",
+    "es": "Dormir",
+    "level": "A2"
+  },
+  {
+    "en": "Shower",
+    "es": "Ducharse",
+    "level": "A2"
+  },
+  {
+    "en": "Dinner",
+    "es": "Cena",
+    "level": "A2"
+  },
+  {
+    "en": "Get dressed",
+    "es": "Vestirse",
+    "level": "A2"
+  },
+  {
+    "en": "Brush teeth",
+    "es": "Cepillarse los dientes",
+    "level": "A2"
+  },
+  {
+    "en": "Go home",
+    "es": "Ir a casa",
+    "level": "A2"
+  },
+  {
+    "en": "Cheese",
+    "es": "Queso",
+    "level": "A2"
+  },
+  {
+    "en": "Meat",
+    "es": "Carne",
+    "level": "A2"
+  },
+  {
+    "en": "Vegetables",
+    "es": "Verduras",
+    "level": "A2"
+  },
+  {
+    "en": "Dessert",
+    "es": "Postre",
+    "level": "A2"
+  },
+  {
+    "en": "Doctor",
+    "es": "Médico",
+    "level": "A2"
+  },
+  {
+    "en": "Nurse",
+    "es": "Enfermero",
+    "level": "A2"
+  },
+  {
+    "en": "Driver",
+    "es": "Conductor",
+    "level": "A2"
+  },
+  {
+    "en": "Cook",
+    "es": "Cocinero",
+    "level": "A2"
+  },
+  {
+    "en": "Engineer",
+    "es": "Ingeniero",
+    "level": "A2"
+  },
+  {
+    "en": "Lawyer",
+    "es": "Abogado",
+    "level": "A2"
+  },
+  {
+    "en": "Waiter",
+    "es": "Camarero",
+    "level": "A2"
+  },
+  {
+    "en": "Farmer",
+    "es": "Granjero",
+    "level": "A2"
+  },
+  {
+    "en": "Police officer",
+    "es": "Policía",
+    "level": "A2"
+  },
+  {
+    "en": "Salesperson",
+    "es": "Vendedor",
+    "level": "A2"
+  },
+  {
+    "en": "Manager",
+    "es": "Gerente",
+    "level": "A2"
+  },
+  {
+    "en": "Went",
+    "es": "Fui / Fue",
+    "level": "A2"
+  },
+  {
+    "en": "Saw",
+    "es": "Vi / Vio",
+    "level": "A2"
+  },
+  {
+    "en": "Ate",
+    "es": "Comí / Comió",
+    "level": "A2"
+  },
+  {
+    "en": "Played",
+    "es": "Jugué / Jugó",
+    "level": "A2"
+  },
+  {
+    "en": "Watched",
+    "es": "Miré / Miró",
+    "level": "A2"
+  },
+  {
+    "en": "Visited",
+    "es": "Visité",
+    "level": "A2"
+  },
+  {
+    "en": "Bought",
+    "es": "Compré",
+    "level": "A2"
+  },
+  {
+    "en": "Made",
+    "es": "Hice",
+    "level": "A2"
+  },
+  {
+    "en": "Took",
+    "es": "Tomé",
+    "level": "A2"
+  },
+  {
+    "en": "Came",
+    "es": "Vine",
+    "level": "A2"
+  },
+  {
+    "en": "Last night",
+    "es": "Anoche",
+    "level": "A2"
+  },
+  {
+    "en": "Tall",
+    "es": "Alto",
+    "level": "A2"
+  },
+  {
+    "en": "Short",
+    "es": "Bajo",
+    "level": "A2"
+  },
+  {
+    "en": "Kind",
+    "es": "Amable",
+    "level": "A2"
+  },
+  {
+    "en": "Funny",
+    "es": "Gracioso",
+    "level": "A2"
+  },
+  {
+    "en": "Smart",
+    "es": "Inteligente",
+    "level": "A2"
+  },
+  {
+    "en": "Beautiful",
+    "es": "Hermoso",
+    "level": "A2"
+  },
+  {
+    "en": "Strong",
+    "es": "Fuerte",
+    "level": "A2"
+  },
+  {
+    "en": "Friendly",
+    "es": "Amigable",
+    "level": "A2"
+  },
+  {
+    "en": "Shy",
+    "es": "Tímido",
+    "level": "A2"
+  },
+  {
+    "en": "Busy",
+    "es": "Ocupado",
+    "level": "A2"
+  },
+  {
+    "en": "Price",
+    "es": "Precio",
+    "level": "A2"
+  },
+  {
+    "en": "Cheap",
+    "es": "Barato",
+    "level": "A2"
+  },
+  {
+    "en": "Expensive",
+    "es": "Caro",
+    "level": "A2"
+  },
+  {
+    "en": "Sell",
+    "es": "Vender",
+    "level": "A2"
+  },
+  {
+    "en": "Pay",
+    "es": "Pagar",
+    "level": "A2"
+  },
+  {
+    "en": "Clothes",
+    "es": "Ropa",
+    "level": "A2"
+  },
+  {
+    "en": "Size",
+    "es": "Talla",
+    "level": "A2"
+  },
+  {
+    "en": "Discount",
+    "es": "Descuento",
+    "level": "A2"
+  },
+  {
+    "en": "Receipt",
+    "es": "Recibo",
+    "level": "A2"
+  },
+  {
+    "en": "Going to",
+    "es": "Ir a (planes)",
+    "level": "A2"
+  },
+  {
+    "en": "Will",
+    "es": "Auxiliar de futuro",
+    "level": "A2"
+  },
+  {
+    "en": "Plan",
+    "es": "Plan",
+    "level": "A2"
+  },
+  {
+    "en": "Trip",
+    "es": "Viaje",
+    "level": "A2"
+  },
+  {
+    "en": "Holiday",
+    "es": "Vacaciones",
+    "level": "A2"
+  },
+  {
+    "en": "Next week",
+    "es": "La próxima semana",
+    "level": "A2"
+  },
+  {
+    "en": "Soon",
+    "es": "Pronto",
+    "level": "A2"
+  },
+  {
+    "en": "Later",
+    "es": "Más tarde",
+    "level": "A2"
+  },
+  {
+    "en": "Maybe",
+    "es": "Tal vez",
+    "level": "A2"
+  },
+  {
+    "en": "Hope",
+    "es": "Esperar (deseo)",
+    "level": "A2"
+  },
+  {
+    "en": "Meeting",
+    "es": "Reunión",
+    "level": "A2"
+  },
+  {
+    "en": "Party",
+    "es": "Fiesta",
+    "level": "A2"
+  },
+  {
+    "en": "Bus",
+    "es": "Autobús",
+    "level": "A2"
+  },
+  {
+    "en": "Train",
+    "es": "Tren",
+    "level": "A2"
+  },
+  {
+    "en": "Plane",
+    "es": "Avión",
+    "level": "A2"
+  },
+  {
+    "en": "Bicycle",
+    "es": "Bicicleta",
+    "level": "A2"
+  },
+  {
+    "en": "Taxi",
+    "es": "Taxi",
+    "level": "A2"
+  },
+  {
+    "en": "Subway",
+    "es": "Metro",
+    "level": "A2"
+  },
+  {
+    "en": "Ticket",
+    "es": "Boleto",
+    "level": "A2"
+  },
+  {
+    "en": "Drive",
+    "es": "Conducir",
+    "level": "A2"
+  },
+  {
+    "en": "Ride",
+    "es": "Montar / Viajar en",
+    "level": "A2"
+  },
+  {
+    "en": "Arrive",
+    "es": "Llegar",
+    "level": "A2"
+  },
+  {
+    "en": "Sofa",
+    "es": "Sofá",
+    "level": "A2"
+  },
+  {
+    "en": "Shelf",
+    "es": "Estante",
+    "level": "A2"
+  },
+  {
+    "en": "Fridge",
+    "es": "Refrigerador",
+    "level": "A2"
+  },
+  {
+    "en": "Stove",
+    "es": "Estufa",
+    "level": "A2"
+  },
+  {
+    "en": "Sink",
+    "es": "Fregadero",
+    "level": "A2"
+  },
+  {
+    "en": "Towel",
+    "es": "Toalla",
+    "level": "A2"
+  },
+  {
+    "en": "Pillow",
+    "es": "Almohada",
+    "level": "A2"
+  },
+  {
+    "en": "Blanket",
+    "es": "Manta",
+    "level": "A2"
+  },
+  {
+    "en": "Drawer",
+    "es": "Cajón",
+    "level": "A2"
+  },
+  {
+    "en": "Curtain",
+    "es": "Cortina",
+    "level": "A2"
+  },
+  {
+    "en": "Furniture",
+    "es": "Muebles",
+    "level": "A2"
+  },
+  {
+    "en": "Read",
+    "es": "Leer",
+    "level": "A2"
+  },
+  {
+    "en": "Dance",
+    "es": "Bailar",
+    "level": "A2"
+  },
+  {
+    "en": "Sing",
+    "es": "Cantar",
+    "level": "A2"
+  },
+  {
+    "en": "Paint",
+    "es": "Pintar",
+    "level": "A2"
+  },
+  {
+    "en": "Swim",
+    "es": "Nadar",
+    "level": "A2"
+  },
+  {
+    "en": "Travel",
+    "es": "Viajar",
+    "level": "A2"
+  },
+  {
+    "en": "Photography",
+    "es": "Fotografía",
+    "level": "A2"
+  },
+  {
+    "en": "Music",
+    "es": "Música",
+    "level": "A2"
+  },
+  {
+    "en": "Sport",
+    "es": "Deporte",
+    "level": "A2"
+  },
+  {
+    "en": "Left",
+    "es": "Izquierda",
+    "level": "A2"
+  },
+  {
+    "en": "Right",
+    "es": "Derecha",
+    "level": "A2"
+  },
+  {
+    "en": "Straight",
+    "es": "Recto",
+    "level": "A2"
+  },
+  {
+    "en": "Turn",
+    "es": "Girar",
+    "level": "A2"
+  },
+  {
+    "en": "Block",
+    "es": "Cuadra",
+    "level": "A2"
+  },
+  {
+    "en": "Map",
+    "es": "Mapa",
+    "level": "A2"
+  },
+  {
+    "en": "Far",
+    "es": "Lejos",
+    "level": "A2"
+  },
+  {
+    "en": "Cross",
+    "es": "Cruzar",
+    "level": "A2"
+  },
+  {
+    "en": "Between",
+    "es": "Entre",
+    "level": "A2"
+  },
+  {
+    "en": "Opposite",
+    "es": "Enfrente de",
+    "level": "A2"
+  },
+  {
+    "en": "Tree",
+    "es": "Árbol",
+    "level": "A2"
+  },
+  {
+    "en": "Flower",
+    "es": "Flor",
+    "level": "A2"
+  },
+  {
+    "en": "River",
+    "es": "Río",
+    "level": "A2"
+  },
+  {
+    "en": "Mountain",
+    "es": "Montaña",
+    "level": "A2"
+  },
+  {
+    "en": "Sea",
+    "es": "Mar",
+    "level": "A2"
+  },
+  {
+    "en": "Beach",
+    "es": "Playa",
+    "level": "A2"
+  },
+  {
+    "en": "Forest",
+    "es": "Bosque",
+    "level": "A2"
+  },
+  {
+    "en": "Sky",
+    "es": "Cielo",
+    "level": "A2"
+  },
+  {
+    "en": "Star",
+    "es": "Estrella",
+    "level": "A2"
+  },
+  {
+    "en": "Moon",
+    "es": "Luna",
+    "level": "A2"
+  },
+  {
+    "en": "Grass",
+    "es": "Hierba",
+    "level": "A2"
+  },
+  {
+    "en": "Stone",
+    "es": "Piedra",
+    "level": "A2"
+  },
+  {
+    "en": "Always",
+    "es": "Siempre",
+    "level": "A2"
+  },
+  {
+    "en": "Usually",
+    "es": "Normalmente",
+    "level": "A2"
+  },
+  {
+    "en": "Often",
+    "es": "A menudo",
+    "level": "A2"
+  },
+  {
+    "en": "Sometimes",
+    "es": "A veces",
+    "level": "A2"
+  },
+  {
+    "en": "Rarely",
+    "es": "Rara vez",
+    "level": "A2"
+  },
+  {
+    "en": "Never",
+    "es": "Nunca",
+    "level": "A2"
+  },
+  {
+    "en": "Every day",
+    "es": "Cada día",
+    "level": "A2"
+  },
+  {
+    "en": "Once",
+    "es": "Una vez",
+    "level": "A2"
+  },
+  {
+    "en": "Twice",
+    "es": "Dos veces",
+    "level": "A2"
+  },
+  {
+    "en": "Late",
+    "es": "Tarde",
+    "level": "A2"
+  },
+  {
+    "en": "Now",
+    "es": "Ahora",
+    "level": "A2"
+  },
+  {
+    "en": "Call",
+    "es": "Llamar",
+    "level": "A2"
+  },
+  {
+    "en": "Message",
+    "es": "Mensaje",
+    "level": "A2"
+  },
+  {
+    "en": "Ask",
+    "es": "Preguntar",
+    "level": "A2"
+  },
+  {
+    "en": "Tell",
+    "es": "Decir / Contar",
+    "level": "A2"
+  },
+  {
+    "en": "Listen",
+    "es": "Escuchar",
+    "level": "A2"
+  },
+  {
+    "en": "Explain",
+    "es": "Explicar",
+    "level": "A2"
+  },
+  {
+    "en": "Understand",
+    "es": "Entender",
+    "level": "A2"
+  },
+  {
+    "en": "Repeat",
+    "es": "Repetir",
+    "level": "A2"
+  },
+  {
+    "en": "Email",
+    "es": "Correo electrónico",
+    "level": "A2"
+  },
+  {
+    "en": "Letter",
+    "es": "Carta",
+    "level": "A2"
+  },
+  {
+    "en": "Word",
+    "es": "Palabra",
+    "level": "A2"
+  },
+  {
+    "en": "Menu",
+    "es": "Menú",
+    "level": "A2"
+  },
+  {
+    "en": "Order",
+    "es": "Pedir / Pedido",
+    "level": "A2"
+  },
+  {
+    "en": "Bill",
+    "es": "Cuenta",
+    "level": "A2"
+  },
+  {
+    "en": "Tip",
+    "es": "Propina",
+    "level": "A2"
+  },
+  {
+    "en": "Dish",
+    "es": "Plato",
+    "level": "A2"
+  },
+  {
+    "en": "Drink",
+    "es": "Bebida",
+    "level": "A2"
+  },
+  {
+    "en": "Starter",
+    "es": "Entrante",
+    "level": "A2"
+  },
+  {
+    "en": "Main course",
+    "es": "Plato principal",
+    "level": "A2"
+  },
+  {
+    "en": "Delicious",
+    "es": "Delicioso",
+    "level": "A2"
+  },
+  {
+    "en": "Reservation",
+    "es": "Reserva",
+    "level": "A2"
+  },
+  {
+    "en": "Room",
+    "es": "Habitación",
+    "level": "A2"
+  },
+  {
+    "en": "Reception",
+    "es": "Recepción",
+    "level": "A2"
+  },
+  {
+    "en": "Guest",
+    "es": "Huésped",
+    "level": "A2"
+  },
+  {
+    "en": "Check in",
+    "es": "Registrarse",
+    "level": "A2"
+  },
+  {
+    "en": "Check out",
+    "es": "Dejar la habitación",
+    "level": "A2"
+  },
+  {
+    "en": "Elevator",
+    "es": "Ascensor",
+    "level": "A2"
+  },
+  {
+    "en": "Single room",
+    "es": "Habitación individual",
+    "level": "A2"
+  },
+  {
+    "en": "Double room",
+    "es": "Habitación doble",
+    "level": "A2"
+  },
+  {
+    "en": "Pain",
+    "es": "Dolor",
+    "level": "A2"
+  },
+  {
+    "en": "Fever",
+    "es": "Fiebre",
+    "level": "A2"
+  },
+  {
+    "en": "Pill",
+    "es": "Pastilla",
+    "level": "A2"
+  },
+  {
+    "en": "Hurt",
+    "es": "Doler / Lastimar",
+    "level": "A2"
+  },
+  {
+    "en": "Better",
+    "es": "Mejor",
+    "level": "A2"
+  },
+  {
+    "en": "Worse",
+    "es": "Peor",
+    "level": "A2"
+  },
+  {
+    "en": "Stomach",
+    "es": "Estómago",
+    "level": "A2"
+  },
+  {
+    "en": "Tooth",
+    "es": "Diente",
+    "level": "A2"
+  },
+  {
+    "en": "Wash",
+    "es": "Lavar",
+    "level": "A2"
+  },
+  {
+    "en": "Iron",
+    "es": "Planchar",
+    "level": "A2"
+  },
+  {
+    "en": "Sweep",
+    "es": "Barrer",
+    "level": "A2"
+  },
+  {
+    "en": "Tidy up",
+    "es": "Ordenar",
+    "level": "A2"
+  },
+  {
+    "en": "Dishes",
+    "es": "Platos",
+    "level": "A2"
+  },
+  {
+    "en": "Laundry",
+    "es": "Ropa sucia",
+    "level": "A2"
+  },
+  {
+    "en": "Trash",
+    "es": "Basura",
+    "level": "A2"
+  },
+  {
+    "en": "Vacuum",
+    "es": "Aspirar",
+    "level": "A2"
+  },
+  {
+    "en": "Make the bed",
+    "es": "Hacer la cama",
+    "level": "A2"
+  },
+  {
+    "en": "Chores",
+    "es": "Tareas",
+    "level": "A2"
+  },
+  {
+    "en": "Bring",
+    "es": "Traer",
+    "level": "A2"
+  },
+  {
+    "en": "Carry",
+    "es": "Llevar / Cargar",
+    "level": "A2"
+  },
+  {
+    "en": "Choose",
+    "es": "Elegir",
+    "level": "A2"
+  },
+  {
+    "en": "Find",
+    "es": "Encontrar",
+    "level": "A2"
+  },
+  {
+    "en": "Keep",
+    "es": "Guardar / Mantener",
+    "level": "A2"
+  },
+  {
+    "en": "Leave",
+    "es": "Dejar / Salir",
+    "level": "A2"
+  },
+  {
+    "en": "Meet",
+    "es": "Conocer / Encontrarse",
+    "level": "A2"
+  },
+  {
+    "en": "Send",
+    "es": "Enviar",
+    "level": "A2"
+  },
+  {
+    "en": "Show",
+    "es": "Mostrar",
+    "level": "A2"
+  },
+  {
+    "en": "Interesting",
+    "es": "Interesante",
+    "level": "A2"
+  },
+  {
+    "en": "Boring",
+    "es": "Aburrido",
+    "level": "A2"
+  },
+  {
+    "en": "Difficult",
+    "es": "Difícil",
+    "level": "A2"
+  },
+  {
+    "en": "Important",
+    "es": "Importante",
+    "level": "A2"
+  },
+  {
+    "en": "Famous",
+    "es": "Famoso",
+    "level": "A2"
+  },
+  {
+    "en": "Dangerous",
+    "es": "Peligroso",
+    "level": "A2"
+  },
+  {
+    "en": "Comfortable",
+    "es": "Cómodo",
+    "level": "A2"
+  },
+  {
+    "en": "Quiet",
+    "es": "Tranquilo",
+    "level": "A2"
+  },
+  {
+    "en": "Noisy",
+    "es": "Ruidoso",
+    "level": "A2"
+  },
+  {
+    "en": "Modern",
+    "es": "Moderno",
+    "level": "A2"
+  },
+  {
+    "en": "Crowded",
+    "es": "Concurrido",
+    "level": "A2"
+  },
+  {
+    "en": "Empty",
+    "es": "Vacío",
+    "level": "A2"
+  },
+  {
+    "en": "And",
+    "es": "Y",
+    "level": "A2"
+  },
+  {
+    "en": "But",
+    "es": "Pero",
+    "level": "A2"
+  },
+  {
+    "en": "Because",
+    "es": "Porque",
+    "level": "A2"
+  },
+  {
+    "en": "So",
+    "es": "Así que",
+    "level": "A2"
+  },
+  {
+    "en": "Also",
+    "es": "También",
+    "level": "A2"
+  },
+  {
+    "en": "Then",
+    "es": "Luego",
+    "level": "A2"
+  },
+  {
+    "en": "After",
+    "es": "Después",
+    "level": "A2"
+  },
+  {
+    "en": "Before",
+    "es": "Antes",
+    "level": "A2"
+  },
+  {
+    "en": "Finally",
+    "es": "Finalmente",
+    "level": "A2"
+  },
+  {
+    "en": "Or",
+    "es": "O",
+    "level": "A2"
+  },
+  {
+    "en": "Although",
+    "es": "Aunque",
+    "level": "A2"
+  },
+  {
+    "en": "Watch TV",
+    "es": "Ver televisión",
+    "level": "A2"
+  },
+  {
+    "en": "Play games",
+    "es": "Jugar videojuegos",
+    "level": "A2"
+  },
+  {
+    "en": "Go out",
+    "es": "Salir",
+    "level": "A2"
+  },
+  {
+    "en": "Relax",
+    "es": "Relajarse",
+    "level": "A2"
+  },
+  {
+    "en": "Hang out",
+    "es": "Pasar el rato",
+    "level": "A2"
+  },
+  {
+    "en": "Hobby",
+    "es": "Pasatiempo",
+    "level": "A2"
+  },
+  {
+    "en": "Camping",
+    "es": "Acampar",
+    "level": "A2"
+  },
+  {
+    "en": "Painting",
+    "es": "Pintura",
+    "level": "A2"
+  },
+  {
+    "en": "Collect",
+    "es": "Coleccionar",
+    "level": "A2"
+  },
+  {
+    "en": "Weekend",
+    "es": "Fin de semana",
+    "level": "A2"
+  },
+  {
+    "en": "Blonde",
+    "es": "Rubio",
+    "level": "A2"
+  },
+  {
+    "en": "Dark hair",
+    "es": "Pelo oscuro",
+    "level": "A2"
+  },
+  {
+    "en": "Curly",
+    "es": "Rizado",
+    "level": "A2"
+  },
+  {
+    "en": "Bald",
+    "es": "Calvo",
+    "level": "A2"
+  },
+  {
+    "en": "Beard",
+    "es": "Barba",
+    "level": "A2"
+  },
+  {
+    "en": "Slim",
+    "es": "Delgado",
+    "level": "A2"
+  },
+  {
+    "en": "Overweight",
+    "es": "Con sobrepeso",
+    "level": "A2"
+  },
+  {
+    "en": "Handsome",
+    "es": "Guapo",
+    "level": "A2"
+  },
+  {
+    "en": "Pretty",
+    "es": "Bonita",
+    "level": "A2"
+  },
+  {
+    "en": "Middle-aged",
+    "es": "De mediana edad",
+    "level": "A2"
+  },
+  {
+    "en": "Look like",
+    "es": "Parecerse a",
+    "level": "A2"
+  },
+  {
+    "en": "App",
+    "es": "Aplicación",
+    "level": "A2"
+  },
+  {
+    "en": "Internet",
+    "es": "Internet",
+    "level": "A2"
+  },
+  {
+    "en": "Click",
+    "es": "Hacer clic",
+    "level": "A2"
+  },
+  {
+    "en": "Online",
+    "es": "En línea",
+    "level": "A2"
+  },
+  {
+    "en": "Charger",
+    "es": "Cargador",
+    "level": "A2"
+  },
+  {
+    "en": "Screen",
+    "es": "Pantalla",
+    "level": "A2"
+  },
+  {
+    "en": "Save",
+    "es": "Guardar",
+    "level": "A2"
+  },
+  {
+    "en": "Delete",
+    "es": "Borrar",
+    "level": "A2"
+  },
+  {
+    "en": "Wifi",
+    "es": "Wifi",
+    "level": "A2"
+  },
+  {
+    "en": "Coin",
+    "es": "Moneda",
+    "level": "A2"
+  },
+  {
+    "en": "Note",
+    "es": "Billete",
+    "level": "A2"
+  },
+  {
+    "en": "Change",
+    "es": "Cambio (vuelto)",
+    "level": "A2"
+  },
+  {
+    "en": "Wallet",
+    "es": "Cartera",
+    "level": "A2"
+  },
+  {
+    "en": "Cost",
+    "es": "Costar",
+    "level": "A2"
+  },
+  {
+    "en": "Free",
+    "es": "Gratis",
+    "level": "A2"
+  },
+  {
+    "en": "Spend",
+    "es": "Gastar",
+    "level": "A2"
+  },
+  {
+    "en": "Card",
+    "es": "Tarjeta",
+    "level": "A2"
+  },
+  {
+    "en": "Cash",
+    "es": "Efectivo",
+    "level": "A2"
+  },
+  {
+    "en": "Pack",
+    "es": "Empacar",
+    "level": "A2"
+  },
+  {
+    "en": "Stay",
+    "es": "Quedarse",
+    "level": "A2"
+  },
+  {
+    "en": "Visit",
+    "es": "Visitar",
+    "level": "A2"
+  },
+  {
+    "en": "Catch",
+    "es": "Tomar (transporte)",
+    "level": "A2"
+  },
+  {
+    "en": "Miss",
+    "es": "Perder (un tren)",
+    "level": "A2"
+  },
+  {
+    "en": "Rent",
+    "es": "Alquilar",
+    "level": "A2"
+  },
+  {
+    "en": "Explore",
+    "es": "Explorar",
+    "level": "A2"
+  },
+  {
+    "en": "Return",
+    "es": "Regresar",
+    "level": "A2"
+  },
+  {
+    "en": "Sunny",
+    "es": "Soleado",
+    "level": "A2"
+  },
+  {
+    "en": "Rainy",
+    "es": "Lluvioso",
+    "level": "A2"
+  },
+  {
+    "en": "Cloudy",
+    "es": "Nublado",
+    "level": "A2"
+  },
+  {
+    "en": "Windy",
+    "es": "Ventoso",
+    "level": "A2"
+  },
+  {
+    "en": "Snowy",
+    "es": "Nevado",
+    "level": "A2"
+  },
+  {
+    "en": "Foggy",
+    "es": "Con niebla",
+    "level": "A2"
+  },
+  {
+    "en": "Wet",
+    "es": "Mojado",
+    "level": "A2"
+  },
+  {
+    "en": "Dry",
+    "es": "Seco",
+    "level": "A2"
+  },
+  {
+    "en": "Umbrella",
+    "es": "Paraguas",
+    "level": "A2"
+  },
+  {
+    "en": "Season",
+    "es": "Estación",
+    "level": "A2"
+  },
+  {
+    "en": "Degrees",
+    "es": "Grados",
+    "level": "A2"
+  },
+  {
+    "en": "Airport",
+    "es": "Aeropuerto",
+    "level": "B1"
+  },
+  {
+    "en": "Flight",
+    "es": "Vuelo",
+    "level": "B1"
+  },
+  {
+    "en": "Luggage",
+    "es": "Equipaje",
+    "level": "B1"
+  },
+  {
+    "en": "Passport",
+    "es": "Pasaporte",
+    "level": "B1"
+  },
+  {
+    "en": "Booking",
+    "es": "Reserva",
+    "level": "B1"
+  },
+  {
+    "en": "Departure",
+    "es": "Salida",
+    "level": "B1"
+  },
+  {
+    "en": "Arrival",
+    "es": "Llegada",
+    "level": "B1"
+  },
+  {
+    "en": "Abroad",
+    "es": "En el extranjero",
+    "level": "B1"
+  },
+  {
+    "en": "Customs",
+    "es": "Aduana",
+    "level": "B1"
+  },
+  {
+    "en": "Boarding pass",
+    "es": "Tarjeta de embarque",
+    "level": "B1"
+  },
+  {
+    "en": "Delay",
+    "es": "Retraso",
+    "level": "B1"
+  },
+  {
+    "en": "Round trip",
+    "es": "Ida y vuelta",
+    "level": "B1"
+  },
+  {
+    "en": "Headache",
+    "es": "Dolor de cabeza",
+    "level": "B1"
+  },
+  {
+    "en": "Medicine",
+    "es": "Medicina",
+    "level": "B1"
+  },
+  {
+    "en": "Appointment",
+    "es": "Cita",
+    "level": "B1"
+  },
+  {
+    "en": "Symptom",
+    "es": "Síntoma",
+    "level": "B1"
+  },
+  {
+    "en": "Healthy",
+    "es": "Saludable",
+    "level": "B1"
+  },
+  {
+    "en": "Rest",
+    "es": "Descansar",
+    "level": "B1"
+  },
+  {
+    "en": "Cough",
+    "es": "Tos",
+    "level": "B1"
+  },
+  {
+    "en": "Injury",
+    "es": "Lesión",
+    "level": "B1"
+  },
+  {
+    "en": "Treatment",
+    "es": "Tratamiento",
+    "level": "B1"
+  },
+  {
+    "en": "Recover",
+    "es": "Recuperarse",
+    "level": "B1"
+  },
+  {
+    "en": "I think",
+    "es": "Creo que",
+    "level": "B1"
+  },
+  {
+    "en": "I agree",
+    "es": "Estoy de acuerdo",
+    "level": "B1"
+  },
+  {
+    "en": "I disagree",
+    "es": "No estoy de acuerdo",
+    "level": "B1"
+  },
+  {
+    "en": "In my opinion",
+    "es": "En mi opinión",
+    "level": "B1"
+  },
+  {
+    "en": "However",
+    "es": "Sin embargo",
+    "level": "B1"
+  },
+  {
+    "en": "Probably",
+    "es": "Probablemente",
+    "level": "B1"
+  },
+  {
+    "en": "Of course",
+    "es": "Por supuesto",
+    "level": "B1"
+  },
+  {
+    "en": "Actually",
+    "es": "En realidad",
+    "level": "B1"
+  },
+  {
+    "en": "It depends",
+    "es": "Depende",
+    "level": "B1"
+  },
+  {
+    "en": "I'm not sure",
+    "es": "No estoy seguro",
+    "level": "B1"
+  },
+  {
+    "en": "Point of view",
+    "es": "Punto de vista",
+    "level": "B1"
+  },
+  {
+    "en": "Experience",
+    "es": "Experiencia",
+    "level": "B1"
+  },
+  {
+    "en": "Skill",
+    "es": "Habilidad",
+    "level": "B1"
+  },
+  {
+    "en": "Interview",
+    "es": "Entrevista",
+    "level": "B1"
+  },
+  {
+    "en": "Salary",
+    "es": "Salario",
+    "level": "B1"
+  },
+  {
+    "en": "Deadline",
+    "es": "Fecha límite",
+    "level": "B1"
+  },
+  {
+    "en": "Colleague",
+    "es": "Colega",
+    "level": "B1"
+  },
+  {
+    "en": "Degree",
+    "es": "Título / Carrera",
+    "level": "B1"
+  },
+  {
+    "en": "Career",
+    "es": "Carrera profesional",
+    "level": "B1"
+  },
+  {
+    "en": "Apply",
+    "es": "Postularse",
+    "level": "B1"
+  },
+  {
+    "en": "Hire",
+    "es": "Contratar",
+    "level": "B1"
+  },
+  {
+    "en": "Goal",
+    "es": "Meta",
+    "level": "B1"
+  },
+  {
+    "en": "Schedule",
+    "es": "Horario",
+    "level": "B1"
+  },
+  {
+    "en": "Computer",
+    "es": "Computadora",
+    "level": "B1"
+  },
+  {
+    "en": "Password",
+    "es": "Contraseña",
+    "level": "B1"
+  },
+  {
+    "en": "Download",
+    "es": "Descargar",
+    "level": "B1"
+  },
+  {
+    "en": "Update",
+    "es": "Actualizar",
+    "level": "B1"
+  },
+  {
+    "en": "Device",
+    "es": "Dispositivo",
+    "level": "B1"
+  },
+  {
+    "en": "Network",
+    "es": "Red",
+    "level": "B1"
+  },
+  {
+    "en": "Software",
+    "es": "Programa",
+    "level": "B1"
+  },
+  {
+    "en": "Search",
+    "es": "Buscar",
+    "level": "B1"
+  },
+  {
+    "en": "Account",
+    "es": "Cuenta",
+    "level": "B1"
+  },
+  {
+    "en": "Settings",
+    "es": "Configuración",
+    "level": "B1"
+  },
+  {
+    "en": "Battery",
+    "es": "Batería",
+    "level": "B1"
+  },
+  {
+    "en": "Excited",
+    "es": "Emocionado",
+    "level": "B1"
+  },
+  {
+    "en": "Worried",
+    "es": "Preocupado",
+    "level": "B1"
+  },
+  {
+    "en": "Nervous",
+    "es": "Nervioso",
+    "level": "B1"
+  },
+  {
+    "en": "Proud",
+    "es": "Orgulloso",
+    "level": "B1"
+  },
+  {
+    "en": "Surprised",
+    "es": "Sorprendido",
+    "level": "B1"
+  },
+  {
+    "en": "Confident",
+    "es": "Seguro de sí mismo",
+    "level": "B1"
+  },
+  {
+    "en": "Credit card",
+    "es": "Tarjeta de crédito",
+    "level": "B1"
+  },
+  {
+    "en": "Borrow",
+    "es": "Pedir prestado",
+    "level": "B1"
+  },
+  {
+    "en": "Lend",
+    "es": "Prestar",
+    "level": "B1"
+  },
+  {
+    "en": "Loan",
+    "es": "Préstamo",
+    "level": "B1"
+  },
+  {
+    "en": "Budget",
+    "es": "Presupuesto",
+    "level": "B1"
+  },
+  {
+    "en": "Income",
+    "es": "Ingresos",
+    "level": "B1"
+  },
+  {
+    "en": "Afford",
+    "es": "Permitirse",
+    "level": "B1"
+  },
+  {
+    "en": "Partner",
+    "es": "Pareja",
+    "level": "B1"
+  },
+  {
+    "en": "Trust",
+    "es": "Confiar",
+    "level": "B1"
+  },
+  {
+    "en": "Argue",
+    "es": "Discutir",
+    "level": "B1"
+  },
+  {
+    "en": "Apologize",
+    "es": "Disculparse",
+    "level": "B1"
+  },
+  {
+    "en": "Promise",
+    "es": "Prometer",
+    "level": "B1"
+  },
+  {
+    "en": "Support",
+    "es": "Apoyar",
+    "level": "B1"
+  },
+  {
+    "en": "Get along",
+    "es": "Llevarse bien",
+    "level": "B1"
+  },
+  {
+    "en": "Couple",
+    "es": "Pareja (dos)",
+    "level": "B1"
+  },
+  {
+    "en": "Advice",
+    "es": "Consejo",
+    "level": "B1"
+  },
+  {
+    "en": "Neighborhood",
+    "es": "Barrio",
+    "level": "B1"
+  },
+  {
+    "en": "Traffic",
+    "es": "Tráfico",
+    "level": "B1"
+  },
+  {
+    "en": "Crowd",
+    "es": "Multitud",
+    "level": "B1"
+  },
+  {
+    "en": "Library",
+    "es": "Biblioteca",
+    "level": "B1"
+  },
+  {
+    "en": "Sidewalk",
+    "es": "Acera",
+    "level": "B1"
+  },
+  {
+    "en": "Noise",
+    "es": "Ruido",
+    "level": "B1"
+  },
+  {
+    "en": "Public",
+    "es": "Público",
+    "level": "B1"
+  },
+  {
+    "en": "Movie",
+    "es": "Película",
+    "level": "B1"
+  },
+  {
+    "en": "Series",
+    "es": "Serie",
+    "level": "B1"
+  },
+  {
+    "en": "News",
+    "es": "Noticias",
+    "level": "B1"
+  },
+  {
+    "en": "Actor",
+    "es": "Actor",
+    "level": "B1"
+  },
+  {
+    "en": "Audience",
+    "es": "Público / Audiencia",
+    "level": "B1"
+  },
+  {
+    "en": "Channel",
+    "es": "Canal",
+    "level": "B1"
+  },
+  {
+    "en": "Episode",
+    "es": "Episodio",
+    "level": "B1"
+  },
+  {
+    "en": "Review",
+    "es": "Reseña",
+    "level": "B1"
+  },
+  {
+    "en": "Concert",
+    "es": "Concierto",
+    "level": "B1"
+  },
+  {
+    "en": "Stage",
+    "es": "Escenario",
+    "level": "B1"
+  },
+  {
+    "en": "Plot",
+    "es": "Trama",
+    "level": "B1"
+  },
+  {
+    "en": "Subject",
+    "es": "Asignatura",
+    "level": "B1"
+  },
+  {
+    "en": "Exam",
+    "es": "Examen",
+    "level": "B1"
+  },
+  {
+    "en": "Grade",
+    "es": "Calificación",
+    "level": "B1"
+  },
+  {
+    "en": "University",
+    "es": "Universidad",
+    "level": "B1"
+  },
+  {
+    "en": "Knowledge",
+    "es": "Conocimiento",
+    "level": "B1"
+  },
+  {
+    "en": "Learn",
+    "es": "Aprender",
+    "level": "B1"
+  },
+  {
+    "en": "Mistake",
+    "es": "Error",
+    "level": "B1"
+  },
+  {
+    "en": "Improve",
+    "es": "Mejorar",
+    "level": "B1"
+  },
+  {
+    "en": "Turn on",
+    "es": "Encender",
+    "level": "B1"
+  },
+  {
+    "en": "Turn off",
+    "es": "Apagar",
+    "level": "B1"
+  },
+  {
+    "en": "Look for",
+    "es": "Buscar",
+    "level": "B1"
+  },
+  {
+    "en": "Give up",
+    "es": "Rendirse",
+    "level": "B1"
+  },
+  {
+    "en": "Find out",
+    "es": "Averiguar",
+    "level": "B1"
+  },
+  {
+    "en": "Pick up",
+    "es": "Recoger",
+    "level": "B1"
+  },
+  {
+    "en": "Put on",
+    "es": "Ponerse",
+    "level": "B1"
+  },
+  {
+    "en": "Take off",
+    "es": "Quitarse / Despegar",
+    "level": "B1"
+  },
+  {
+    "en": "Come back",
+    "es": "Regresar",
+    "level": "B1"
+  },
+  {
+    "en": "Go on",
+    "es": "Continuar",
+    "level": "B1"
+  },
+  {
+    "en": "Nature",
+    "es": "Naturaleza",
+    "level": "B1"
+  },
+  {
+    "en": "Recycle",
+    "es": "Reciclar",
+    "level": "B1"
+  },
+  {
+    "en": "Pollution",
+    "es": "Contaminación",
+    "level": "B1"
+  },
+  {
+    "en": "Plastic",
+    "es": "Plástico",
+    "level": "B1"
+  },
+  {
+    "en": "Energy",
+    "es": "Energía",
+    "level": "B1"
+  },
+  {
+    "en": "Climate",
+    "es": "Clima",
+    "level": "B1"
+  },
+  {
+    "en": "Planet",
+    "es": "Planeta",
+    "level": "B1"
+  },
+  {
+    "en": "Protect",
+    "es": "Proteger",
+    "level": "B1"
+  },
+  {
+    "en": "Waste",
+    "es": "Desperdicio",
+    "level": "B1"
+  },
+  {
+    "en": "Damage",
+    "es": "Daño",
+    "level": "B1"
+  },
+  {
+    "en": "Recipe",
+    "es": "Receta",
+    "level": "B1"
+  },
+  {
+    "en": "Ingredient",
+    "es": "Ingrediente",
+    "level": "B1"
+  },
+  {
+    "en": "Boil",
+    "es": "Hervir",
+    "level": "B1"
+  },
+  {
+    "en": "Fry",
+    "es": "Freír",
+    "level": "B1"
+  },
+  {
+    "en": "Bake",
+    "es": "Hornear",
+    "level": "B1"
+  },
+  {
+    "en": "Slice",
+    "es": "Cortar en rodajas",
+    "level": "B1"
+  },
+  {
+    "en": "Mix",
+    "es": "Mezclar",
+    "level": "B1"
+  },
+  {
+    "en": "Taste",
+    "es": "Probar",
+    "level": "B1"
+  },
+  {
+    "en": "Flavour",
+    "es": "Sabor",
+    "level": "B1"
+  },
+  {
+    "en": "Spicy",
+    "es": "Picante",
+    "level": "B1"
+  },
+  {
+    "en": "Raw",
+    "es": "Crudo",
+    "level": "B1"
+  },
+  {
+    "en": "Fresh",
+    "es": "Fresco",
+    "level": "B1"
+  },
+  {
+    "en": "Exercise",
+    "es": "Ejercicio",
+    "level": "B1"
+  },
+  {
+    "en": "Gym",
+    "es": "Gimnasio",
+    "level": "B1"
+  },
+  {
+    "en": "Training",
+    "es": "Entrenamiento",
+    "level": "B1"
+  },
+  {
+    "en": "Match",
+    "es": "Partido",
+    "level": "B1"
+  },
+  {
+    "en": "Score",
+    "es": "Marcador / Anotar",
+    "level": "B1"
+  },
+  {
+    "en": "Champion",
+    "es": "Campeón",
+    "level": "B1"
+  },
+  {
+    "en": "Fit",
+    "es": "En forma",
+    "level": "B1"
+  },
+  {
+    "en": "Strength",
+    "es": "Fuerza",
+    "level": "B1"
+  },
+  {
+    "en": "Effort",
+    "es": "Esfuerzo",
+    "level": "B1"
+  },
+  {
+    "en": "Compete",
+    "es": "Competir",
+    "level": "B1"
+  },
+  {
+    "en": "Warm up",
+    "es": "Calentar",
+    "level": "B1"
+  },
+  {
+    "en": "Forecast",
+    "es": "Pronóstico",
+    "level": "B1"
+  },
+  {
+    "en": "Storm",
+    "es": "Tormenta",
+    "level": "B1"
+  },
+  {
+    "en": "Fog",
+    "es": "Niebla",
+    "level": "B1"
+  },
+  {
+    "en": "Thunder",
+    "es": "Trueno",
+    "level": "B1"
+  },
+  {
+    "en": "Lightning",
+    "es": "Relámpago",
+    "level": "B1"
+  },
+  {
+    "en": "Humid",
+    "es": "Húmedo",
+    "level": "B1"
+  },
+  {
+    "en": "Temperature",
+    "es": "Temperatura",
+    "level": "B1"
+  },
+  {
+    "en": "Flood",
+    "es": "Inundación",
+    "level": "B1"
+  },
+  {
+    "en": "Drought",
+    "es": "Sequía",
+    "level": "B1"
+  },
+  {
+    "en": "Mild",
+    "es": "Templado",
+    "level": "B1"
+  },
+  {
+    "en": "Lively",
+    "es": "Animado",
+    "level": "B1"
+  },
+  {
+    "en": "Ancient",
+    "es": "Antiguo",
+    "level": "B1"
+  },
+  {
+    "en": "Polluted",
+    "es": "Contaminado",
+    "level": "B1"
+  },
+  {
+    "en": "Safe",
+    "es": "Seguro",
+    "level": "B1"
+  },
+  {
+    "en": "Touristy",
+    "es": "Turístico",
+    "level": "B1"
+  },
+  {
+    "en": "Spacious",
+    "es": "Espacioso",
+    "level": "B1"
+  },
+  {
+    "en": "Remote",
+    "es": "Remoto",
+    "level": "B1"
+  },
+  {
+    "en": "View",
+    "es": "Vista",
+    "level": "B1"
+  },
+  {
+    "en": "Atmosphere",
+    "es": "Ambiente",
+    "level": "B1"
+  },
+  {
+    "en": "Emergency",
+    "es": "Emergencia",
+    "level": "B1"
+  },
+  {
+    "en": "Danger",
+    "es": "Peligro",
+    "level": "B1"
+  },
+  {
+    "en": "Accident",
+    "es": "Accidente",
+    "level": "B1"
+  },
+  {
+    "en": "Fire",
+    "es": "Incendio",
+    "level": "B1"
+  },
+  {
+    "en": "Ambulance",
+    "es": "Ambulancia",
+    "level": "B1"
+  },
+  {
+    "en": "Warning",
+    "es": "Advertencia",
+    "level": "B1"
+  },
+  {
+    "en": "Rescue",
+    "es": "Rescatar",
+    "level": "B1"
+  },
+  {
+    "en": "Careful",
+    "es": "Cuidadoso",
+    "level": "B1"
+  },
+  {
+    "en": "Avoid",
+    "es": "Evitar",
+    "level": "B1"
+  },
+  {
+    "en": "Escape",
+    "es": "Escapar",
+    "level": "B1"
+  },
+  {
+    "en": "Get on",
+    "es": "Subir(se) a",
+    "level": "B1"
+  },
+  {
+    "en": "Get off",
+    "es": "Bajar(se) de",
+    "level": "B1"
+  },
+  {
+    "en": "Look after",
+    "es": "Cuidar",
+    "level": "B1"
+  },
+  {
+    "en": "Look up",
+    "es": "Buscar (información)",
+    "level": "B1"
+  },
+  {
+    "en": "Fill in",
+    "es": "Rellenar",
+    "level": "B1"
+  },
+  {
+    "en": "Give back",
+    "es": "Devolver",
+    "level": "B1"
+  },
+  {
+    "en": "Throw away",
+    "es": "Tirar",
+    "level": "B1"
+  },
+  {
+    "en": "Try on",
+    "es": "Probarse",
+    "level": "B1"
+  },
+  {
+    "en": "Calm down",
+    "es": "Calmarse",
+    "level": "B1"
+  },
+  {
+    "en": "Hurry up",
+    "es": "Darse prisa",
+    "level": "B1"
+  },
+  {
+    "en": "Get back",
+    "es": "Regresar",
+    "level": "B1"
+  },
+  {
+    "en": "Tradition",
+    "es": "Tradición",
+    "level": "B1"
+  },
+  {
+    "en": "Custom",
+    "es": "Costumbre",
+    "level": "B1"
+  },
+  {
+    "en": "Festival",
+    "es": "Festival",
+    "level": "B1"
+  },
+  {
+    "en": "Celebrate",
+    "es": "Celebrar",
+    "level": "B1"
+  },
+  {
+    "en": "Religion",
+    "es": "Religión",
+    "level": "B1"
+  },
+  {
+    "en": "Language",
+    "es": "Idioma",
+    "level": "B1"
+  },
+  {
+    "en": "Habit",
+    "es": "Hábito",
+    "level": "B1"
+  },
+  {
+    "en": "Polite",
+    "es": "Cortés",
+    "level": "B1"
+  },
+  {
+    "en": "Rude",
+    "es": "Grosero",
+    "level": "B1"
+  },
+  {
+    "en": "Greeting",
+    "es": "Saludo",
+    "level": "B1"
+  },
+  {
+    "en": "Gift",
+    "es": "Regalo",
+    "level": "B1"
+  },
+  {
+    "en": "Office",
+    "es": "Oficina",
+    "level": "B1"
+  },
+  {
+    "en": "Report",
+    "es": "Informe",
+    "level": "B1"
+  },
+  {
+    "en": "Task",
+    "es": "Tarea",
+    "level": "B1"
+  },
+  {
+    "en": "Project",
+    "es": "Proyecto",
+    "level": "B1"
+  },
+  {
+    "en": "Boss",
+    "es": "Jefe",
+    "level": "B1"
+  },
+  {
+    "en": "Overtime",
+    "es": "Horas extra",
+    "level": "B1"
+  },
+  {
+    "en": "Break",
+    "es": "Descanso",
+    "level": "B1"
+  },
+  {
+    "en": "Promotion",
+    "es": "Ascenso",
+    "level": "B1"
+  },
+  {
+    "en": "Responsible",
+    "es": "Responsable",
+    "level": "B1"
+  },
+  {
+    "en": "Manage",
+    "es": "Gestionar",
+    "level": "B1"
+  },
+  {
+    "en": "Refund",
+    "es": "Reembolso",
+    "level": "B1"
+  },
+  {
+    "en": "Exchange",
+    "es": "Cambio (de producto)",
+    "level": "B1"
+  },
+  {
+    "en": "Complaint",
+    "es": "Queja",
+    "level": "B1"
+  },
+  {
+    "en": "Customer",
+    "es": "Cliente",
+    "level": "B1"
+  },
+  {
+    "en": "Queue",
+    "es": "Fila",
+    "level": "B1"
+  },
+  {
+    "en": "Brand",
+    "es": "Marca",
+    "level": "B1"
+  },
+  {
+    "en": "Guarantee",
+    "es": "Garantía",
+    "level": "B1"
+  },
+  {
+    "en": "Sale",
+    "es": "Rebaja",
+    "level": "B1"
+  },
+  {
+    "en": "Bargain",
+    "es": "Ganga",
+    "level": "B1"
+  },
+  {
+    "en": "Deliver",
+    "es": "Entregar",
+    "level": "B1"
+  },
+  {
+    "en": "Outgoing",
+    "es": "Extrovertido",
+    "level": "B1"
+  },
+  {
+    "en": "Honest",
+    "es": "Honesto",
+    "level": "B1"
+  },
+  {
+    "en": "Lazy",
+    "es": "Perezoso",
+    "level": "B1"
+  },
+  {
+    "en": "Hardworking",
+    "es": "Trabajador",
+    "level": "B1"
+  },
+  {
+    "en": "Generous",
+    "es": "Generoso",
+    "level": "B1"
+  },
+  {
+    "en": "Serious",
+    "es": "Serio",
+    "level": "B1"
+  },
+  {
+    "en": "Patient",
+    "es": "Paciente",
+    "level": "B1"
+  },
+  {
+    "en": "Moody",
+    "es": "De humor cambiante",
+    "level": "B1"
+  },
+  {
+    "en": "Easygoing",
+    "es": "Relajado",
+    "level": "B1"
+  },
+  {
+    "en": "Profile",
+    "es": "Perfil",
+    "level": "B1"
+  },
+  {
+    "en": "Share",
+    "es": "Compartir",
+    "level": "B1"
+  },
+  {
+    "en": "Comment",
+    "es": "Comentar",
+    "level": "B1"
+  },
+  {
+    "en": "Like",
+    "es": "Me gusta",
+    "level": "B1"
+  },
+  {
+    "en": "Upload",
+    "es": "Subir",
+    "level": "B1"
+  },
+  {
+    "en": "Stream",
+    "es": "Transmitir",
+    "level": "B1"
+  },
+  {
+    "en": "Chat",
+    "es": "Chatear",
+    "level": "B1"
+  },
+  {
+    "en": "Subscribe",
+    "es": "Suscribirse",
+    "level": "B1"
+  },
+  {
+    "en": "Username",
+    "es": "Nombre de usuario",
+    "level": "B1"
+  },
+  {
+    "en": "Link",
+    "es": "Enlace",
+    "level": "B1"
+  },
+  {
+    "en": "Suddenly",
+    "es": "De repente",
+    "level": "B1"
+  },
+  {
+    "en": "Meanwhile",
+    "es": "Mientras tanto",
+    "level": "B1"
+  },
+  {
+    "en": "At first",
+    "es": "Al principio",
+    "level": "B1"
+  },
+  {
+    "en": "In the end",
+    "es": "Al final",
+    "level": "B1"
+  },
+  {
+    "en": "After that",
+    "es": "Después de eso",
+    "level": "B1"
+  },
+  {
+    "en": "As soon as",
+    "es": "Tan pronto como",
+    "level": "B1"
+  },
+  {
+    "en": "While",
+    "es": "Mientras",
+    "level": "B1"
+  },
+  {
+    "en": "Eventually",
+    "es": "Finalmente",
+    "level": "B1"
+  },
+  {
+    "en": "Fortunately",
+    "es": "Afortunadamente",
+    "level": "B1"
+  },
+  {
+    "en": "Practice",
+    "es": "Practicar",
+    "level": "B1"
+  },
+  {
+    "en": "Pronounce",
+    "es": "Pronunciar",
+    "level": "B1"
+  },
+  {
+    "en": "Vocabulary",
+    "es": "Vocabulario",
+    "level": "B1"
+  },
+  {
+    "en": "Grammar",
+    "es": "Gramática",
+    "level": "B1"
+  },
+  {
+    "en": "Fluent",
+    "es": "Fluido",
+    "level": "B1"
+  },
+  {
+    "en": "Translate",
+    "es": "Traducir",
+    "level": "B1"
+  },
+  {
+    "en": "Memorize",
+    "es": "Memorizar",
+    "level": "B1"
+  },
+  {
+    "en": "Progress",
+    "es": "Progreso",
+    "level": "B1"
+  },
+  {
+    "en": "Native speaker",
+    "es": "Hablante nativo",
+    "level": "B1"
+  },
+  {
+    "en": "Accent",
+    "es": "Acento",
+    "level": "B1"
+  },
+  {
+    "en": "Confidence",
+    "es": "Confianza",
+    "level": "B1"
+  },
+  {
+    "en": "Headline",
+    "es": "Titular",
+    "level": "B2"
+  },
+  {
+    "en": "Economy",
+    "es": "Economía",
+    "level": "B2"
+  },
+  {
+    "en": "Government",
+    "es": "Gobierno",
+    "level": "B2"
+  },
+  {
+    "en": "Election",
+    "es": "Elección",
+    "level": "B2"
+  },
+  {
+    "en": "Issue",
+    "es": "Asunto / Problema",
+    "level": "B2"
+  },
+  {
+    "en": "Policy",
+    "es": "Política (medida)",
+    "level": "B2"
+  },
+  {
+    "en": "Society",
+    "es": "Sociedad",
+    "level": "B2"
+  },
+  {
+    "en": "Protest",
+    "es": "Protesta",
+    "level": "B2"
+  },
+  {
+    "en": "Crisis",
+    "es": "Crisis",
+    "level": "B2"
+  },
+  {
+    "en": "Reform",
+    "es": "Reforma",
+    "level": "B2"
+  },
+  {
+    "en": "If",
+    "es": "Si",
+    "level": "B2"
+  },
+  {
+    "en": "Would",
+    "es": "Haría / Sería",
+    "level": "B2"
+  },
+  {
+    "en": "Unless",
+    "es": "A menos que",
+    "level": "B2"
+  },
+  {
+    "en": "Otherwise",
+    "es": "De lo contrario",
+    "level": "B2"
+  },
+  {
+    "en": "Provided that",
+    "es": "Siempre que",
+    "level": "B2"
+  },
+  {
+    "en": "In case",
+    "es": "En caso de",
+    "level": "B2"
+  },
+  {
+    "en": "As long as",
+    "es": "Mientras que",
+    "level": "B2"
+  },
+  {
+    "en": "Were",
+    "es": "Fuera / Estuviera",
+    "level": "B2"
+  },
+  {
+    "en": "Suppose",
+    "es": "Supongamos",
+    "level": "B2"
+  },
+  {
+    "en": "Whether",
+    "es": "Si (o no)",
+    "level": "B2"
+  },
+  {
+    "en": "Even if",
+    "es": "Incluso si",
+    "level": "B2"
+  },
+  {
+    "en": "Consequence",
+    "es": "Consecuencia",
+    "level": "B2"
+  },
+  {
+    "en": "A piece of cake",
+    "es": "Pan comido",
+    "level": "B2"
+  },
+  {
+    "en": "Break a leg",
+    "es": "Mucha suerte",
+    "level": "B2"
+  },
+  {
+    "en": "Hit the books",
+    "es": "Ponerse a estudiar",
+    "level": "B2"
+  },
+  {
+    "en": "Under the weather",
+    "es": "Indispuesto",
+    "level": "B2"
+  },
+  {
+    "en": "Once in a blue moon",
+    "es": "Muy de vez en cuando",
+    "level": "B2"
+  },
+  {
+    "en": "Cost an arm and a leg",
+    "es": "Costar un ojo de la cara",
+    "level": "B2"
+  },
+  {
+    "en": "Spill the beans",
+    "es": "Revelar un secreto",
+    "level": "B2"
+  },
+  {
+    "en": "Hang in there",
+    "es": "Aguanta / Resiste",
+    "level": "B2"
+  },
+  {
+    "en": "Out of the blue",
+    "es": "De repente",
+    "level": "B2"
+  },
+  {
+    "en": "Get the hang of it",
+    "es": "Agarrarle el truco",
+    "level": "B2"
+  },
+  {
+    "en": "On the same page",
+    "es": "De acuerdo",
+    "level": "B2"
+  },
+  {
+    "en": "Bite the bullet",
+    "es": "Hacer de tripas corazón",
+    "level": "B2"
+  },
+  {
+    "en": "Furthermore",
+    "es": "Además",
+    "level": "B2"
+  },
+  {
+    "en": "Therefore",
+    "es": "Por lo tanto",
+    "level": "B2"
+  },
+  {
+    "en": "In addition",
+    "es": "Adicionalmente",
+    "level": "B2"
+  },
+  {
+    "en": "On the other hand",
+    "es": "Por otro lado",
+    "level": "B2"
+  },
+  {
+    "en": "To summarize",
+    "es": "Para resumir",
+    "level": "B2"
+  },
+  {
+    "en": "Regarding",
+    "es": "Con respecto a",
+    "level": "B2"
+  },
+  {
+    "en": "I am writing to",
+    "es": "Le escribo para",
+    "level": "B2"
+  },
+  {
+    "en": "Sincerely",
+    "es": "Atentamente",
+    "level": "B2"
+  },
+  {
+    "en": "Attached",
+    "es": "Adjunto",
+    "level": "B2"
+  },
+  {
+    "en": "Request",
+    "es": "Solicitar",
+    "level": "B2"
+  },
+  {
+    "en": "Inform",
+    "es": "Informar",
+    "level": "B2"
+  },
+  {
+    "en": "Consider",
+    "es": "Considerar",
+    "level": "B2"
+  },
+  {
+    "en": "Renewable",
+    "es": "Renovable",
+    "level": "B2"
+  },
+  {
+    "en": "Global warming",
+    "es": "Calentamiento global",
+    "level": "B2"
+  },
+  {
+    "en": "Sustainable",
+    "es": "Sostenible",
+    "level": "B2"
+  },
+  {
+    "en": "Wildlife",
+    "es": "Vida silvestre",
+    "level": "B2"
+  },
+  {
+    "en": "Resources",
+    "es": "Recursos",
+    "level": "B2"
+  },
+  {
+    "en": "Carbon footprint",
+    "es": "Huella de carbono",
+    "level": "B2"
+  },
+  {
+    "en": "Endangered",
+    "es": "En peligro",
+    "level": "B2"
+  },
+  {
+    "en": "Greenhouse gas",
+    "es": "Gas de efecto invernadero",
+    "level": "B2"
+  },
+  {
+    "en": "Ambitious",
+    "es": "Ambicioso/a",
+    "level": "B2"
+  },
+  {
+    "en": "Brave",
+    "es": "Valiente",
+    "level": "B2"
+  },
+  {
+    "en": "Carefree",
+    "es": "Despreocupado/a",
+    "level": "B2"
+  },
+  {
+    "en": "Charming",
+    "es": "Encantador/a",
+    "level": "B2"
+  },
+  {
+    "en": "Cheerful",
+    "es": "Animado/a",
+    "level": "B2"
+  },
+  {
+    "en": "Hard-working",
+    "es": "Trabajador/a",
+    "level": "B2"
+  },
+  {
+    "en": "Laid-back",
+    "es": "Tranquilo/a, relajado/a",
+    "level": "B2"
+  },
+  {
+    "en": "Loyal",
+    "es": "Leal",
+    "level": "B2"
+  },
+  {
+    "en": "Annoying",
+    "es": "Irritante",
+    "level": "B2"
+  },
+  {
+    "en": "Bad-tempered",
+    "es": "Malhumorado/a",
+    "level": "B2"
+  },
+  {
+    "en": "Bitchy",
+    "es": "Maldiciente, venenoso/a",
+    "level": "B2"
+  },
+  {
+    "en": "Cruel",
+    "es": "Cruel",
+    "level": "B2"
+  },
+  {
+    "en": "Dull",
+    "es": "Sin gracia, soso/a",
+    "level": "B2"
+  },
+  {
+    "en": "Mean",
+    "es": "Mezquino/a",
+    "level": "B2"
+  },
+  {
+    "en": "Narrow-minded",
+    "es": "De mente cerrada",
+    "level": "B2"
+  },
+  {
+    "en": "Selfish",
+    "es": "Egoísta",
+    "level": "B2"
+  },
+  {
+    "en": "Stubborn",
+    "es": "Obstinado/a, terco/a",
+    "level": "B2"
+  },
+  {
+    "en": "Two-faced",
+    "es": "Falso/a, de doble cara",
+    "level": "B2"
+  },
+  {
+    "en": "Cautious",
+    "es": "Cauteloso/a",
+    "level": "B2"
+  },
+  {
+    "en": "Conservative",
+    "es": "Conservador/a",
+    "level": "B2"
+  },
+  {
+    "en": "Modest",
+    "es": "Modesto/a",
+    "level": "B2"
+  },
+  {
+    "en": "Naive",
+    "es": "Ingenuo/a",
+    "level": "B2"
+  },
+  {
+    "en": "Naughty",
+    "es": "Travieso/a",
+    "level": "B2"
+  },
+  {
+    "en": "Open-minded",
+    "es": "De mente abierta",
+    "level": "B2"
+  },
+  {
+    "en": "Reliable",
+    "es": "Confiable",
+    "level": "B2"
+  },
+  {
+    "en": "Self-confident",
+    "es": "Seguro/a de sí mismo/a",
+    "level": "B2"
+  },
+  {
+    "en": "Sensible",
+    "es": "Sensato/a (¡NO 'sensible'!)",
+    "level": "B2"
+  },
+  {
+    "en": "Sensitive",
+    "es": "Sensible",
+    "level": "B2"
+  },
+  {
+    "en": "Talkative",
+    "es": "Hablador/a",
+    "level": "B2"
+  },
+  {
+    "en": "Weird",
+    "es": "Raro/a, extraño/a",
+    "level": "B2"
+  },
+  {
+    "en": "Of medium height",
+    "es": "De estatura mediana",
+    "level": "B2"
+  },
+  {
+    "en": "Fat",
+    "es": "Gordo/a",
+    "level": "B2"
+  },
+  {
+    "en": "Thin",
+    "es": "Flaco/a, delgado/a",
+    "level": "B2"
+  },
+  {
+    "en": "Chubby",
+    "es": "Rechoncho/a",
+    "level": "B2"
+  },
+  {
+    "en": "Ugly",
+    "es": "Feo/a",
+    "level": "B2"
+  },
+  {
+    "en": "Attractive",
+    "es": "Atractivo/a",
+    "level": "B2"
+  },
+  {
+    "en": "Sexy",
+    "es": "Sexy",
+    "level": "B2"
+  },
+  {
+    "en": "Elegant",
+    "es": "Elegante",
+    "level": "B2"
+  },
+  {
+    "en": "Company",
+    "es": "Empresa",
+    "level": "B2"
+  },
+  {
+    "en": "Profit",
+    "es": "Ganancia",
+    "level": "B2"
+  },
+  {
+    "en": "Loss",
+    "es": "Pérdida",
+    "level": "B2"
+  },
+  {
+    "en": "Investment",
+    "es": "Inversión",
+    "level": "B2"
+  },
+  {
+    "en": "Competition",
+    "es": "Competencia",
+    "level": "B2"
+  },
+  {
+    "en": "Demand",
+    "es": "Demanda",
+    "level": "B2"
+  },
+  {
+    "en": "Supply",
+    "es": "Oferta / Suministro",
+    "level": "B2"
+  },
+  {
+    "en": "Revenue",
+    "es": "Ingresos",
+    "level": "B2"
+  },
+  {
+    "en": "Launch",
+    "es": "Lanzar",
+    "level": "B2"
+  },
+  {
+    "en": "Research",
+    "es": "Investigación",
+    "level": "B2"
+  },
+  {
+    "en": "Experiment",
+    "es": "Experimento",
+    "level": "B2"
+  },
+  {
+    "en": "Theory",
+    "es": "Teoría",
+    "level": "B2"
+  },
+  {
+    "en": "Evidence",
+    "es": "Evidencia",
+    "level": "B2"
+  },
+  {
+    "en": "Data",
+    "es": "Datos",
+    "level": "B2"
+  },
+  {
+    "en": "Discovery",
+    "es": "Descubrimiento",
+    "level": "B2"
+  },
+  {
+    "en": "Cell",
+    "es": "Célula",
+    "level": "B2"
+  },
+  {
+    "en": "Brain",
+    "es": "Cerebro",
+    "level": "B2"
+  },
+  {
+    "en": "Disease",
+    "es": "Enfermedad",
+    "level": "B2"
+  },
+  {
+    "en": "Cure",
+    "es": "Cura",
+    "level": "B2"
+  },
+  {
+    "en": "Measure",
+    "es": "Medir",
+    "level": "B2"
+  },
+  {
+    "en": "Prove",
+    "es": "Probar / Demostrar",
+    "level": "B2"
+  },
+  {
+    "en": "Law",
+    "es": "Ley",
+    "level": "B2"
+  },
+  {
+    "en": "Crime",
+    "es": "Delito",
+    "level": "B2"
+  },
+  {
+    "en": "Court",
+    "es": "Tribunal",
+    "level": "B2"
+  },
+  {
+    "en": "Judge",
+    "es": "Juez",
+    "level": "B2"
+  },
+  {
+    "en": "Witness",
+    "es": "Testigo",
+    "level": "B2"
+  },
+  {
+    "en": "Guilty",
+    "es": "Culpable",
+    "level": "B2"
+  },
+  {
+    "en": "Innocent",
+    "es": "Inocente",
+    "level": "B2"
+  },
+  {
+    "en": "Punishment",
+    "es": "Castigo",
+    "level": "B2"
+  },
+  {
+    "en": "Arrest",
+    "es": "Arrestar",
+    "level": "B2"
+  },
+  {
+    "en": "Trial",
+    "es": "Juicio",
+    "level": "B2"
+  },
+  {
+    "en": "Thoughtful",
+    "es": "Considerado",
+    "level": "B2"
+  },
+  {
+    "en": "Put up with",
+    "es": "Tolerar / Aguantar",
+    "level": "B2"
+  },
+  {
+    "en": "Come up with",
+    "es": "Idear / Proponer",
+    "level": "B2"
+  },
+  {
+    "en": "Look forward to",
+    "es": "Esperar con ganas",
+    "level": "B2"
+  },
+  {
+    "en": "Get along with",
+    "es": "Llevarse bien con",
+    "level": "B2"
+  },
+  {
+    "en": "Run out of",
+    "es": "Quedarse sin",
+    "level": "B2"
+  },
+  {
+    "en": "Take after",
+    "es": "Parecerse a",
+    "level": "B2"
+  },
+  {
+    "en": "Bring up",
+    "es": "Mencionar / Criar",
+    "level": "B2"
+  },
+  {
+    "en": "Carry out",
+    "es": "Llevar a cabo",
+    "level": "B2"
+  },
+  {
+    "en": "Turn down",
+    "es": "Rechazar",
+    "level": "B2"
+  },
+  {
+    "en": "Point out",
+    "es": "Señalar",
+    "level": "B2"
+  },
+  {
+    "en": "Set up",
+    "es": "Establecer / Montar",
+    "level": "B2"
+  },
+  {
+    "en": "Work out",
+    "es": "Resolver / Ejercitarse",
+    "level": "B2"
+  },
+  {
+    "en": "Citizen",
+    "es": "Ciudadano",
+    "level": "B2"
+  },
+  {
+    "en": "Rights",
+    "es": "Derechos",
+    "level": "B2"
+  },
+  {
+    "en": "Equality",
+    "es": "Igualdad",
+    "level": "B2"
+  },
+  {
+    "en": "Freedom",
+    "es": "Libertad",
+    "level": "B2"
+  },
+  {
+    "en": "Vote",
+    "es": "Votar",
+    "level": "B2"
+  },
+  {
+    "en": "Leader",
+    "es": "Líder",
+    "level": "B2"
+  },
+  {
+    "en": "Community",
+    "es": "Comunidad",
+    "level": "B2"
+  },
+  {
+    "en": "Justice",
+    "es": "Justicia",
+    "level": "B2"
+  },
+  {
+    "en": "Poverty",
+    "es": "Pobreza",
+    "level": "B2"
+  },
+  {
+    "en": "Welfare",
+    "es": "Bienestar",
+    "level": "B2"
+  },
+  {
+    "en": "Debate",
+    "es": "Debate",
+    "level": "B2"
+  },
+  {
+    "en": "Majority",
+    "es": "Mayoría",
+    "level": "B2"
+  },
+  {
+    "en": "Diet",
+    "es": "Dieta",
+    "level": "B2"
+  },
+  {
+    "en": "Stress",
+    "es": "Estrés",
+    "level": "B2"
+  },
+  {
+    "en": "Balance",
+    "es": "Equilibrio",
+    "level": "B2"
+  },
+  {
+    "en": "Mental health",
+    "es": "Salud mental",
+    "level": "B2"
+  },
+  {
+    "en": "Wellbeing",
+    "es": "Bienestar",
+    "level": "B2"
+  },
+  {
+    "en": "Quit",
+    "es": "Dejar (un hábito)",
+    "level": "B2"
+  },
+  {
+    "en": "Routine",
+    "es": "Rutina",
+    "level": "B2"
+  },
+  {
+    "en": "Browse",
+    "es": "Navegar",
+    "level": "B2"
+  },
+  {
+    "en": "Post",
+    "es": "Publicar / Publicación",
+    "level": "B2"
+  },
+  {
+    "en": "Follower",
+    "es": "Seguidor",
+    "level": "B2"
+  },
+  {
+    "en": "Privacy",
+    "es": "Privacidad",
+    "level": "B2"
+  },
+  {
+    "en": "Content",
+    "es": "Contenido",
+    "level": "B2"
+  },
+  {
+    "en": "Streaming",
+    "es": "Transmisión",
+    "level": "B2"
+  },
+  {
+    "en": "Notification",
+    "es": "Notificación",
+    "level": "B2"
+  },
+  {
+    "en": "Trend",
+    "es": "Tendencia",
+    "level": "B2"
+  },
+  {
+    "en": "Scroll",
+    "es": "Desplazar",
+    "level": "B2"
+  },
+  {
+    "en": "Influencer",
+    "es": "Influencer",
+    "level": "B2"
+  },
+  {
+    "en": "Fake news",
+    "es": "Noticias falsas",
+    "level": "B2"
+  },
+  {
+    "en": "Addiction",
+    "es": "Adicción",
+    "level": "B2"
+  },
+  {
+    "en": "Destination",
+    "es": "Destino",
+    "level": "B2"
+  },
+  {
+    "en": "Tourist",
+    "es": "Turista",
+    "level": "B2"
+  },
+  {
+    "en": "Sightseeing",
+    "es": "Turismo (visitar lugares)",
+    "level": "B2"
+  },
+  {
+    "en": "Landmark",
+    "es": "Monumento / Punto de referencia",
+    "level": "B2"
+  },
+  {
+    "en": "Souvenir",
+    "es": "Recuerdo",
+    "level": "B2"
+  },
+  {
+    "en": "Local",
+    "es": "Local",
+    "level": "B2"
+  },
+  {
+    "en": "Heritage",
+    "es": "Patrimonio",
+    "level": "B2"
+  },
+  {
+    "en": "Adventure",
+    "es": "Aventura",
+    "level": "B2"
+  },
+  {
+    "en": "Journey",
+    "es": "Viaje / Trayecto",
+    "level": "B2"
+  },
+  {
+    "en": "Diverse",
+    "es": "Diverso",
+    "level": "B2"
+  },
+  {
+    "en": "Authentic",
+    "es": "Auténtico",
+    "level": "B2"
+  },
+  {
+    "en": "Artist",
+    "es": "Artista",
+    "level": "B2"
+  },
+  {
+    "en": "Gallery",
+    "es": "Galería",
+    "level": "B2"
+  },
+  {
+    "en": "Exhibition",
+    "es": "Exposición",
+    "level": "B2"
+  },
+  {
+    "en": "Melody",
+    "es": "Melodía",
+    "level": "B2"
+  },
+  {
+    "en": "Lyrics",
+    "es": "Letra",
+    "level": "B2"
+  },
+  {
+    "en": "Instrument",
+    "es": "Instrumento",
+    "level": "B2"
+  },
+  {
+    "en": "Perform",
+    "es": "Interpretar / Actuar",
+    "level": "B2"
+  },
+  {
+    "en": "Creative",
+    "es": "Creativo",
+    "level": "B2"
+  },
+  {
+    "en": "Inspire",
+    "es": "Inspirar",
+    "level": "B2"
+  },
+  {
+    "en": "Talent",
+    "es": "Talento",
+    "level": "B2"
+  },
+  {
+    "en": "Masterpiece",
+    "es": "Obra maestra",
+    "level": "B2"
+  },
+  {
+    "en": "Outstanding",
+    "es": "Sobresaliente",
+    "level": "B2"
+  },
+  {
+    "en": "Remarkable",
+    "es": "Notable",
+    "level": "B2"
+  },
+  {
+    "en": "Disappointing",
+    "es": "Decepcionante",
+    "level": "B2"
+  },
+  {
+    "en": "Overwhelming",
+    "es": "Abrumador",
+    "level": "B2"
+  },
+  {
+    "en": "Reluctant",
+    "es": "Reacio",
+    "level": "B2"
+  },
+  {
+    "en": "Genuine",
+    "es": "Genuino",
+    "level": "B2"
+  },
+  {
+    "en": "Crucial",
+    "es": "Crucial",
+    "level": "B2"
+  },
+  {
+    "en": "Inevitable",
+    "es": "Inevitable",
+    "level": "B2"
+  },
+  {
+    "en": "Vague",
+    "es": "Vago",
+    "level": "B2"
+  },
+  {
+    "en": "Thorough",
+    "es": "Minucioso",
+    "level": "B2"
+  },
+  {
+    "en": "Demanding",
+    "es": "Exigente",
+    "level": "B2"
+  },
+  {
+    "en": "Worthwhile",
+    "es": "Que vale la pena",
+    "level": "B2"
+  },
+  {
+    "en": "Journalist",
+    "es": "Periodista",
+    "level": "B2"
+  },
+  {
+    "en": "Source",
+    "es": "Fuente",
+    "level": "B2"
+  },
+  {
+    "en": "Coverage",
+    "es": "Cobertura",
+    "level": "B2"
+  },
+  {
+    "en": "Bias",
+    "es": "Sesgo",
+    "level": "B2"
+  },
+  {
+    "en": "Broadcast",
+    "es": "Emisión",
+    "level": "B2"
+  },
+  {
+    "en": "Editor",
+    "es": "Editor",
+    "level": "B2"
+  },
+  {
+    "en": "Article",
+    "es": "Artículo",
+    "level": "B2"
+  },
+  {
+    "en": "Censorship",
+    "es": "Censura",
+    "level": "B2"
+  },
+  {
+    "en": "Investigate",
+    "es": "Investigar",
+    "level": "B2"
+  },
+  {
+    "en": "Statement",
+    "es": "Declaración",
+    "level": "B2"
+  },
+  {
+    "en": "Anxious",
+    "es": "Ansioso",
+    "level": "B2"
+  },
+  {
+    "en": "Grateful",
+    "es": "Agradecido",
+    "level": "B2"
+  },
+  {
+    "en": "Frustrated",
+    "es": "Frustrado",
+    "level": "B2"
+  },
+  {
+    "en": "Overwhelmed",
+    "es": "Abrumado",
+    "level": "B2"
+  },
+  {
+    "en": "Jealous",
+    "es": "Celoso",
+    "level": "B2"
+  },
+  {
+    "en": "Embarrassed",
+    "es": "Avergonzado",
+    "level": "B2"
+  },
+  {
+    "en": "Relieved",
+    "es": "Aliviado",
+    "level": "B2"
+  },
+  {
+    "en": "Disappointed",
+    "es": "Decepcionado",
+    "level": "B2"
+  },
+  {
+    "en": "Eager",
+    "es": "Ansioso (con ganas)",
+    "level": "B2"
+  },
+  {
+    "en": "Calm",
+    "es": "Tranquilo",
+    "level": "B2"
+  },
+  {
+    "en": "Resentful",
+    "es": "Resentido",
+    "level": "B2"
+  },
+  {
+    "en": "Lecture",
+    "es": "Conferencia / Clase magistral",
+    "level": "B2"
+  },
+  {
+    "en": "Assignment",
+    "es": "Trabajo / Tarea",
+    "level": "B2"
+  },
+  {
+    "en": "Scholarship",
+    "es": "Beca",
+    "level": "B2"
+  },
+  {
+    "en": "Curriculum",
+    "es": "Plan de estudios",
+    "level": "B2"
+  },
+  {
+    "en": "Tuition",
+    "es": "Matrícula",
+    "level": "B2"
+  },
+  {
+    "en": "Graduate",
+    "es": "Graduarse",
+    "level": "B2"
+  },
+  {
+    "en": "Thesis",
+    "es": "Tesis",
+    "level": "B2"
+  },
+  {
+    "en": "Faculty",
+    "es": "Facultad / Profesorado",
+    "level": "B2"
+  },
+  {
+    "en": "Semester",
+    "es": "Semestre",
+    "level": "B2"
+  },
+  {
+    "en": "Plagiarism",
+    "es": "Plagio",
+    "level": "B2"
+  },
+  {
+    "en": "Qualification",
+    "es": "Titulación",
+    "level": "B2"
+  },
+  {
+    "en": "Behaviour",
+    "es": "Comportamiento",
+    "level": "B2"
+  },
+  {
+    "en": "Motivation",
+    "es": "Motivación",
+    "level": "B2"
+  },
+  {
+    "en": "Memory",
+    "es": "Memoria",
+    "level": "B2"
+  },
+  {
+    "en": "Attitude",
+    "es": "Actitud",
+    "level": "B2"
+  },
+  {
+    "en": "Perception",
+    "es": "Percepción",
+    "level": "B2"
+  },
+  {
+    "en": "Awareness",
+    "es": "Conciencia",
+    "level": "B2"
+  },
+  {
+    "en": "Mindset",
+    "es": "Mentalidad",
+    "level": "B2"
+  },
+  {
+    "en": "Cope",
+    "es": "Afrontar",
+    "level": "B2"
+  },
+  {
+    "en": "Trigger",
+    "es": "Desencadenar",
+    "level": "B2"
+  },
+  {
+    "en": "Self-esteem",
+    "es": "Autoestima",
+    "level": "B2"
+  },
+  {
+    "en": "Reaction",
+    "es": "Reacción",
+    "level": "B2"
+  },
+  {
+    "en": "As a result",
+    "es": "Como resultado",
+    "level": "B2"
+  },
+  {
+    "en": "In contrast",
+    "es": "En contraste",
+    "level": "B2"
+  },
+  {
+    "en": "For instance",
+    "es": "Por ejemplo",
+    "level": "B2"
+  },
+  {
+    "en": "Moreover",
+    "es": "Además",
+    "level": "B2"
+  },
+  {
+    "en": "In other words",
+    "es": "En otras palabras",
+    "level": "B2"
+  },
+  {
+    "en": "On the whole",
+    "es": "En conjunto",
+    "level": "B2"
+  },
+  {
+    "en": "As far as",
+    "es": "En cuanto a",
+    "level": "B2"
+  },
+  {
+    "en": "To begin with",
+    "es": "Para empezar",
+    "level": "B2"
+  },
+  {
+    "en": "In conclusion",
+    "es": "En conclusión",
+    "level": "B2"
+  },
+  {
+    "en": "Apart from",
+    "es": "Aparte de",
+    "level": "B2"
+  },
+  {
+    "en": "Due to",
+    "es": "Debido a",
+    "level": "B2"
+  },
+  {
+    "en": "Whereas",
+    "es": "Mientras que",
+    "level": "B2"
+  },
+  {
+    "en": "Offer",
+    "es": "Oferta",
+    "level": "B2"
+  },
+  {
+    "en": "Compromise",
+    "es": "Acuerdo / Ceder",
+    "level": "B2"
+  },
+  {
+    "en": "Agreement",
+    "es": "Acuerdo",
+    "level": "B2"
+  },
+  {
+    "en": "Condition",
+    "es": "Condición",
+    "level": "B2"
+  },
+  {
+    "en": "Proposal",
+    "es": "Propuesta",
+    "level": "B2"
+  },
+  {
+    "en": "Deal",
+    "es": "Trato",
+    "level": "B2"
+  },
+  {
+    "en": "Counteroffer",
+    "es": "Contraoferta",
+    "level": "B2"
+  },
+  {
+    "en": "Flexible",
+    "es": "Flexible",
+    "level": "B2"
+  },
+  {
+    "en": "Mutual",
+    "es": "Mutuo",
+    "level": "B2"
+  },
+  {
+    "en": "Settle",
+    "es": "Resolver / Acordar",
+    "level": "B2"
+  },
+  {
+    "en": "Terms",
+    "es": "Condiciones",
+    "level": "B2"
+  },
+  {
+    "en": "Consequently",
+    "es": "Por consiguiente",
+    "level": "C1"
+  },
+  {
+    "en": "Nevertheless",
+    "es": "No obstante",
+    "level": "C1"
+  },
+  {
+    "en": "Hypothesis",
+    "es": "Hipótesis",
+    "level": "C1"
+  },
+  {
+    "en": "Significant",
+    "es": "Significativo",
+    "level": "C1"
+  },
+  {
+    "en": "To assess",
+    "es": "Evaluar",
+    "level": "C1"
+  },
+  {
+    "en": "To imply",
+    "es": "Implicar",
+    "level": "C1"
+  },
+  {
+    "en": "Comprehensive",
+    "es": "Exhaustivo",
+    "level": "C1"
+  },
+  {
+    "en": "Empirical",
+    "es": "Empírico",
+    "level": "C1"
+  },
+  {
+    "en": "Framework",
+    "es": "Marco (teórico)",
+    "level": "C1"
+  },
+  {
+    "en": "To derive",
+    "es": "Derivar / Deducir",
+    "level": "C1"
+  },
+  {
+    "en": "Underlying",
+    "es": "Subyacente",
+    "level": "C1"
+  },
+  {
+    "en": "Had I known",
+    "es": "De haber sabido",
+    "level": "C1"
+  },
+  {
+    "en": "Inversion",
+    "es": "Inversión",
+    "level": "C1"
+  },
+  {
+    "en": "Not only",
+    "es": "No solo",
+    "level": "C1"
+  },
+  {
+    "en": "Seldom",
+    "es": "Rara vez",
+    "level": "C1"
+  },
+  {
+    "en": "Were it not for",
+    "es": "De no ser por",
+    "level": "C1"
+  },
+  {
+    "en": "Hardly",
+    "es": "Apenas",
+    "level": "C1"
+  },
+  {
+    "en": "No sooner",
+    "es": "Apenas / Tan pronto",
+    "level": "C1"
+  },
+  {
+    "en": "Subordinate",
+    "es": "Subordinado",
+    "level": "C1"
+  },
+  {
+    "en": "Should you need",
+    "es": "Si necesitara",
+    "level": "C1"
+  },
+  {
+    "en": "Little did he know",
+    "es": "Poco sabía él",
+    "level": "C1"
+  },
+  {
+    "en": "Under no circumstances",
+    "es": "Bajo ninguna circunstancia",
+    "level": "C1"
+  },
+  {
+    "en": "Only then",
+    "es": "Solo entonces",
+    "level": "C1"
+  },
+  {
+    "en": "I would argue that",
+    "es": "Yo sostendría que",
+    "level": "C1"
+  },
+  {
+    "en": "On the contrary",
+    "es": "Por el contrario",
+    "level": "C1"
+  },
+  {
+    "en": "To play devil's advocate",
+    "es": "Hacer de abogado del diablo",
+    "level": "C1"
+  },
+  {
+    "en": "A compelling case",
+    "es": "Un argumento convincente",
+    "level": "C1"
+  },
+  {
+    "en": "To concede",
+    "es": "Conceder / Admitir",
+    "level": "C1"
+  },
+  {
+    "en": "Granted",
+    "es": "Es cierto que",
+    "level": "C1"
+  },
+  {
+    "en": "To refute",
+    "es": "Refutar",
+    "level": "C1"
+  },
+  {
+    "en": "By and large",
+    "es": "En general",
+    "level": "C1"
+  },
+  {
+    "en": "To put it bluntly",
+    "es": "Para decirlo sin rodeos",
+    "level": "C1"
+  },
+  {
+    "en": "With all due respect",
+    "es": "Con todo respeto",
+    "level": "C1"
+  },
+  {
+    "en": "That said",
+    "es": "Dicho esto",
+    "level": "C1"
+  },
+  {
+    "en": "To bear in mind",
+    "es": "Tener en cuenta",
+    "level": "C1"
+  },
+  {
+    "en": "Stakeholder",
+    "es": "Parte interesada",
+    "level": "C1"
+  },
+  {
+    "en": "Leverage",
+    "es": "Aprovechar",
+    "level": "C1"
+  },
+  {
+    "en": "Deliverable",
+    "es": "Entregable",
+    "level": "C1"
+  },
+  {
+    "en": "Streamline",
+    "es": "Optimizar",
+    "level": "C1"
+  },
+  {
+    "en": "Negotiate",
+    "es": "Negociar",
+    "level": "C1"
+  },
+  {
+    "en": "Milestone",
+    "es": "Hito",
+    "level": "C1"
+  },
+  {
+    "en": "Outcome",
+    "es": "Resultado",
+    "level": "C1"
+  },
+  {
+    "en": "Strategy",
+    "es": "Estrategia",
+    "level": "C1"
+  },
+  {
+    "en": "Efficiency",
+    "es": "Eficiencia",
+    "level": "C1"
+  },
+  {
+    "en": "Accountability",
+    "es": "Responsabilidad",
+    "level": "C1"
+  },
+  {
+    "en": "Scope",
+    "es": "Alcance",
+    "level": "C1"
+  },
+  {
+    "en": "Feasible",
+    "es": "Viable",
+    "level": "C1"
+  },
+  {
+    "en": "Arguably",
+    "es": "Podría decirse que",
+    "level": "C1"
+  },
+  {
+    "en": "Albeit",
+    "es": "Aunque",
+    "level": "C1"
+  },
+  {
+    "en": "To a certain extent",
+    "es": "Hasta cierto punto",
+    "level": "C1"
+  },
+  {
+    "en": "Notwithstanding",
+    "es": "A pesar de",
+    "level": "C1"
+  },
+  {
+    "en": "Inevitably",
+    "es": "Inevitablemente",
+    "level": "C1"
+  },
+  {
+    "en": "Subtle",
+    "es": "Sutil",
+    "level": "C1"
+  },
+  {
+    "en": "Profound",
+    "es": "Profundo",
+    "level": "C1"
+  },
+  {
+    "en": "Ambiguous",
+    "es": "Ambiguo",
+    "level": "C1"
+  },
+  {
+    "en": "Compelling",
+    "es": "Convincente",
+    "level": "C1"
+  },
+  {
+    "en": "Intricate",
+    "es": "Intrincado",
+    "level": "C1"
+  },
+  {
+    "en": "To grasp",
+    "es": "Captar / Comprender",
+    "level": "C1"
+  },
+  {
+    "en": "Insight",
+    "es": "Perspicacia / Visión",
+    "level": "C1"
+  },
+  {
+    "en": "To cut corners",
+    "es": "Hacer las cosas a medias",
+    "level": "C1"
+  },
+  {
+    "en": "The bottom line",
+    "es": "Lo esencial / El resultado final",
+    "level": "C1"
+  },
+  {
+    "en": "To be on the fence",
+    "es": "Estar indeciso",
+    "level": "C1"
+  },
+  {
+    "en": "A blessing in disguise",
+    "es": "Un mal que vino para bien",
+    "level": "C1"
+  },
+  {
+    "en": "To take it with a grain of salt",
+    "es": "Tomarlo con cautela",
+    "level": "C1"
+  },
+  {
+    "en": "To go the extra mile",
+    "es": "Hacer un esfuerzo adicional",
+    "level": "C1"
+  },
+  {
+    "en": "To be in the same boat",
+    "es": "Estar en la misma situación",
+    "level": "C1"
+  },
+  {
+    "en": "To beat around the bush",
+    "es": "Andarse por las ramas",
+    "level": "C1"
+  },
+  {
+    "en": "To call it a day",
+    "es": "Dar por terminado",
+    "level": "C1"
+  },
+  {
+    "en": "Food for thought",
+    "es": "Algo para reflexionar",
+    "level": "C1"
+  },
+  {
+    "en": "To touch base",
+    "es": "Ponerse en contacto",
+    "level": "C1"
+  },
+  {
+    "en": "The tip of the iceberg",
+    "es": "La punta del iceberg",
+    "level": "C1"
+  },
+  {
+    "en": "Purpose",
+    "es": "Propósito",
+    "level": "C1"
+  },
+  {
+    "en": "Identity",
+    "es": "Identidad",
+    "level": "C1"
+  },
+  {
+    "en": "Consciousness",
+    "es": "Conciencia",
+    "level": "C1"
+  },
+  {
+    "en": "Morality",
+    "es": "Moralidad",
+    "level": "C1"
+  },
+  {
+    "en": "Resilience",
+    "es": "Resiliencia",
+    "level": "C1"
+  },
+  {
+    "en": "Ambiguity",
+    "es": "Ambigüedad",
+    "level": "C1"
+  },
+  {
+    "en": "Legacy",
+    "es": "Legado",
+    "level": "C1"
+  },
+  {
+    "en": "Wisdom",
+    "es": "Sabiduría",
+    "level": "C1"
+  },
+  {
+    "en": "Dignity",
+    "es": "Dignidad",
+    "level": "C1"
+  },
+  {
+    "en": "Novel",
+    "es": "Novela",
+    "level": "C1"
+  },
+  {
+    "en": "Author",
+    "es": "Autor",
+    "level": "C1"
+  },
+  {
+    "en": "Character",
+    "es": "Personaje",
+    "level": "C1"
+  },
+  {
+    "en": "Metaphor",
+    "es": "Metáfora",
+    "level": "C1"
+  },
+  {
+    "en": "Symbolism",
+    "es": "Simbolismo",
+    "level": "C1"
+  },
+  {
+    "en": "Genre",
+    "es": "Género",
+    "level": "C1"
+  },
+  {
+    "en": "Narrative",
+    "es": "Narrativa",
+    "level": "C1"
+  },
+  {
+    "en": "Aesthetic",
+    "es": "Estético",
+    "level": "C1"
+  },
+  {
+    "en": "Portray",
+    "es": "Retratar",
+    "level": "C1"
+  },
+  {
+    "en": "Interpretation",
+    "es": "Interpretación",
+    "level": "C1"
+  },
+  {
+    "en": "Theme",
+    "es": "Tema",
+    "level": "C1"
+  },
+  {
+    "en": "Methodology",
+    "es": "Metodología",
+    "level": "C1"
+  },
+  {
+    "en": "Variable",
+    "es": "Variable",
+    "level": "C1"
+  },
+  {
+    "en": "Correlation",
+    "es": "Correlación",
+    "level": "C1"
+  },
+  {
+    "en": "Sample",
+    "es": "Muestra",
+    "level": "C1"
+  },
+  {
+    "en": "Findings",
+    "es": "Hallazgos",
+    "level": "C1"
+  },
+  {
+    "en": "Conclusion",
+    "es": "Conclusión",
+    "level": "C1"
+  },
+  {
+    "en": "Validate",
+    "es": "Validar",
+    "level": "C1"
+  },
+  {
+    "en": "Estimate",
+    "es": "Estimar",
+    "level": "C1"
+  },
+  {
+    "en": "Limitation",
+    "es": "Limitación",
+    "level": "C1"
+  },
+  {
+    "en": "Formal",
+    "es": "Formal",
+    "level": "C1"
+  },
+  {
+    "en": "Informal",
+    "es": "Informal",
+    "level": "C1"
+  },
+  {
+    "en": "Slang",
+    "es": "Jerga",
+    "level": "C1"
+  },
+  {
+    "en": "Tone",
+    "es": "Tono",
+    "level": "C1"
+  },
+  {
+    "en": "Euphemism",
+    "es": "Eufemismo",
+    "level": "C1"
+  },
+  {
+    "en": "Connotation",
+    "es": "Connotación",
+    "level": "C1"
+  },
+  {
+    "en": "Bluntly",
+    "es": "Sin rodeos",
+    "level": "C1"
+  },
+  {
+    "en": "Tactfully",
+    "es": "Con tacto",
+    "level": "C1"
+  },
+  {
+    "en": "Understatement",
+    "es": "Atenuación",
+    "level": "C1"
+  },
+  {
+    "en": "Sarcasm",
+    "es": "Sarcasmo",
+    "level": "C1"
+  },
+  {
+    "en": "Diplomatic",
+    "es": "Diplomático",
+    "level": "C1"
+  },
+  {
+    "en": "Make a decision",
+    "es": "Tomar una decisión",
+    "level": "C1"
+  },
+  {
+    "en": "Take responsibility",
+    "es": "Asumir la responsabilidad",
+    "level": "C1"
+  },
+  {
+    "en": "Pay attention",
+    "es": "Prestar atención",
+    "level": "C1"
+  },
+  {
+    "en": "Reach a conclusion",
+    "es": "Llegar a una conclusión",
+    "level": "C1"
+  },
+  {
+    "en": "Raise awareness",
+    "es": "Concienciar",
+    "level": "C1"
+  },
+  {
+    "en": "Meet a deadline",
+    "es": "Cumplir un plazo",
+    "level": "C1"
+  },
+  {
+    "en": "Draw a comparison",
+    "es": "Establecer una comparación",
+    "level": "C1"
+  },
+  {
+    "en": "Bear in mind",
+    "es": "Tener presente",
+    "level": "C1"
+  },
+  {
+    "en": "Make progress",
+    "es": "Avanzar / Progresar",
+    "level": "C1"
+  },
+  {
+    "en": "Set a goal",
+    "es": "Fijar una meta",
+    "level": "C1"
+  },
+  {
+    "en": "Take into account",
+    "es": "Tomar en cuenta",
+    "level": "C1"
+  },
+  {
+    "en": "Have an impact",
+    "es": "Tener un impacto",
+    "level": "C1"
+  },
+  {
+    "en": "Inequality",
+    "es": "Desigualdad",
+    "level": "C1"
+  },
+  {
+    "en": "Migration",
+    "es": "Migración",
+    "level": "C1"
+  },
+  {
+    "en": "Sustainability",
+    "es": "Sostenibilidad",
+    "level": "C1"
+  },
+  {
+    "en": "Globalization",
+    "es": "Globalización",
+    "level": "C1"
+  },
+  {
+    "en": "Humanitarian",
+    "es": "Humanitario",
+    "level": "C1"
+  },
+  {
+    "en": "Infrastructure",
+    "es": "Infraestructura",
+    "level": "C1"
+  },
+  {
+    "en": "Pandemic",
+    "es": "Pandemia",
+    "level": "C1"
+  },
+  {
+    "en": "Diplomacy",
+    "es": "Diplomacia",
+    "level": "C1"
+  },
+  {
+    "en": "Sanctions",
+    "es": "Sanciones",
+    "level": "C1"
+  },
+  {
+    "en": "Aid",
+    "es": "Ayuda",
+    "level": "C1"
+  },
+  {
+    "en": "Refugee",
+    "es": "Refugiado",
+    "level": "C1"
+  },
+  {
+    "en": "To undermine",
+    "es": "Socavar",
+    "level": "C1"
+  },
+  {
+    "en": "To enhance",
+    "es": "Mejorar / Realzar",
+    "level": "C1"
+  },
+  {
+    "en": "To mitigate",
+    "es": "Mitigar",
+    "level": "C1"
+  },
+  {
+    "en": "To advocate",
+    "es": "Abogar por",
+    "level": "C1"
+  },
+  {
+    "en": "To undertake",
+    "es": "Emprender",
+    "level": "C1"
+  },
+  {
+    "en": "To allocate",
+    "es": "Asignar",
+    "level": "C1"
+  },
+  {
+    "en": "To foster",
+    "es": "Fomentar",
+    "level": "C1"
+  },
+  {
+    "en": "To compel",
+    "es": "Obligar",
+    "level": "C1"
+  },
+  {
+    "en": "To overshadow",
+    "es": "Eclipsar",
+    "level": "C1"
+  },
+  {
+    "en": "To reconcile",
+    "es": "Reconciliar",
+    "level": "C1"
+  },
+  {
+    "en": "To exacerbate",
+    "es": "Agravar",
+    "level": "C1"
+  },
+  {
+    "en": "To yield",
+    "es": "Producir / Ceder",
+    "level": "C1"
+  },
+  {
+    "en": "Inflation",
+    "es": "Inflación",
+    "level": "C1"
+  },
+  {
+    "en": "Recession",
+    "es": "Recesión",
+    "level": "C1"
+  },
+  {
+    "en": "Asset",
+    "es": "Activo",
+    "level": "C1"
+  },
+  {
+    "en": "Liability",
+    "es": "Pasivo",
+    "level": "C1"
+  },
+  {
+    "en": "Shareholder",
+    "es": "Accionista",
+    "level": "C1"
+  },
+  {
+    "en": "Interest rate",
+    "es": "Tasa de interés",
+    "level": "C1"
+  },
+  {
+    "en": "Capital",
+    "es": "Capital",
+    "level": "C1"
+  },
+  {
+    "en": "Fiscal",
+    "es": "Fiscal",
+    "level": "C1"
+  },
+  {
+    "en": "Volatile",
+    "es": "Volátil",
+    "level": "C1"
+  },
+  {
+    "en": "Diversify",
+    "es": "Diversificar",
+    "level": "C1"
+  },
+  {
+    "en": "Surplus",
+    "es": "Superávit",
+    "level": "C1"
+  },
+  {
+    "en": "Deficit",
+    "es": "Déficit",
+    "level": "C1"
+  },
+  {
+    "en": "Virtue",
+    "es": "Virtud",
+    "level": "C1"
+  },
+  {
+    "en": "Dilemma",
+    "es": "Dilema",
+    "level": "C1"
+  },
+  {
+    "en": "Conscience",
+    "es": "Conciencia",
+    "level": "C1"
+  },
+  {
+    "en": "Principle",
+    "es": "Principio",
+    "level": "C1"
+  },
+  {
+    "en": "Justify",
+    "es": "Justificar",
+    "level": "C1"
+  },
+  {
+    "en": "Objective",
+    "es": "Objetivo / Imparcial",
+    "level": "C1"
+  },
+  {
+    "en": "Subjective",
+    "es": "Subjetivo",
+    "level": "C1"
+  },
+  {
+    "en": "Inherent",
+    "es": "Inherente",
+    "level": "C1"
+  },
+  {
+    "en": "Rational",
+    "es": "Racional",
+    "level": "C1"
+  },
+  {
+    "en": "Integrity",
+    "es": "Integridad",
+    "level": "C1"
+  },
+  {
+    "en": "Persuade",
+    "es": "Persuadir",
+    "level": "C1"
+  },
+  {
+    "en": "Emphasize",
+    "es": "Enfatizar",
+    "level": "C1"
+  },
+  {
+    "en": "Highlight",
+    "es": "Destacar",
+    "level": "C1"
+  },
+  {
+    "en": "Undeniable",
+    "es": "Innegable",
+    "level": "C1"
+  },
+  {
+    "en": "Counterargument",
+    "es": "Contraargumento",
+    "level": "C1"
+  },
+  {
+    "en": "Assertion",
+    "es": "Afirmación",
+    "level": "C1"
+  },
+  {
+    "en": "Credibility",
+    "es": "Credibilidad",
+    "level": "C1"
+  },
+  {
+    "en": "Appeal",
+    "es": "Apelar / Atractivo",
+    "level": "C1"
+  },
+  {
+    "en": "Rhetoric",
+    "es": "Retórica",
+    "level": "C1"
+  },
+  {
+    "en": "Concede",
+    "es": "Conceder",
+    "level": "C1"
+  },
+  {
+    "en": "Rebut",
+    "es": "Rebatir",
+    "level": "C1"
+  },
+  {
+    "en": "Algorithm",
+    "es": "Algoritmo",
+    "level": "C1"
+  },
+  {
+    "en": "Automation",
+    "es": "Automatización",
+    "level": "C1"
+  },
+  {
+    "en": "Breakthrough",
+    "es": "Avance decisivo",
+    "level": "C1"
+  },
+  {
+    "en": "Disruptive",
+    "es": "Disruptivo",
+    "level": "C1"
+  },
+  {
+    "en": "Cutting-edge",
+    "es": "De vanguardia",
+    "level": "C1"
+  },
+  {
+    "en": "Scalable",
+    "es": "Escalable",
+    "level": "C1"
+  },
+  {
+    "en": "Encryption",
+    "es": "Cifrado",
+    "level": "C1"
+  },
+  {
+    "en": "Obsolete",
+    "es": "Obsoleto",
+    "level": "C1"
+  },
+  {
+    "en": "Implement",
+    "es": "Implementar",
+    "level": "C1"
+  },
+  {
+    "en": "Optimize",
+    "es": "Optimizar",
+    "level": "C1"
+  },
+  {
+    "en": "Artificial intelligence",
+    "es": "Inteligencia artificial",
+    "level": "C1"
+  },
+  {
+    "en": "To account for",
+    "es": "Explicar / Representar",
+    "level": "C1"
+  },
+  {
+    "en": "To boil down to",
+    "es": "Reducirse a",
+    "level": "C1"
+  },
+  {
+    "en": "To branch out",
+    "es": "Diversificarse",
+    "level": "C1"
+  },
+  {
+    "en": "To weigh up",
+    "es": "Sopesar",
+    "level": "C1"
+  },
+  {
+    "en": "To rule out",
+    "es": "Descartar",
+    "level": "C1"
+  },
+  {
+    "en": "To phase out",
+    "es": "Eliminar gradualmente",
+    "level": "C1"
+  },
+  {
+    "en": "To stem from",
+    "es": "Provenir de",
+    "level": "C1"
+  },
+  {
+    "en": "To gloss over",
+    "es": "Pasar por alto",
+    "level": "C1"
+  },
+  {
+    "en": "To bring about",
+    "es": "Provocar / Ocasionar",
+    "level": "C1"
+  },
+  {
+    "en": "To single out",
+    "es": "Señalar / Destacar",
+    "level": "C1"
+  },
+  {
+    "en": "To live up to",
+    "es": "Estar a la altura de",
+    "level": "C1"
+  },
+  {
+    "en": "To zero in on",
+    "es": "Centrarse en",
+    "level": "C1"
+  },
+  {
+    "en": "Legislation",
+    "es": "Legislación",
+    "level": "C1"
+  },
+  {
+    "en": "Contract",
+    "es": "Contrato",
+    "level": "C1"
+  },
+  {
+    "en": "Clause",
+    "es": "Cláusula",
+    "level": "C1"
+  },
+  {
+    "en": "Plaintiff",
+    "es": "Demandante",
+    "level": "C1"
+  },
+  {
+    "en": "Defendant",
+    "es": "Demandado",
+    "level": "C1"
+  },
+  {
+    "en": "Verdict",
+    "es": "Veredicto",
+    "level": "C1"
+  },
+  {
+    "en": "Comply",
+    "es": "Cumplir",
+    "level": "C1"
+  },
+  {
+    "en": "Breach",
+    "es": "Incumplimiento",
+    "level": "C1"
+  },
+  {
+    "en": "Enforce",
+    "es": "Hacer cumplir",
+    "level": "C1"
+  },
+  {
+    "en": "Jurisdiction",
+    "es": "Jurisdicción",
+    "level": "C1"
+  },
+  {
+    "en": "Diagnosis",
+    "es": "Diagnóstico",
+    "level": "C1"
+  },
+  {
+    "en": "Chronic",
+    "es": "Crónico",
+    "level": "C1"
+  },
+  {
+    "en": "Prescription",
+    "es": "Receta médica",
+    "level": "C1"
+  },
+  {
+    "en": "Immune",
+    "es": "Inmune",
+    "level": "C1"
+  },
+  {
+    "en": "Recovery",
+    "es": "Recuperación",
+    "level": "C1"
+  },
+  {
+    "en": "Surgery",
+    "es": "Cirugía",
+    "level": "C1"
+  },
+  {
+    "en": "Outbreak",
+    "es": "Brote",
+    "level": "C1"
+  },
+  {
+    "en": "Vaccine",
+    "es": "Vacuna",
+    "level": "C1"
+  },
+  {
+    "en": "Side effect",
+    "es": "Efecto secundario",
+    "level": "C1"
+  },
+  {
+    "en": "Thereby",
+    "es": "De ese modo",
+    "level": "C1"
+  },
+  {
+    "en": "Insofar as",
+    "es": "En la medida en que",
+    "level": "C1"
+  },
+  {
+    "en": "Accordingly",
+    "es": "En consecuencia",
+    "level": "C1"
+  },
+  {
+    "en": "Conversely",
+    "es": "A la inversa",
+    "level": "C1"
+  },
+  {
+    "en": "Hitherto",
+    "es": "Hasta ahora",
+    "level": "C1"
+  },
+  {
+    "en": "Henceforth",
+    "es": "De ahora en adelante",
+    "level": "C1"
+  },
+  {
+    "en": "Notably",
+    "es": "Notablemente",
+    "level": "C1"
+  },
+  {
+    "en": "Predominantly",
+    "es": "Predominantemente",
+    "level": "C1"
+  },
+  {
+    "en": "Ostensibly",
+    "es": "Aparentemente",
+    "level": "C1"
+  },
+  {
+    "en": "By virtue of",
+    "es": "En virtud de",
+    "level": "C1"
+  },
+  {
+    "en": "With respect to",
+    "es": "Con respecto a",
+    "level": "C1"
+  },
+  {
+    "en": "To raise the bar",
+    "es": "Subir el listón",
+    "level": "C1"
+  },
+  {
+    "en": "To think outside the box",
+    "es": "Pensar de forma creativa",
+    "level": "C1"
+  },
+  {
+    "en": "A double-edged sword",
+    "es": "Un arma de doble filo",
+    "level": "C1"
+  },
+  {
+    "en": "To get cold feet",
+    "es": "Acobardarse",
+    "level": "C1"
+  },
+  {
+    "en": "To be a game changer",
+    "es": "Cambiarlo todo",
+    "level": "C1"
+  },
+  {
+    "en": "To jump on the bandwagon",
+    "es": "Sumarse a la moda",
+    "level": "C1"
+  },
+  {
+    "en": "To read between the lines",
+    "es": "Leer entre líneas",
+    "level": "C1"
+  },
+  {
+    "en": "To move the goalposts",
+    "es": "Cambiar las reglas",
+    "level": "C1"
+  },
+  {
+    "en": "Par for the course",
+    "es": "Lo habitual",
+    "level": "C1"
+  },
+  {
+    "en": "A long shot",
+    "es": "Algo poco probable",
+    "level": "C1"
+  },
+  {
+    "en": "To rock the boat",
+    "es": "Causar problemas",
+    "level": "C1"
+  },
+  {
+    "en": "The lion's share",
+    "es": "La mayor parte",
+    "level": "C1"
+  },
+  {
+    "en": "friends",
+    "es": "amigos",
+    "level": "A1"
+  },
+  {
+    "en": "travelled",
+    "es": "viajado",
+    "level": "B1"
+  },
+  {
+    "en": "suitcase",
+    "es": "maleta",
+    "level": "B1"
+  },
+  {
+    "en": "missing",
+    "es": "perdida/desaparecida",
+    "level": "B1"
+  },
+  {
+    "en": "decision",
+    "es": "decisión",
+    "level": "B2"
+  },
+  {
+    "en": "dreamed",
+    "es": "soñado",
+    "level": "B2"
+  },
+  {
+    "en": "risks",
+    "es": "riesgos",
+    "level": "B2"
+  },
+  {
+    "en": "mentor",
+    "es": "mentor",
+    "level": "B2"
+  },
+  {
+    "en": "curiosity",
+    "es": "curiosidad",
+    "level": "C1"
+  },
+  {
+    "en": "discoveries",
+    "es": "descubrimientos",
+    "level": "C1"
+  },
+  {
+    "en": "scholars",
+    "es": "académicos",
+    "level": "C1"
+  },
+  {
+    "en": "innovation",
+    "es": "innovación",
+    "level": "C1"
+  },
+  {
+    "en": "seller",
+    "es": "vendedor",
+    "level": "A2"
+  },
+  {
+    "en": "paid",
+    "es": "pagó",
+    "level": "A2"
+  },
+  {
+    "en": "skills",
+    "es": "habilidades",
+    "level": "B1"
+  },
+  {
+    "en": "team player",
+    "es": "jugador de equipo",
+    "level": "B1"
+  },
+  {
+    "en": "impressed",
+    "es": "impresionado",
+    "level": "B1"
+  },
+  {
+    "en": "innovations",
+    "es": "innovaciones",
+    "level": "C1"
+  },
+  {
+    "en": "profoundly",
+    "es": "profundamente",
+    "level": "C1"
+  },
+  {
+    "en": "ethical",
+    "es": "ético",
+    "level": "C1"
+  },
+  {
+    "en": "complacency",
+    "es": "complacencia",
+    "level": "C1"
+  },
+  {
+    "en": "grasp",
+    "es": "captar",
+    "level": "C1"
+  },
+  {
+    "en": "judgment",
+    "es": "juicio",
+    "level": "C1"
+  },
+  {
+    "en": "surprise",
+    "es": "sorpresa",
+    "level": "A2"
+  },
+  {
+    "en": "decorated",
+    "es": "decoramos",
+    "level": "A2"
+  },
+  {
+    "en": "danced",
+    "es": "bailamos",
+    "level": "A2"
+  },
+  {
+    "en": "volunteers",
+    "es": "voluntarios",
+    "level": "B2"
+  },
+  {
+    "en": "skeptical",
+    "es": "escéptico",
+    "level": "B2"
+  },
+  {
+    "en": "impact",
+    "es": "impacto",
+    "level": "B2"
+  },
+  {
+    "en": "unfulfilling",
+    "es": "insatisfactorio",
+    "level": "B2"
+  },
+  {
+    "en": "passion",
+    "es": "pasión",
+    "level": "B2"
+  },
+  {
+    "en": "enrolled",
+    "es": "se inscribió",
+    "level": "B2"
+  },
+  {
+    "en": "persistence",
+    "es": "perseverancia",
+    "level": "B2"
+  },
+  {
+    "en": "paid off",
+    "es": "dio frutos",
+    "level": "B2"
+  },
+  {
+    "en": "reinvent",
+    "es": "reinventar",
+    "level": "B2"
+  },
+  {
+    "en": "assumed",
+    "es": "supuso",
+    "level": "B2"
+  },
+  {
+    "en": "offended",
+    "es": "ofendido",
+    "level": "B2"
+  },
+  {
+    "en": "tension",
+    "es": "tensión",
+    "level": "B2"
+  },
+  {
+    "en": "turned out",
+    "es": "resultó",
+    "level": "B2"
+  },
+  {
+    "en": "assumptions",
+    "es": "suposiciones",
+    "level": "B2"
+  },
+  {
+    "en": "clearly",
+    "es": "con claridad",
+    "level": "B2"
+  },
+  {
+    "en": "signal",
+    "es": "señal",
+    "level": "B2"
+  },
+  {
+    "en": "noticing",
+    "es": "fijándose en",
+    "level": "B2"
+  },
+  {
+    "en": "nets",
+    "es": "redes",
+    "level": "B2"
+  },
+  {
+    "en": "gestures",
+    "es": "gestos",
+    "level": "B2"
+  },
+  {
+    "en": "hasty",
+    "es": "apresurado",
+    "level": "C1"
+  },
+  {
+    "en": "regret",
+    "es": "arrepentirse",
+    "level": "C1"
+  },
+  {
+    "en": "hesitation",
+    "es": "titubeo",
+    "level": "C1"
+  },
+  {
+    "en": "deliberate",
+    "es": "deliberado",
+    "level": "C1"
+  },
+  {
+    "en": "assuming",
+    "es": "asumiendo",
+    "level": "C1"
+  },
+  {
+    "en": "advantage",
+    "es": "ventaja",
+    "level": "C1"
+  }
+]

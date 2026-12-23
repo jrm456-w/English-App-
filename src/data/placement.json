@@ -1,0 +1,149 @@
+{
+  "questions": [
+    {
+      "id": "p_a1_r",
+      "type": "reading",
+      "level": "A1",
+      "passage": "My name is Sofia. Every morning I drink coffee and walk to the park with my brown dog, Toby.",
+      "prompt": "What does Sofia do every morning?",
+      "options": [
+        "She drinks coffee and walks to the park",
+        "She drives to the beach",
+        "She drinks tea at school",
+        "She runs with her cat"
+      ],
+      "answer": "She drinks coffee and walks to the park"
+    },
+    {
+      "id": "p_a1_l",
+      "type": "listening",
+      "level": "A1",
+      "audio": "Excuse me, where is the nearest train station?",
+      "transcript_hint": "Excuse me, where is the nearest train station?",
+      "prompt": "¿Qué pregunta la persona en el audio?",
+      "options": [
+        "Dónde está la estación de tren más cercana",
+        "A qué hora sale el autobús al aeropuerto",
+        "Cuánto cuesta el boleto de regreso",
+        "Si el museo abre los domingos"
+      ],
+      "answer": "Dónde está la estación de tren más cercana"
+    },
+    {
+      "id": "p_a2_r",
+      "type": "reading",
+      "level": "A2",
+      "passage": "Last Saturday, Mateo wanted to cook pasta for his friends, but he realized he had forgotten to buy tomatoes. He quickly ran to the corner shop before it closed.",
+      "prompt": "Why did Mateo run to the corner shop?",
+      "options": [
+        "Because he forgot to buy tomatoes",
+        "Because his friends were late",
+        "Because the pasta was burned",
+        "Because he wanted to buy dessert"
+      ],
+      "answer": "Because he forgot to buy tomatoes"
+    },
+    {
+      "id": "p_a2_l",
+      "type": "listening",
+      "level": "A2",
+      "audio": "I usually take the subway to work, but yesterday it rained heavily, so I worked from home.",
+      "transcript_hint": "I usually take the subway to work, but yesterday it rained heavily, so I worked from home.",
+      "prompt": "¿Por qué trabajó desde casa ayer?",
+      "options": [
+        "Porque llovió muy fuerte",
+        "Porque el metro estaba en reparación",
+        "Porque tenía una cita médica",
+        "Porque era fin de semana"
+      ],
+      "answer": "Porque llovió muy fuerte"
+    },
+    {
+      "id": "p_b1_r",
+      "type": "reading",
+      "level": "B1",
+      "passage": "Although Elena had prepared for her presentation for weeks, she still felt nervous right before stepping on stage. Once she started speaking, however, her confidence grew and the audience asked thoughtful questions.",
+      "prompt": "What happened once Elena began her presentation?",
+      "options": [
+        "She became more confident and engaged the audience",
+        "She forgot her main points and stopped early",
+        "The audience left the room before asking questions",
+        "She decided to postpone the talk"
+      ],
+      "answer": "She became more confident and engaged the audience"
+    },
+    {
+      "id": "p_b1_l",
+      "type": "listening",
+      "level": "B1",
+      "audio": "If we leave twenty minutes earlier tomorrow, we won't have to rush through the airport security line.",
+      "transcript_hint": "If we leave twenty minutes earlier tomorrow, we won't have to rush through the airport security line.",
+      "prompt": "¿Cuál es la ventaja de salir veinte minutos antes?",
+      "options": [
+        "No tener que correr en el control de seguridad del aeropuerto",
+        "Conseguir un asiento junto a la ventana en el avión",
+        "Ahorrar dinero en el taxi hacia la terminal",
+        "Llegar a tiempo para desayunar en el hotel"
+      ],
+      "answer": "No tener que correr en el control de seguridad del aeropuerto"
+    },
+    {
+      "id": "p_b2_r",
+      "type": "reading",
+      "level": "B2",
+      "passage": "While remote work offers employees greater flexibility, critics argue that spontaneous collaboration suffers when teams rarely meet in person. Balancing autonomy with deliberate communication has therefore become essential.",
+      "prompt": "According to the passage, what is a potential drawback of remote work?",
+      "options": [
+        "Spontaneous collaboration may decline",
+        "Employees lose all personal autonomy",
+        "Meetings become shorter and too frequent",
+        "Companies cannot hire experienced staff"
+      ],
+      "answer": "Spontaneous collaboration may decline"
+    },
+    {
+      "id": "p_b2_l",
+      "type": "listening",
+      "level": "B2",
+      "audio": "Despite the initial skepticism from investors, the renewable energy startup managed to cut battery costs in half within two years.",
+      "transcript_hint": "Despite the initial skepticism from investors, the renewable energy startup managed to cut battery costs in half within two years.",
+      "prompt": "¿Qué logró la empresa a pesar del escepticismo inicial?",
+      "options": [
+        "Reducir a la mitad el costo de las baterías en dos años",
+        "Vender sus patentes a una compañía eléctrica",
+        "Duplicar el número de inversionistas en dos meses",
+        "Construir una planta solar sin financiamiento externo"
+      ],
+      "answer": "Reducir a la mitad el costo de las baterías en dos años"
+    },
+    {
+      "id": "p_c1_r",
+      "type": "reading",
+      "level": "C1",
+      "passage": "Far from being a passive archive, human memory continuously reconstructs past events through the lens of present beliefs. Consequently, certainty about a recollection rarely guarantees its factual accuracy.",
+      "prompt": "What does the author imply about confident memories?",
+      "options": [
+        "Feeling certain does not ensure a memory is factually accurate",
+        "Vivid memories remain completely unchanged over time",
+        "Present beliefs have little influence on how we recall the past",
+        "Human memory works like an exact video recording"
+      ],
+      "answer": "Feeling certain does not ensure a memory is factually accurate"
+    },
+    {
+      "id": "p_c1_l",
+      "type": "listening",
+      "level": "C1",
+      "audio": "Rarely has a policy shift been met with such widespread consensus, yet its long-term economic repercussions remain fiercely debated.",
+      "transcript_hint": "Rarely has a policy shift been met with such widespread consensus, yet its long-term economic repercussions remain fiercely debated.",
+      "prompt": "¿Qué contraste expresa la oración escuchada?",
+      "options": [
+        "Hubo amplio consenso inicial, pero sus efectos económicos a largo plazo siguen en fuerte debate",
+        "La medida fue rechazada por todos, aunque mejoró la economía de inmediato",
+        "Nadie analizó las consecuencias económicas antes de aprobar la reforma",
+        "El debate político terminó tan pronto como se anunció la política"
+      ],
+      "answer": "Hubo amplio consenso inicial, pero sus efectos económicos a largo plazo siguen en fuerte debate"
+    }
+  ]
+}

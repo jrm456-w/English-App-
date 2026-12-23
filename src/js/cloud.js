@@ -2,8 +2,8 @@
    Loads the Firebase SDK from CDN only when configured. Falls back silently
    to local-only mode when offline or not configured, so the app always works. */
 import { firebaseConfig, isFirebaseConfigured, isEmailAllowed } from './firebase-config.js';
-import { getState, setState, subscribe } from './store.js';
-import { LEVELS } from './gamification.js';
+import { getState, setState, subscribe, normalizeState } from './store.js';
+import { LEVELS } from './progression.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.12.2';
 
@@ -38,7 +38,7 @@ async function ensureInit() {
     auth = authMod.getAuth(app);
     db = fsMod.getFirestore(app);
     fns = { ...authMod, ...fsMod };
-    // Keep cloud copy updated as the user plays (debounced).
+    // Keep cloud copy updated as the user reads/practices (debounced).
     subscribe(() => schedulePush());
     authMod.onAuthStateChanged(auth, async (user) => {
       // Enforce verified email + allowlist on the client (Firestore rules enforce it on the server).
@@ -95,7 +95,7 @@ export async function signIn() {
     const provider = new fns.GoogleAuthProvider();
     try {
       await fns.signInWithPopup(auth, provider);
-    } catch (popupErr) {
+    } catch {
       // Popups are often blocked on mobile — fall back to redirect.
       await fns.signInWithRedirect(auth, provider);
     }
@@ -129,104 +129,194 @@ function schedulePush() {
   pushTimer = setTimeout(pushCloud, 1500);
 }
 
+function sanitizeForFirestore(val) {
+  if (val === undefined) return undefined;
+  if (val === null || typeof val !== 'object') return val;
+  if (Array.isArray(val)) {
+    return val.map(sanitizeForFirestore).filter((item) => item !== undefined);
+  }
+  const out = {};
+  for (const [k, v] of Object.entries(val)) {
+    if (v === undefined) continue;
+    const clean = sanitizeForFirestore(v);
+    if (clean !== undefined) out[k] = clean;
+  }
+  return out;
+}
+
 export async function pushCloud() {
   if (!ready || !currentUser) return;
   try {
-    const data = { ...getState(), _updatedAt: Date.now(), _email: currentUser.email || null };
-    await fns.setDoc(docRef(), data);
+    const raw = { ...getState(), _updatedAt: Date.now(), _email: currentUser.email || null };
+    const cleanData = sanitizeForFirestore(raw);
+    await fns.setDoc(docRef(), cleanData);
   } catch (e) { console.warn('cloud push failed:', e.message); }
 }
 
 /* Merge local and remote progress so nothing is lost across devices. */
-function mergeStates(local, remote) {
-  if (!remote) return local;
+export function mergeStates(localRaw, remoteRaw) {
+  if (!remoteRaw) return normalizeState(localRaw);
+  const local = normalizeState(localRaw);
+  const remote = normalizeState(remoteRaw);
+
   const maxNum = (a, b) => Math.max(a || 0, b || 0);
+  const higherLevel = (a, b) => (LEVELS.indexOf(b) > LEVELS.indexOf(a) ? b : a);
   const unionTrue = (a = {}, b = {}) => ({ ...a, ...b });
   const maxMap = (a = {}, b = {}) => {
     const o = { ...a };
     for (const k in b) o[k] = Math.max(a[k] || 0, b[k] || 0);
     return o;
   };
-  const mergeGames = (a = {}, b = {}) => {
+
+  // Level + levelPinned + levelUpdatedAt + recommendedLevel
+  const lTs = local.levelUpdatedAt || 0;
+  const rTs = remote.levelUpdatedAt || 0;
+  let level, levelPinned, levelUpdatedAt, recommendedLevel;
+  if (rTs > lTs) {
+    level = remote.level;
+    levelPinned = !!remote.levelPinned;
+    levelUpdatedAt = rTs;
+    recommendedLevel = levelPinned
+      ? (remote.recommendedLevel || level)
+      : higherLevel(local.recommendedLevel || level, remote.recommendedLevel || level);
+  } else if (lTs > rTs) {
+    level = local.level;
+    levelPinned = !!local.levelPinned;
+    levelUpdatedAt = lTs;
+    recommendedLevel = levelPinned
+      ? (local.recommendedLevel || level)
+      : higherLevel(local.recommendedLevel || level, remote.recommendedLevel || level);
+  } else {
+    level = higherLevel(local.level, remote.level);
+    levelPinned = !!(local.levelPinned || remote.levelPinned);
+    levelUpdatedAt = 0;
+    recommendedLevel = higherLevel(local.recommendedLevel || level, remote.recommendedLevel || level);
+  }
+
+  // placementResult: newer takenAt wins
+  const lPlace = local.placementResult;
+  const rPlace = remote.placementResult;
+  let placementResult = lPlace || rPlace || null;
+  if (lPlace && rPlace) {
+    placementResult = (rPlace.takenAt || 0) > (lPlace.takenAt || 0) ? rPlace : lPlace;
+  }
+
+  // readingProgress
+  const mergeReadingProgress = (a = {}, b = {}) => {
     const o = { ...a };
-    for (const k in b) {
-      const x = a[k], y = b[k];
-      o[k] = !x ? y : {
-        attempts: maxNum(x.attempts, y.attempts),
-        correct: maxNum(x.correct, y.correct),
-        bestTimeMs: x.bestTimeMs == null ? y.bestTimeMs : Math.min(x.bestTimeMs, y.bestTimeMs ?? x.bestTimeMs),
-        bestRatio: maxNum(x.bestRatio, y.bestRatio)
+    for (const id of new Set([...Object.keys(a), ...Object.keys(b)])) {
+      const x = a[id];
+      const y = b[id];
+      if (!x) { o[id] = y; continue; }
+      if (!y) { o[id] = x; continue; }
+      const mergedItem = {
+        ...x,
+        ...y,
+        completed: !!(x.completed || y.completed),
+        lastSentenceIdx: maxNum(x.lastSentenceIdx, y.lastSentenceIdx),
+        listenedCount: maxNum(x.listenedCount, y.listenedCount),
+        updatedAt: maxNum(x.updatedAt, y.updatedAt)
       };
-    }
-    return o;
-  };
-  const mergeSrs = (a = {}, b = {}) => {
-    const o = { ...a };
-    for (const k in b) {
-      const x = a[k], y = b[k];
-      if (!x) o[k] = y;
-      else if ((y.box || 1) > (x.box || 1)) o[k] = y;
-      else if ((y.box || 1) === (x.box || 1) && (y.due || '') > (x.due || '')) o[k] = y;
-    }
-    return o;
-  };
-  const mergeEndings = (a = {}, b = {}) => {
-    const o = { ...a };
-    for (const k in b) o[k] = Array.from(new Set([...(a[k] || []), ...(b[k] || [])]));
-    return o;
-  };
-  const minMap = (a = {}, b = {}) => {
-    const o = { ...a };
-    for (const k in b) o[k] = a[k] ? Math.min(a[k], b[k]) : b[k];
-    return o;
-  };
-  const mergePhrases = (a = [], b = []) => {
-    const map = new Map();
-    [...a, ...b].forEach((p) => {
-      if (!p || !p.id) return;
-      const prev = map.get(p.id);
-      if (!prev) map.set(p.id, p);
-      else if ((p.box || 1) > (prev.box || 1) || ((p.box || 1) === (prev.box || 1) && (p.due || '') > (prev.due || ''))) {
-        map.set(p.id, p);
+      if (x.completedAt && y.completedAt) {
+        mergedItem.completedAt = Math.min(x.completedAt, y.completedAt);
+      } else if (x.completedAt || y.completedAt) {
+        mergedItem.completedAt = x.completedAt || y.completedAt;
+      } else {
+        delete mergedItem.completedAt;
       }
-    });
+      if (x.quizBestPct != null || y.quizBestPct != null) {
+        mergedItem.quizBestPct = Math.max(x.quizBestPct || 0, y.quizBestPct || 0);
+      } else {
+        delete mergedItem.quizBestPct;
+      }
+      o[id] = mergedItem;
+    }
+    return o;
+  };
+
+  // savedVocab: higher box / mastery rank, or newer timestamp
+  const masteryRank = { new: 1, learning: 2, mastered: 3 };
+  const mergeVocab = (a = {}, b = {}) => {
+    const o = { ...a };
+    for (const [k, y] of Object.entries(b)) {
+      const x = o[k];
+      if (!x) { o[k] = y; continue; }
+      const xRank = masteryRank[x.mastery] || 1;
+      const yRank = masteryRank[y.mastery] || 1;
+      const xBox = x.box || 1;
+      const yBox = y.box || 1;
+      if (yBox > xBox || (yBox === xBox && yRank > xRank)) {
+        o[k] = { ...x, ...y };
+      } else if (yBox === xBox && yRank === xRank) {
+        const xTime = x.lastReviewedAt || x.addedAt || 0;
+        const yTime = y.lastReviewedAt || y.addedAt || 0;
+        if (yTime > xTime) o[k] = { ...x, ...y };
+      }
+    }
+    return o;
+  };
+
+  // customTexts: union by id, keeping newer updatedAt
+  const mergeCustomTexts = (a = [], b = []) => {
+    const map = new Map();
+    for (const item of [...a, ...b]) {
+      if (!item || !item.id) continue;
+      const prev = map.get(item.id);
+      if (!prev || (item.updatedAt || item.createdAt || 0) > (prev.updatedAt || prev.createdAt || 0)) {
+        map.set(item.id, item);
+      }
+    }
     return Array.from(map.values()).sort((x, y) => (y.createdAt || 0) - (x.createdAt || 0));
   };
-  const mergeMistakes = (a = {}, b = {}) => {
-    const o = { ...a };
-    for (const k in b) {
-      const x = a[k], y = b[k];
-      if (!x) o[k] = y;
-      else {
-        o[k] = {
-          ...x,
-          ...y,
-          misses: maxNum(x.misses, y.misses),
-          lastMissed: [x.lastMissed, y.lastMissed].filter(Boolean).sort().pop() || x.lastMissed || y.lastMissed
-        };
+
+  // practiceStats
+  const mergePracticeStats = (a = {}, b = {}) => {
+    const byReading = {};
+    const aR = a.byReading || {};
+    const bR = b.byReading || {};
+    for (const id of new Set([...Object.keys(aR), ...Object.keys(bR)])) {
+      const x = aR[id] || {};
+      const y = bR[id] || {};
+      const entry = {};
+      if (x.listeningPct != null || y.listeningPct != null) {
+        entry.listeningPct = Math.max(x.listeningPct || 0, y.listeningPct || 0);
       }
+      if (x.pronunciationPct != null || y.pronunciationPct != null) {
+        entry.pronunciationPct = Math.max(x.pronunciationPct || 0, y.pronunciationPct || 0);
+      }
+      const cAt = maxNum(x.completedAt, y.completedAt);
+      if (cAt > 0) entry.completedAt = cAt;
+      byReading[id] = entry;
     }
-    return o;
+    return {
+      listeningSessions: maxNum(a.listeningSessions, b.listeningSessions),
+      listeningCorrect: maxNum(a.listeningCorrect, b.listeningCorrect),
+      listeningTotal: maxNum(a.listeningTotal, b.listeningTotal),
+      pronunciationSessions: maxNum(a.pronunciationSessions, b.pronunciationSessions),
+      pronunciationCorrect: maxNum(a.pronunciationCorrect, b.pronunciationCorrect),
+      pronunciationTotal: maxNum(a.pronunciationTotal, b.pronunciationTotal),
+      byReading
+    };
   };
-  const higherLevel = (a, b) => (LEVELS.indexOf(b) > LEVELS.indexOf(a) ? b : a);
+
   return {
     ...local,
     onboarded: local.onboarded || remote.onboarded,
+    level,
+    levelUpdatedAt,
+    levelPinned,
+    recommendedLevel,
     xp: maxNum(local.xp, remote.xp),
     streak: maxNum(local.streak, remote.streak),
     lastActiveDate: [local.lastActiveDate, remote.lastActiveDate].filter(Boolean).sort().pop() || null,
     badges: Array.from(new Set([...(local.badges || []), ...(remote.badges || [])])),
-    level: higherLevel(local.level, remote.level),
-    completedUnits: unionTrue(remote.completedUnits, local.completedUnits),
-    storiesRead: unionTrue(remote.storiesRead, local.storiesRead),
-    mastered: maxMap(remote.mastered, local.mastered),
-    completedGames: mergeGames(local.completedGames, remote.completedGames),
-    srs: mergeSrs(local.srs, remote.srs),
     xpLog: maxMap(remote.xpLog, local.xpLog),
-    weakGrammar: maxMap(remote.weakGrammar, local.weakGrammar),
-    endingsFound: mergeEndings(local.endingsFound, remote.endingsFound),
-    materialSeen: minMap(local.materialSeen, remote.materialSeen),
-    myPhrases: mergePhrases(local.myPhrases, remote.myPhrases),
-    mistakes: mergeMistakes(local.mistakes, remote.mistakes)
+    placementResult,
+    storiesRead: unionTrue(remote.storiesRead, local.storiesRead),
+    readingProgress: mergeReadingProgress(local.readingProgress, remote.readingProgress),
+    savedVocab: mergeVocab(local.savedVocab, remote.savedVocab),
+    customTexts: mergeCustomTexts(local.customTexts, remote.customTexts),
+    practiceStats: mergePracticeStats(local.practiceStats, remote.practiceStats),
+    readerPrefs: { ...remote.readerPrefs, ...local.readerPrefs }
   };
 }

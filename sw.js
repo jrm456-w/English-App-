@@ -1,8 +1,8 @@
-/* EngFlow Service Worker — Cache-First for static assets & lesson data */
-const CACHE_VERSION = 'engflow-v44';
+/* EngFlow Service Worker — Cache-First for static assets & curated reading data */
+const CACHE_VERSION = 'engflow-v50';
 const OFFLINE_URL = './offline.html';
 
-// Everything needed to run 100% offline after first load.
+// Everything needed to run the reading & listening app offline after first load.
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -10,69 +10,29 @@ const PRECACHE_URLS = [
   './manifest.json',
   './src/css/styles.css',
   './src/js/app.js',
-  './src/js/ui.js',
   './src/js/router.js',
   './src/js/store.js',
-  './src/js/i18n.js',
-  './src/js/speech.js',
-  './src/js/data.js',
-  './src/js/quiz.js',
-  './src/js/gamification.js',
-  './src/js/views.js',
-  './src/js/path.js',
-  './src/js/homeToday.js',
-  './src/js/practiceHub.js',
-  './src/js/profile.js',
-  './src/js/stories.js',
-  './src/js/dictionary.js',
-  './src/js/dailyLesson.js',
-  './src/js/pronunciation.js',
-  './src/js/exam.js',
-  './src/js/net.js',
-  './src/js/emoji.js',
-  './src/js/resume.js',
-  './src/js/storyLesson.js',
-  './src/js/speaking.js',
-  './src/js/grammarTrainer.js',
-  './src/js/convo.js',
-  './src/js/adventure.js',
-  './src/js/classMaterial.js',
-  './src/js/chatPartner.js',
-  './src/js/speakingRoom.js',
-  './src/js/functions.js',
-  './src/js/syllabus.js',
-  './src/js/reflexGym.js',
-  './src/js/earTrainer.js',
-  './src/js/notebook.js',
-  './src/js/explore.js',
   './src/js/cloud.js',
   './src/js/firebase-config.js',
-  './src/games/index.js',
-  './src/games/review.js',
-  './src/games/vocabTrainer.js',
-  './src/games/wordMatch.js',
-  './src/games/fillBlank.js',
-  './src/games/listeningEcho.js',
-  './src/games/flashcard.js',
-  './src/games/sentenceBuilder.js',
-  './src/games/storyCloze.js',
-  './src/games/speakingMirror.js',
-  './src/data/a1.json',
-  './src/data/a2.json',
-  './src/data/b1.json',
-  './src/data/b2.json',
-  './src/data/c1.json',
-  './src/data/stories.json',
-  './src/data/pronunciation.json',
-  './src/data/conversations.json',
-  './src/data/adventures.json',
-  './src/data/classMaterial.json',
-  './src/data/chatTopics.json',
-  './src/data/speakingRooms.json',
-  './src/data/functions.json',
-  './src/data/syllabus.json',
-  './src/data/reflexes.json',
-  './src/data/quiz.json',
+  './src/js/ui.js',
+  './src/js/net.js',
+  './src/js/data.js',
+  './src/js/speech.js',
+  './src/js/dictionaryService.js',
+  './src/js/progression.js',
+  './src/js/gamification.js',
+  './src/js/i18n.js',
+  './src/js/placement.js',
+  './src/js/home.js',
+  './src/js/library.js',
+  './src/js/importer.js',
+  './src/js/profile.js',
+  './src/js/reader.js',
+  './src/js/readingPractice.js',
+  './src/js/vocab.js',
+  './src/data/library.json',
+  './src/data/lexicon.json',
+  './src/data/placement.json',
   './src/assets/icons/icon-192.png',
   './src/assets/icons/icon-512.png',
   './src/assets/icons/apple-touch-icon.png'
@@ -81,9 +41,8 @@ const PRECACHE_URLS = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_VERSION).then((cache) =>
-      // Use individual adds so one failure doesn't abort the whole install.
       Promise.allSettled(PRECACHE_URLS.map((url) => cache.add(url)))
-    ).then(() => self.skipWaiting()) // activate the new version right away
+    ).then(() => self.skipWaiting())
   );
 });
 
@@ -99,13 +58,24 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
 
+  // Skip cross-origin requests completely (Firebase, Dictionary API, MyMemory, audio CDN)
+  let url;
+  try {
+    url = new URL(request.url);
+  } catch {
+    return;
+  }
+  if (url.origin !== self.location.origin) return;
+
   // Navigation requests: network-first, fall back to cached shell, then offline page.
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE_VERSION).then((c) => c.put(request, copy));
+          if (res && res.status === 200) {
+            const copy = res.clone();
+            caches.open(CACHE_VERSION).then((c) => c.put(request, copy));
+          }
           return res;
         })
         .catch(() =>
@@ -115,7 +85,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Static assets & data: cache-first.
+  // Same-origin static assets & JSON data: cache-first, never return offline.html on failure.
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;
@@ -127,7 +97,7 @@ self.addEventListener('fetch', (event) => {
           }
           return res;
         })
-        .catch(() => caches.match(OFFLINE_URL));
+        .catch(() => Response.error());
     })
   );
 });

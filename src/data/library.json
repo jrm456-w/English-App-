@@ -1,0 +1,3114 @@
+{
+  "readings": [
+    {
+      "id": "s_a1_1",
+      "type": "short_story",
+      "level": "A1",
+      "emoji": "👋",
+      "title": "A New Friend",
+      "title_es": "Un nuevo amigo",
+      "summary_es": "Ana va al parque y conoce a alguien nuevo.",
+      "topic": "Vida cotidiana",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "Ana goes to the park every morning.",
+            "es": "Ana va al parque cada mañana."
+          },
+          {
+            "en": "Today she sees a small dog.",
+            "es": "Hoy ve un perro pequeño."
+          },
+          {
+            "en": "The dog is brown and happy.",
+            "es": "El perro es marrón y feliz."
+          },
+          {
+            "en": "A boy runs to the dog.",
+            "es": "Un niño corre hacia el perro."
+          }
+        ],
+        [
+          {
+            "en": "\"Hello! Is this your dog?\" asks Ana.",
+            "es": "\"¡Hola! ¿Es tuyo este perro?\", pregunta Ana."
+          },
+          {
+            "en": "\"Yes, his name is Max,\" says the boy.",
+            "es": "\"Sí, se llama Max\", dice el niño."
+          },
+          {
+            "en": "Ana and the boy play with Max.",
+            "es": "Ana y el niño juegan con Max."
+          },
+          {
+            "en": "Now they are good friends.",
+            "es": "Ahora son buenos amigos."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "park",
+          "es": "parque",
+          "ipa": "/pɑːrk/"
+        },
+        {
+          "en": "morning",
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        {
+          "en": "dog",
+          "es": "perro",
+          "ipa": "/dɔːɡ/"
+        },
+        {
+          "en": "brown",
+          "es": "marrón",
+          "ipa": "/braʊn/"
+        },
+        {
+          "en": "happy",
+          "es": "feliz",
+          "ipa": "/ˈhæpi/"
+        },
+        {
+          "en": "boy",
+          "es": "niño",
+          "ipa": "/bɔɪ/"
+        },
+        {
+          "en": "friends",
+          "es": "amigos",
+          "ipa": "/frɛndz/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Ana go?",
+          "options": [
+            "To school",
+            "To the park",
+            "To work"
+          ],
+          "answer": "To the park"
+        },
+        {
+          "q": "What is the dog's name?",
+          "options": [
+            "Max",
+            "Ana",
+            "Sam"
+          ],
+          "answer": "Max"
+        },
+        {
+          "q": "What color is the dog?",
+          "options": [
+            "Black",
+            "White",
+            "Brown"
+          ],
+          "answer": "Brown"
+        }
+      ]
+    },
+    {
+      "id": "s_a1_2",
+      "type": "short_story",
+      "level": "A1",
+      "emoji": "🍎",
+      "title": "Breakfast Time",
+      "title_es": "La hora del desayuno",
+      "summary_es": "Una familia desayuna junta por la mañana.",
+      "topic": "Familia y comida",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "It is seven o'clock in the morning.",
+            "es": "Son las siete de la mañana."
+          },
+          {
+            "en": "The family is in the kitchen.",
+            "es": "La familia está en la cocina."
+          },
+          {
+            "en": "Mom makes coffee and bread.",
+            "es": "Mamá hace café y pan."
+          },
+          {
+            "en": "Dad eats an apple.",
+            "es": "Papá come una manzana."
+          }
+        ],
+        [
+          {
+            "en": "The children drink milk.",
+            "es": "Los niños beben leche."
+          },
+          {
+            "en": "\"I love breakfast!\" says the little girl.",
+            "es": "\"¡Me encanta el desayuno!\", dice la niña pequeña."
+          },
+          {
+            "en": "They are all very happy.",
+            "es": "Todos están muy felices."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "morning",
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        {
+          "en": "family",
+          "es": "familia",
+          "ipa": "/ˈfæməli/"
+        },
+        {
+          "en": "kitchen",
+          "es": "cocina",
+          "ipa": "/ˈkɪtʃən/"
+        },
+        {
+          "en": "coffee",
+          "es": "café",
+          "ipa": "/ˈkɔːfi/"
+        },
+        {
+          "en": "bread",
+          "es": "pan",
+          "ipa": "/brɛd/"
+        },
+        {
+          "en": "apple",
+          "es": "manzana",
+          "ipa": "/ˈæpəl/"
+        },
+        {
+          "en": "milk",
+          "es": "leche",
+          "ipa": "/mɪlk/"
+        },
+        {
+          "en": "breakfast",
+          "es": "desayuno",
+          "ipa": "/ˈbrɛkfəst/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Dad eat?",
+          "options": [
+            "Bread",
+            "An apple",
+            "Cheese"
+          ],
+          "answer": "An apple"
+        },
+        {
+          "q": "What do the children drink?",
+          "options": [
+            "Water",
+            "Coffee",
+            "Milk"
+          ],
+          "answer": "Milk"
+        },
+        {
+          "q": "Where is the family?",
+          "options": [
+            "In the park",
+            "In the kitchen",
+            "At school"
+          ],
+          "answer": "In the kitchen"
+        }
+      ]
+    },
+    {
+      "id": "s_a2_1",
+      "type": "short_story",
+      "level": "A2",
+      "emoji": "🚌",
+      "title": "A Busy Day",
+      "title_es": "Un día ocupado",
+      "summary_es": "Carlos cuenta lo que hizo ayer.",
+      "topic": "Rutina diaria",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "Yesterday was a very busy day for Carlos.",
+            "es": "Ayer fue un día muy ocupado para Carlos."
+          },
+          {
+            "en": "He woke up early and took a shower.",
+            "es": "Se despertó temprano y se duchó."
+          },
+          {
+            "en": "He went to work by bus.",
+            "es": "Fue al trabajo en autobús."
+          },
+          {
+            "en": "At noon, he had lunch with a friend.",
+            "es": "Al mediodía, almorzó con un amigo."
+          }
+        ],
+        [
+          {
+            "en": "After work, he bought some food.",
+            "es": "Después del trabajo, compró algo de comida."
+          },
+          {
+            "en": "In the evening, he cooked dinner at home.",
+            "es": "Por la tarde, cocinó la cena en casa."
+          },
+          {
+            "en": "He was tired, but he felt good.",
+            "es": "Estaba cansado, pero se sentía bien."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "yesterday",
+          "es": "ayer",
+          "ipa": "/ˈjɛstərdeɪ/"
+        },
+        {
+          "en": "busy",
+          "es": "ocupado",
+          "ipa": "/ˈbɪzi/"
+        },
+        {
+          "en": "shower",
+          "es": "ducha",
+          "ipa": "/ˈʃaʊər/"
+        },
+        {
+          "en": "bus",
+          "es": "autobús",
+          "ipa": "/bʌs/"
+        },
+        {
+          "en": "lunch",
+          "es": "almuerzo",
+          "ipa": "/lʌntʃ/"
+        },
+        {
+          "en": "bought",
+          "es": "compró",
+          "ipa": "/bɔːt/"
+        },
+        {
+          "en": "dinner",
+          "es": "cena",
+          "ipa": "/ˈdɪnər/"
+        },
+        {
+          "en": "tired",
+          "es": "cansado",
+          "ipa": "/ˈtaɪərd/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How did Carlos go to work?",
+          "options": [
+            "By car",
+            "By bus",
+            "On foot"
+          ],
+          "answer": "By bus"
+        },
+        {
+          "q": "What did he do after work?",
+          "options": [
+            "He slept",
+            "He bought food",
+            "He went to the park"
+          ],
+          "answer": "He bought food"
+        },
+        {
+          "q": "How did he feel at the end?",
+          "options": [
+            "Tired but good",
+            "Angry",
+            "Bored"
+          ],
+          "answer": "Tired but good"
+        }
+      ]
+    },
+    {
+      "id": "s_b1_1",
+      "type": "short_story",
+      "level": "B1",
+      "emoji": "✈️",
+      "title": "The Lost Suitcase",
+      "title_es": "La maleta perdida",
+      "summary_es": "Una viajera pierde su maleta en el aeropuerto.",
+      "topic": "Viajes",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "Marta had just arrived at the airport in London.",
+            "es": "Marta acababa de llegar al aeropuerto de Londres."
+          },
+          {
+            "en": "She had travelled abroad many times before.",
+            "es": "Había viajado al extranjero muchas veces antes."
+          },
+          {
+            "en": "However, this time her suitcase was missing.",
+            "es": "Sin embargo, esta vez su maleta había desaparecido."
+          },
+          {
+            "en": "She went to the information desk to ask for help.",
+            "es": "Fue al mostrador de información para pedir ayuda."
+          }
+        ],
+        [
+          {
+            "en": "\"Don't worry, we have found it,\" said the agent.",
+            "es": "\"No se preocupe, la hemos encontrado\", dijo el agente."
+          },
+          {
+            "en": "Her suitcase had been sent to the wrong city.",
+            "es": "Su maleta había sido enviada a la ciudad equivocada."
+          },
+          {
+            "en": "It arrived the next morning, and Marta was relieved.",
+            "es": "Llegó a la mañana siguiente, y Marta se sintió aliviada."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "airport",
+          "es": "aeropuerto",
+          "ipa": "/ˈɛrpɔːrt/"
+        },
+        {
+          "en": "travelled",
+          "es": "viajado",
+          "ipa": "/ˈtrævəld/"
+        },
+        {
+          "en": "abroad",
+          "es": "al extranjero",
+          "ipa": "/əˈbrɔːd/"
+        },
+        {
+          "en": "suitcase",
+          "es": "maleta",
+          "ipa": "/ˈsuːtkeɪs/"
+        },
+        {
+          "en": "missing",
+          "es": "perdida/desaparecida",
+          "ipa": "/ˈmɪsɪŋ/"
+        },
+        {
+          "en": "help",
+          "es": "ayuda",
+          "ipa": "/hɛlp/"
+        },
+        {
+          "en": "relieved",
+          "es": "aliviada",
+          "ipa": "/rɪˈliːvd/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problem did Marta have?",
+          "options": [
+            "She lost her passport",
+            "Her suitcase was missing",
+            "Her flight was cancelled"
+          ],
+          "answer": "Her suitcase was missing"
+        },
+        {
+          "q": "Where was the suitcase sent?",
+          "options": [
+            "To the wrong city",
+            "To her home",
+            "To another person"
+          ],
+          "answer": "To the wrong city"
+        },
+        {
+          "q": "How did Marta feel at the end?",
+          "options": [
+            "Angry",
+            "Relieved",
+            "Sad"
+          ],
+          "answer": "Relieved"
+        }
+      ]
+    },
+    {
+      "id": "s_b2_1",
+      "type": "short_story",
+      "level": "B2",
+      "emoji": "🌍",
+      "title": "A Difficult Decision",
+      "title_es": "Una decisión difícil",
+      "summary_es": "Un joven debe elegir entre un trabajo seguro y su sueño.",
+      "topic": "Decisiones y carrera",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "If David had taken the safe job, his life would have been simpler.",
+            "es": "Si David hubiera aceptado el trabajo seguro, su vida habría sido más sencilla."
+          },
+          {
+            "en": "Nevertheless, he had always dreamed of starting his own company.",
+            "es": "No obstante, siempre había soñado con crear su propia empresa."
+          },
+          {
+            "en": "His family was worried about the risks involved.",
+            "es": "Su familia estaba preocupada por los riesgos que implicaba."
+          },
+          {
+            "en": "\"Unless you try, you will never know,\" his mentor told him.",
+            "es": "\"A menos que lo intentes, nunca lo sabrás\", le dijo su mentor."
+          }
+        ],
+        [
+          {
+            "en": "After months of doubt, he finally made up his mind.",
+            "es": "Tras meses de duda, finalmente se decidió."
+          },
+          {
+            "en": "The decision was not easy, but it felt right.",
+            "es": "La decisión no fue fácil, pero la sintió correcta."
+          },
+          {
+            "en": "Looking back, he was proud that he had followed his dream.",
+            "es": "Mirando atrás, estaba orgulloso de haber seguido su sueño."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "decision",
+          "es": "decisión",
+          "ipa": "/dɪˈsɪʒən/"
+        },
+        {
+          "en": "safe",
+          "es": "seguro",
+          "ipa": "/seɪf/"
+        },
+        {
+          "en": "dreamed",
+          "es": "soñado",
+          "ipa": "/driːmd/"
+        },
+        {
+          "en": "company",
+          "es": "empresa",
+          "ipa": "/ˈkʌmpəni/"
+        },
+        {
+          "en": "risks",
+          "es": "riesgos",
+          "ipa": "/rɪsks/"
+        },
+        {
+          "en": "mentor",
+          "es": "mentor",
+          "ipa": "/ˈmɛntɔːr/"
+        },
+        {
+          "en": "proud",
+          "es": "orgulloso",
+          "ipa": "/praʊd/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did David dream of doing?",
+          "options": [
+            "Travelling",
+            "Starting his own company",
+            "Buying a house"
+          ],
+          "answer": "Starting his own company"
+        },
+        {
+          "q": "What did his mentor advise?",
+          "options": [
+            "To stay safe",
+            "To try",
+            "To ask his family"
+          ],
+          "answer": "To try"
+        },
+        {
+          "q": "How did he feel looking back?",
+          "options": [
+            "Proud",
+            "Regretful",
+            "Confused"
+          ],
+          "answer": "Proud"
+        }
+      ]
+    },
+    {
+      "id": "s_c1_1",
+      "type": "short_story",
+      "level": "C1",
+      "emoji": "🔬",
+      "title": "The Power of Curiosity",
+      "title_es": "El poder de la curiosidad",
+      "summary_es": "Una reflexión sobre cómo la curiosidad impulsa el conocimiento.",
+      "topic": "Ciencia y sociedad",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "Seldom do we appreciate how curiosity shapes human progress.",
+            "es": "Rara vez apreciamos cómo la curiosidad moldea el progreso humano."
+          },
+          {
+            "en": "Throughout history, the most significant discoveries arose from simple questions.",
+            "es": "A lo largo de la historia, los descubrimientos más significativos surgieron de preguntas simples."
+          },
+          {
+            "en": "Furthermore, curiosity is not limited to scientists or scholars.",
+            "es": "Además, la curiosidad no se limita a científicos o académicos."
+          },
+          {
+            "en": "Anyone willing to learn can contribute meaningfully to knowledge.",
+            "es": "Cualquiera dispuesto a aprender puede contribuir de forma significativa al conocimiento."
+          }
+        ],
+        [
+          {
+            "en": "Had society nurtured curiosity more deliberately, innovation would have flourished.",
+            "es": "De haber cultivado la sociedad la curiosidad más deliberadamente, la innovación habría florecido."
+          },
+          {
+            "en": "Consequently, education should empower every citizen, not just a privileged few.",
+            "es": "Por consiguiente, la educación debería empoderar a cada ciudadano, no solo a unos pocos privilegiados."
+          },
+          {
+            "en": "In the end, knowledge belongs to those who dare to ask.",
+            "es": "Al final, el conocimiento pertenece a quienes se atreven a preguntar."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "curiosity",
+          "es": "curiosidad",
+          "ipa": "/ˌkjʊriˈɑːsəti/"
+        },
+        {
+          "en": "progress",
+          "es": "progreso",
+          "ipa": "/ˈprɑːɡrəs/"
+        },
+        {
+          "en": "discoveries",
+          "es": "descubrimientos",
+          "ipa": "/dɪˈskʌvəriz/"
+        },
+        {
+          "en": "scholars",
+          "es": "académicos",
+          "ipa": "/ˈskɑːlərz/"
+        },
+        {
+          "en": "knowledge",
+          "es": "conocimiento",
+          "ipa": "/ˈnɑːlɪdʒ/"
+        },
+        {
+          "en": "innovation",
+          "es": "innovación",
+          "ipa": "/ˌɪnəˈveɪʃən/"
+        },
+        {
+          "en": "citizen",
+          "es": "ciudadano",
+          "ipa": "/ˈsɪtɪzən/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "According to the text, where do great discoveries often start?",
+          "options": [
+            "From simple questions",
+            "From expensive labs",
+            "From luck"
+          ],
+          "answer": "From simple questions"
+        },
+        {
+          "q": "Who can contribute to knowledge?",
+          "options": [
+            "Only scientists",
+            "Anyone willing to learn",
+            "Only scholars"
+          ],
+          "answer": "Anyone willing to learn"
+        },
+        {
+          "q": "What should education do?",
+          "options": [
+            "Empower every citizen",
+            "Stay exclusive",
+            "Focus on a few"
+          ],
+          "answer": "Empower every citizen"
+        }
+      ]
+    },
+    {
+      "id": "s_a2_2",
+      "type": "short_story",
+      "level": "A2",
+      "emoji": "🛒",
+      "title": "At the Market",
+      "title_es": "En el mercado",
+      "summary_es": "Lucía va al mercado a comprar comida para la semana.",
+      "topic": "Compras y comida",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "On Saturday morning, Lucía went to the market.",
+            "es": "El sábado por la mañana, Lucía fue al mercado."
+          },
+          {
+            "en": "She wanted to buy fresh fruit and vegetables.",
+            "es": "Quería comprar fruta y verduras frescas."
+          },
+          {
+            "en": "\"How much are the apples?\" she asked.",
+            "es": "\"¿Cuánto cuestan las manzanas?\", preguntó."
+          },
+          {
+            "en": "\"Two dollars a kilo,\" said the seller.",
+            "es": "\"Dos dólares el kilo\", dijo el vendedor."
+          }
+        ],
+        [
+          {
+            "en": "She bought apples, bread, and some cheese.",
+            "es": "Compró manzanas, pan y un poco de queso."
+          },
+          {
+            "en": "The seller gave her a small discount.",
+            "es": "El vendedor le dio un pequeño descuento."
+          },
+          {
+            "en": "Lucía paid and thanked him with a smile.",
+            "es": "Lucía pagó y le dio las gracias con una sonrisa."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "market",
+          "es": "mercado",
+          "ipa": "/ˈmɑːrkɪt/"
+        },
+        {
+          "en": "fresh",
+          "es": "fresco",
+          "ipa": "/frɛʃ/"
+        },
+        {
+          "en": "vegetables",
+          "es": "verduras",
+          "ipa": "/ˈvɛdʒtəbəlz/"
+        },
+        {
+          "en": "seller",
+          "es": "vendedor",
+          "ipa": "/ˈsɛlər/"
+        },
+        {
+          "en": "discount",
+          "es": "descuento",
+          "ipa": "/ˈdɪskaʊnt/"
+        },
+        {
+          "en": "paid",
+          "es": "pagó",
+          "ipa": "/peɪd/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Lucía want to buy?",
+          "options": [
+            "Clothes",
+            "Fresh fruit and vegetables",
+            "A phone"
+          ],
+          "answer": "Fresh fruit and vegetables"
+        },
+        {
+          "q": "How much were the apples?",
+          "options": [
+            "Two dollars a kilo",
+            "Five dollars",
+            "Free"
+          ],
+          "answer": "Two dollars a kilo"
+        },
+        {
+          "q": "What did the seller give her?",
+          "options": [
+            "A small discount",
+            "A gift",
+            "Nothing"
+          ],
+          "answer": "A small discount"
+        }
+      ]
+    },
+    {
+      "id": "s_b1_2",
+      "type": "short_story",
+      "level": "B1",
+      "emoji": "💼",
+      "title": "The Job Interview",
+      "title_es": "La entrevista de trabajo",
+      "summary_es": "Pedro tiene su primera entrevista importante.",
+      "topic": "Trabajo y carrera",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "Pedro had been preparing for the interview all week.",
+            "es": "Pedro había estado preparándose para la entrevista toda la semana."
+          },
+          {
+            "en": "He arrived early and waited nervously in the lobby.",
+            "es": "Llegó temprano y esperó nerviosamente en el vestíbulo."
+          },
+          {
+            "en": "The manager asked about his experience and skills.",
+            "es": "El gerente preguntó por su experiencia y sus habilidades."
+          },
+          {
+            "en": "\"I have worked in customer service for three years,\" he said.",
+            "es": "\"He trabajado en atención al cliente durante tres años\", dijo."
+          }
+        ],
+        [
+          {
+            "en": "He explained that he was a fast learner and a team player.",
+            "es": "Explicó que aprendía rápido y que trabajaba bien en equipo."
+          },
+          {
+            "en": "The manager seemed impressed by his answers.",
+            "es": "El gerente pareció impresionado por sus respuestas."
+          },
+          {
+            "en": "A week later, Pedro got the job he wanted.",
+            "es": "Una semana después, Pedro consiguió el trabajo que quería."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "interview",
+          "es": "entrevista",
+          "ipa": "/ˈɪntərvjuː/"
+        },
+        {
+          "en": "experience",
+          "es": "experiencia",
+          "ipa": "/ɪkˈspɪriəns/"
+        },
+        {
+          "en": "skills",
+          "es": "habilidades",
+          "ipa": "/skɪlz/"
+        },
+        {
+          "en": "manager",
+          "es": "gerente",
+          "ipa": "/ˈmænɪdʒər/"
+        },
+        {
+          "en": "team player",
+          "es": "jugador de equipo",
+          "ipa": "/tiːm ˈpleɪər/"
+        },
+        {
+          "en": "impressed",
+          "es": "impresionado",
+          "ipa": "/ɪmˈprɛst/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How long had Pedro prepared?",
+          "options": [
+            "All week",
+            "One hour",
+            "He didn't"
+          ],
+          "answer": "All week"
+        },
+        {
+          "q": "What was his experience in?",
+          "options": [
+            "Customer service",
+            "Engineering",
+            "Teaching"
+          ],
+          "answer": "Customer service"
+        },
+        {
+          "q": "What happened a week later?",
+          "options": [
+            "He got the job",
+            "He was rejected",
+            "He moved away"
+          ],
+          "answer": "He got the job"
+        }
+      ]
+    },
+    {
+      "id": "s_c1_2",
+      "type": "short_story",
+      "level": "C1",
+      "emoji": "🤖",
+      "title": "The Age of Machines",
+      "title_es": "La era de las máquinas",
+      "summary_es": "Una reflexión sobre la tecnología y el papel del ser humano.",
+      "topic": "Tecnología y ética",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "Few innovations have transformed society as profoundly as artificial intelligence.",
+            "es": "Pocas innovaciones han transformado la sociedad tan profundamente como la inteligencia artificial."
+          },
+          {
+            "en": "Notwithstanding its benefits, it raises significant ethical concerns.",
+            "es": "A pesar de sus beneficios, plantea preocupaciones éticas significativas."
+          },
+          {
+            "en": "Arguably, the greatest risk is not the technology itself, but our complacency.",
+            "es": "Podría decirse que el mayor riesgo no es la tecnología en sí, sino nuestra complacencia."
+          },
+          {
+            "en": "Machines can process data, yet they cannot grasp human meaning.",
+            "es": "Las máquinas pueden procesar datos, pero no pueden captar el significado humano."
+          }
+        ],
+        [
+          {
+            "en": "Consequently, education must emphasize critical thinking over mere memorization.",
+            "es": "Por consiguiente, la educación debe enfatizar el pensamiento crítico sobre la mera memorización."
+          },
+          {
+            "en": "It is human judgment, not computation, that should guide our decisions.",
+            "es": "Es el juicio humano, no el cálculo, lo que debería guiar nuestras decisiones."
+          },
+          {
+            "en": "Ultimately, technology should serve humanity, not the other way around.",
+            "es": "En última instancia, la tecnología debería servir a la humanidad, no al revés."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "innovations",
+          "es": "innovaciones",
+          "ipa": "/ˌɪnəˈveɪʃənz/"
+        },
+        {
+          "en": "profoundly",
+          "es": "profundamente",
+          "ipa": "/prəˈfaʊndli/"
+        },
+        {
+          "en": "ethical",
+          "es": "ético",
+          "ipa": "/ˈɛθɪkəl/"
+        },
+        {
+          "en": "complacency",
+          "es": "complacencia",
+          "ipa": "/kəmˈpleɪsənsi/"
+        },
+        {
+          "en": "grasp",
+          "es": "captar",
+          "ipa": "/ɡræsp/"
+        },
+        {
+          "en": "judgment",
+          "es": "juicio",
+          "ipa": "/ˈdʒʌdʒmənt/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does the author say is the greatest risk?",
+          "options": [
+            "The technology itself",
+            "Our complacency",
+            "The cost"
+          ],
+          "answer": "Our complacency"
+        },
+        {
+          "q": "What can machines NOT do?",
+          "options": [
+            "Process data",
+            "Grasp human meaning",
+            "Compute"
+          ],
+          "answer": "Grasp human meaning"
+        },
+        {
+          "q": "What should technology do?",
+          "options": [
+            "Serve humanity",
+            "Replace humans",
+            "Make decisions alone"
+          ],
+          "answer": "Serve humanity"
+        }
+      ]
+    },
+    {
+      "id": "s_a1_3",
+      "type": "short_story",
+      "level": "A1",
+      "emoji": "🐶",
+      "title": "My Dog Rocky",
+      "title_es": "Mi perro Rocky",
+      "summary_es": "Un niño describe a su perro y su rutina diaria.",
+      "topic": "Mascotas y rutina",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "I have a dog. His name is Rocky.",
+            "es": "Tengo un perro. Se llama Rocky."
+          },
+          {
+            "en": "He is small and brown.",
+            "es": "Es pequeño y marrón."
+          },
+          {
+            "en": "Every morning, Rocky wakes me up.",
+            "es": "Cada mañana, Rocky me despierta."
+          },
+          {
+            "en": "We go to the park together.",
+            "es": "Vamos al parque juntos."
+          }
+        ],
+        [
+          {
+            "en": "He likes to run and play.",
+            "es": "Le gusta correr y jugar."
+          },
+          {
+            "en": "In the evening, he eats his food.",
+            "es": "Por la tarde, come su comida."
+          },
+          {
+            "en": "Rocky is my best friend.",
+            "es": "Rocky es mi mejor amigo."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "dog",
+          "es": "perro",
+          "ipa": "/dɔːɡ/"
+        },
+        {
+          "en": "small",
+          "es": "pequeño",
+          "ipa": "/smɔːl/"
+        },
+        {
+          "en": "morning",
+          "es": "mañana",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        {
+          "en": "park",
+          "es": "parque",
+          "ipa": "/pɑːrk/"
+        },
+        {
+          "en": "run",
+          "es": "correr",
+          "ipa": "/rʌn/"
+        },
+        {
+          "en": "friend",
+          "es": "amigo",
+          "ipa": "/frɛnd/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the dog's name?",
+          "options": [
+            "Rocky",
+            "Max",
+            "Bo"
+          ],
+          "answer": "Rocky"
+        },
+        {
+          "q": "What color is the dog?",
+          "options": [
+            "Black",
+            "Brown",
+            "White"
+          ],
+          "answer": "Brown"
+        },
+        {
+          "q": "Where do they go together?",
+          "options": [
+            "To school",
+            "To the park",
+            "To the store"
+          ],
+          "answer": "To the park"
+        }
+      ]
+    },
+    {
+      "id": "s_a2_3",
+      "type": "short_story",
+      "level": "A2",
+      "emoji": "🎂",
+      "title": "A Surprise Party",
+      "title_es": "Una fiesta sorpresa",
+      "summary_es": "Los amigos preparan una fiesta sorpresa para Sara.",
+      "topic": "Celebraciones",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "Last Friday, we planned a surprise party for Sara.",
+            "es": "El viernes pasado, planeamos una fiesta sorpresa para Sara."
+          },
+          {
+            "en": "We decorated the house and bought a big cake.",
+            "es": "Decoramos la casa y compramos un pastel grande."
+          },
+          {
+            "en": "Everyone arrived early and stayed quiet.",
+            "es": "Todos llegaron temprano y se quedaron callados."
+          },
+          {
+            "en": "When Sara opened the door, we shouted 'Surprise!'",
+            "es": "Cuando Sara abrió la puerta, gritamos '¡Sorpresa!'"
+          }
+        ],
+        [
+          {
+            "en": "She was very happy and a little surprised.",
+            "es": "Estaba muy feliz y un poco sorprendida."
+          },
+          {
+            "en": "We danced and ate cake all night.",
+            "es": "Bailamos y comimos pastel toda la noche."
+          },
+          {
+            "en": "It was a wonderful evening.",
+            "es": "Fue una velada maravillosa."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "surprise",
+          "es": "sorpresa",
+          "ipa": "/sərˈpraɪz/"
+        },
+        {
+          "en": "party",
+          "es": "fiesta",
+          "ipa": "/ˈpɑːrti/"
+        },
+        {
+          "en": "decorated",
+          "es": "decoramos",
+          "ipa": "/ˈdɛkəreɪtɪd/"
+        },
+        {
+          "en": "cake",
+          "es": "pastel",
+          "ipa": "/keɪk/"
+        },
+        {
+          "en": "quiet",
+          "es": "callado",
+          "ipa": "/ˈkwaɪət/"
+        },
+        {
+          "en": "danced",
+          "es": "bailamos",
+          "ipa": "/dænst/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who was the party for?",
+          "options": [
+            "Sara",
+            "Pedro",
+            "Ana"
+          ],
+          "answer": "Sara"
+        },
+        {
+          "q": "What did they buy?",
+          "options": [
+            "A big cake",
+            "Flowers",
+            "A gift card"
+          ],
+          "answer": "A big cake"
+        },
+        {
+          "q": "How did Sara feel?",
+          "options": [
+            "Angry",
+            "Happy and surprised",
+            "Bored"
+          ],
+          "answer": "Happy and surprised"
+        }
+      ]
+    },
+    {
+      "id": "s_b2_2",
+      "type": "short_story",
+      "level": "B2",
+      "emoji": "🌱",
+      "title": "The Small Change",
+      "title_es": "El pequeño cambio",
+      "summary_es": "Una comunidad transforma su barrio con pequeñas acciones.",
+      "topic": "Comunidad y entorno",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "When the residents noticed how polluted their street had become, they decided to act.",
+            "es": "Cuando los residentes notaron lo contaminada que se había vuelto su calle, decidieron actuar."
+          },
+          {
+            "en": "Rather than waiting for the government, they organized themselves.",
+            "es": "En lugar de esperar al gobierno, se organizaron."
+          },
+          {
+            "en": "Every weekend, volunteers collected waste and planted trees.",
+            "es": "Cada fin de semana, los voluntarios recogían residuos y plantaban árboles."
+          },
+          {
+            "en": "At first, progress was slow and some neighbors were skeptical.",
+            "es": "Al principio, el progreso era lento y algunos vecinos eran escépticos."
+          }
+        ],
+        [
+          {
+            "en": "Nevertheless, within a year the neighborhood had completely changed.",
+            "es": "No obstante, en un año el barrio había cambiado por completo."
+          },
+          {
+            "en": "The project proved that small, consistent actions can have a big impact.",
+            "es": "El proyecto demostró que las acciones pequeñas y constantes pueden tener un gran impacto."
+          },
+          {
+            "en": "Today, other communities use it as an example to follow.",
+            "es": "Hoy, otras comunidades lo usan como un ejemplo a seguir."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "polluted",
+          "es": "contaminada",
+          "ipa": "/pəˈluːtɪd/"
+        },
+        {
+          "en": "volunteers",
+          "es": "voluntarios",
+          "ipa": "/ˌvɑːlənˈtɪrz/"
+        },
+        {
+          "en": "waste",
+          "es": "residuos",
+          "ipa": "/weɪst/"
+        },
+        {
+          "en": "skeptical",
+          "es": "escéptico",
+          "ipa": "/ˈskɛptɪkəl/"
+        },
+        {
+          "en": "impact",
+          "es": "impacto",
+          "ipa": "/ˈɪmpækt/"
+        },
+        {
+          "en": "community",
+          "es": "comunidad",
+          "ipa": "/kəˈmjuːnəti/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did the residents decide to do?",
+          "options": [
+            "Wait for the government",
+            "Act themselves",
+            "Move away"
+          ],
+          "answer": "Act themselves"
+        },
+        {
+          "q": "What did the volunteers do?",
+          "options": [
+            "Collected waste and planted trees",
+            "Built houses",
+            "Opened shops"
+          ],
+          "answer": "Collected waste and planted trees"
+        },
+        {
+          "q": "What did the project prove?",
+          "options": [
+            "Small actions have a big impact",
+            "Nothing changes",
+            "Only money matters"
+          ],
+          "answer": "Small actions have a big impact"
+        }
+      ]
+    },
+    {
+      "id": "s_b2_3",
+      "type": "short_story",
+      "level": "B2",
+      "emoji": "💡",
+      "title": "The Late Bloomer",
+      "title_es": "El que florece tarde",
+      "summary_es": "Una mujer cambia de carrera a los cuarenta y encuentra su pasión.",
+      "topic": "Desarrollo personal",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "For most of her life, Marina had worked in a job she found unfulfilling.",
+            "es": "Durante casi toda su vida, Marina había trabajado en un empleo que le resultaba insatisfactorio."
+          },
+          {
+            "en": "It wasn't until her forties that she discovered a passion for design.",
+            "es": "No fue hasta los cuarenta cuando descubrió una pasión por el diseño."
+          },
+          {
+            "en": "Many people told her it was too late to start over.",
+            "es": "Mucha gente le decía que era demasiado tarde para empezar de nuevo."
+          },
+          {
+            "en": "Nevertheless, she enrolled in evening classes while keeping her day job.",
+            "es": "Sin embargo, se inscribió en clases nocturnas mientras mantenía su trabajo diurno."
+          }
+        ],
+        [
+          {
+            "en": "Progress was slow, and there were moments when she nearly gave up.",
+            "es": "El progreso era lento, y hubo momentos en que casi se rindió."
+          },
+          {
+            "en": "Eventually, her persistence paid off and she launched her own studio.",
+            "es": "Con el tiempo, su perseverancia dio frutos y abrió su propio estudio."
+          },
+          {
+            "en": "Her story reminds us that it is never too late to reinvent ourselves.",
+            "es": "Su historia nos recuerda que nunca es demasiado tarde para reinventarnos."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "unfulfilling",
+          "es": "insatisfactorio",
+          "ipa": "/ˌʌnfʊlˈfɪlɪŋ/"
+        },
+        {
+          "en": "passion",
+          "es": "pasión",
+          "ipa": "/ˈpæʃən/"
+        },
+        {
+          "en": "enrolled",
+          "es": "se inscribió",
+          "ipa": "/ɪnˈroʊld/"
+        },
+        {
+          "en": "persistence",
+          "es": "perseverancia",
+          "ipa": "/pərˈsɪstəns/"
+        },
+        {
+          "en": "paid off",
+          "es": "dio frutos",
+          "ipa": "/peɪd ɔːf/"
+        },
+        {
+          "en": "reinvent",
+          "es": "reinventar",
+          "ipa": "/ˌriːɪnˈvɛnt/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When did Marina discover her passion?",
+          "options": [
+            "In her twenties",
+            "In her forties",
+            "As a child"
+          ],
+          "answer": "In her forties"
+        },
+        {
+          "q": "What did she do to pursue it?",
+          "options": [
+            "Quit immediately",
+            "Took evening classes",
+            "Did nothing"
+          ],
+          "answer": "Took evening classes"
+        },
+        {
+          "q": "What is the message of the story?",
+          "options": [
+            "It's never too late to reinvent yourself",
+            "Always play it safe",
+            "Money is everything"
+          ],
+          "answer": "It's never too late to reinvent yourself"
+        }
+      ]
+    },
+    {
+      "id": "s_b2_4",
+      "type": "short_story",
+      "level": "B2",
+      "emoji": "🤝",
+      "title": "The Misunderstanding",
+      "title_es": "El malentendido",
+      "summary_es": "Dos colegas resuelven un conflicto gracias a la comunicación.",
+      "topic": "Comunicación",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "Tom assumed his colleague had ignored his email on purpose.",
+            "es": "Tom supuso que su colega había ignorado su correo a propósito."
+          },
+          {
+            "en": "Feeling offended, he started avoiding her at the office.",
+            "es": "Sintiéndose ofendido, empezó a evitarla en la oficina."
+          },
+          {
+            "en": "The tension between them grew over several days.",
+            "es": "La tensión entre ellos creció durante varios días."
+          },
+          {
+            "en": "Eventually, their manager suggested they talk it through.",
+            "es": "Finalmente, su jefe sugirió que lo hablaran."
+          }
+        ],
+        [
+          {
+            "en": "It turned out the email had gone straight to her spam folder.",
+            "es": "Resultó que el correo había ido directo a su carpeta de spam."
+          },
+          {
+            "en": "Both of them realized how easily assumptions can damage a relationship.",
+            "es": "Ambos se dieron cuenta de lo fácil que las suposiciones pueden dañar una relación."
+          },
+          {
+            "en": "From then on, they made a point of communicating clearly.",
+            "es": "A partir de entonces, se propusieron comunicarse con claridad."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "assumed",
+          "es": "supuso",
+          "ipa": "/əˈsuːmd/"
+        },
+        {
+          "en": "offended",
+          "es": "ofendido",
+          "ipa": "/əˈfɛndɪd/"
+        },
+        {
+          "en": "tension",
+          "es": "tensión",
+          "ipa": "/ˈtɛnʃən/"
+        },
+        {
+          "en": "turned out",
+          "es": "resultó",
+          "ipa": "/tɜːrnd aʊt/"
+        },
+        {
+          "en": "assumptions",
+          "es": "suposiciones",
+          "ipa": "/əˈsʌmpʃənz/"
+        },
+        {
+          "en": "clearly",
+          "es": "con claridad",
+          "ipa": "/ˈklɪrli/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Tom avoid his colleague?",
+          "options": [
+            "He thought she ignored him",
+            "She was rude",
+            "He was busy"
+          ],
+          "answer": "He thought she ignored him"
+        },
+        {
+          "q": "What had actually happened to the email?",
+          "options": [
+            "It went to spam",
+            "She deleted it",
+            "He never sent it"
+          ],
+          "answer": "It went to spam"
+        },
+        {
+          "q": "What did they learn?",
+          "options": [
+            "To communicate clearly",
+            "To avoid each other",
+            "To change jobs"
+          ],
+          "answer": "To communicate clearly"
+        }
+      ]
+    },
+    {
+      "id": "s_b2_5",
+      "type": "short_story",
+      "level": "B2",
+      "emoji": "🏝️",
+      "title": "The Island Without Wi-Fi",
+      "title_es": "La isla sin wifi",
+      "summary_es": "Un adicto al trabajo pasa una semana desconectado y descubre algo inesperado.",
+      "topic": "Tecnología y bienestar",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "When Daniel booked a week on a remote island, he didn't realize there would be no signal at all.",
+            "es": "Cuando Daniel reservó una semana en una isla remota, no se dio cuenta de que no habría señal en absoluto."
+          },
+          {
+            "en": "For the first two days, he kept checking a phone that had nothing to show him.",
+            "es": "Durante los dos primeros días, no dejaba de mirar un teléfono que no tenía nada que mostrarle."
+          },
+          {
+            "en": "By the third day, something strange happened: he started noticing things.",
+            "es": "Al tercer día, ocurrió algo extraño: empezó a fijarse en las cosas."
+          },
+          {
+            "en": "The fishermen repaired their nets while telling stories he half understood.",
+            "es": "Los pescadores reparaban sus redes mientras contaban historias que él entendía a medias."
+          }
+        ],
+        [
+          {
+            "en": "He helped an old man carry water, and they talked for an hour using simple words and gestures.",
+            "es": "Ayudó a un anciano a cargar agua, y hablaron durante una hora usando palabras sencillas y gestos."
+          },
+          {
+            "en": "On the last night, Daniel wrote in a notebook instead of typing on a screen.",
+            "es": "La última noche, Daniel escribió en un cuaderno en lugar de teclear en una pantalla."
+          },
+          {
+            "en": "\"I came here to disconnect,\" he wrote, \"but actually, I finally connected.\"",
+            "es": "\"Vine aquí a desconectarme\", escribió, \"pero en realidad, por fin me conecté.\""
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "remote",
+          "es": "remoto",
+          "ipa": "/rɪˈmoʊt/"
+        },
+        {
+          "en": "signal",
+          "es": "señal",
+          "ipa": "/ˈsɪɡnəl/"
+        },
+        {
+          "en": "noticing",
+          "es": "fijándose en",
+          "ipa": "/ˈnoʊtɪsɪŋ/"
+        },
+        {
+          "en": "nets",
+          "es": "redes",
+          "ipa": "/nɛts/"
+        },
+        {
+          "en": "gestures",
+          "es": "gestos",
+          "ipa": "/ˈdʒɛstʃərz/"
+        },
+        {
+          "en": "notebook",
+          "es": "cuaderno",
+          "ipa": "/ˈnoʊtbʊk/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What surprised Daniel about the island?",
+          "options": [
+            "There was no signal",
+            "It was crowded",
+            "It was expensive"
+          ],
+          "answer": "There was no signal"
+        },
+        {
+          "q": "What changed on the third day?",
+          "options": [
+            "He started noticing things",
+            "He found Wi-Fi",
+            "He went home"
+          ],
+          "answer": "He started noticing things"
+        },
+        {
+          "q": "What did he write on the last night?",
+          "options": [
+            "That he finally connected",
+            "That he hated the island",
+            "A work email"
+          ],
+          "answer": "That he finally connected"
+        }
+      ]
+    },
+    {
+      "id": "s_c1_3",
+      "type": "short_story",
+      "level": "C1",
+      "emoji": "⏳",
+      "title": "The Art of Slow Thinking",
+      "title_es": "El arte de pensar despacio",
+      "summary_es": "Un ensayo breve sobre por qué las mejores decisiones no son las más rápidas.",
+      "topic": "Psicología y hábitos",
+      "minutes": 2,
+      "paragraphs": [
+        [
+          {
+            "en": "We live in an age that mistakes speed for intelligence.",
+            "es": "Vivimos en una época que confunde la velocidad con la inteligencia."
+          },
+          {
+            "en": "Notifications reward the instant reply; algorithms amplify the hasty opinion.",
+            "es": "Las notificaciones premian la respuesta instantánea; los algoritmos amplifican la opinión apresurada."
+          },
+          {
+            "en": "Yet the decisions we regret most are rarely the ones we made too slowly.",
+            "es": "Sin embargo, las decisiones de las que más nos arrepentimos rara vez son las que tomamos demasiado despacio."
+          },
+          {
+            "en": "Slow thinking is not hesitation; it is deliberate resistance to the shallow.",
+            "es": "Pensar despacio no es titubear; es una resistencia deliberada a lo superficial."
+          }
+        ],
+        [
+          {
+            "en": "It asks uncomfortable questions: What am I assuming? What would change my mind?",
+            "es": "Plantea preguntas incómodas: ¿Qué estoy asumiendo? ¿Qué me haría cambiar de opinión?"
+          },
+          {
+            "en": "Paradoxically, those who pause the longest often act the most decisively.",
+            "es": "Paradójicamente, quienes más se detienen suelen actuar con mayor decisión."
+          },
+          {
+            "en": "In a noisy world, patience may be the last true competitive advantage.",
+            "es": "En un mundo ruidoso, la paciencia puede ser la última ventaja competitiva verdadera."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "hasty",
+          "es": "apresurado",
+          "ipa": "/ˈheɪsti/"
+        },
+        {
+          "en": "regret",
+          "es": "arrepentirse",
+          "ipa": "/rɪˈɡrɛt/"
+        },
+        {
+          "en": "hesitation",
+          "es": "titubeo",
+          "ipa": "/ˌhɛzɪˈteɪʃən/"
+        },
+        {
+          "en": "deliberate",
+          "es": "deliberado",
+          "ipa": "/dɪˈlɪbərət/"
+        },
+        {
+          "en": "assuming",
+          "es": "asumiendo",
+          "ipa": "/əˈsuːmɪŋ/"
+        },
+        {
+          "en": "advantage",
+          "es": "ventaja",
+          "ipa": "/ədˈvæntɪdʒ/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does the age we live in mistake speed for?",
+          "options": [
+            "Intelligence",
+            "Kindness",
+            "Wealth"
+          ],
+          "answer": "Intelligence"
+        },
+        {
+          "q": "According to the text, slow thinking is…",
+          "options": [
+            "Deliberate resistance to the shallow",
+            "A form of fear",
+            "A waste of time"
+          ],
+          "answer": "Deliberate resistance to the shallow"
+        },
+        {
+          "q": "What may be the last true competitive advantage?",
+          "options": [
+            "Patience",
+            "Technology",
+            "Money"
+          ],
+          "answer": "Patience"
+        }
+      ]
+    },
+    {
+      "id": "ls_a1_1",
+      "type": "long_story",
+      "level": "A1",
+      "emoji": "🚲",
+      "title": "The Red Bicycle",
+      "title_es": "La bicicleta roja",
+      "summary_es": "Leo ahorra dinero durante meses para comprar una bicicleta y descubrir su ciudad.",
+      "topic": "Vida cotidiana",
+      "minutes": 4,
+      "paragraphs": [
+        [
+          {
+            "en": "Leo lives in a quiet town near the mountains.",
+            "es": "Leo vive en un pueblo tranquilo cerca de las montañas."
+          },
+          {
+            "en": "Every morning, he walks thirty minutes to his school.",
+            "es": "Cada mañana, camina treinta minutos hasta su escuela."
+          },
+          {
+            "en": "On the way, he passes a small shop with a red bicycle in the window.",
+            "es": "En el camino, pasa por una tienda pequeña con una bicicleta roja en el escaparate."
+          },
+          {
+            "en": "Leo stops and looks at the bicycle every single day.",
+            "es": "Leo se detiene y mira la bicicleta todos los días."
+          }
+        ],
+        [
+          {
+            "en": "He wants the bicycle very much, so he decides to save money.",
+            "es": "Quiere mucho la bicicleta, así que decide ahorrar dinero."
+          },
+          {
+            "en": "After school, Leo helps his neighbor wash his car.",
+            "es": "Después de la escuela, Leo ayuda a su vecino a lavar su coche."
+          },
+          {
+            "en": "On Saturdays, he waters the plants in his grandmother’s garden.",
+            "es": "Los sábados, riega las plantas en el jardín de su abuela."
+          },
+          {
+            "en": "He puts every coin into a blue glass jar on his desk.",
+            "es": "Guarda cada moneda en un frasco de vidrio azul sobre su escritorio."
+          }
+        ],
+        [
+          {
+            "en": "Three months pass, and the blue jar is finally full.",
+            "es": "Pasan tres meses y el frasco azul por fin está lleno."
+          },
+          {
+            "en": "Leo counts the money carefully with his mother at the kitchen table.",
+            "es": "Leo cuenta el dinero con cuidado junto a su madre en la mesa de la cocina."
+          },
+          {
+            "en": "They walk together to the shop near the square.",
+            "es": "Caminan juntos hasta la tienda cerca de la plaza."
+          },
+          {
+            "en": "The shopkeeper smiles and gives Leo the keys to the lock.",
+            "es": "El dueño de la tienda sonríe y le entrega a Leo las llaves del candado."
+          }
+        ],
+        [
+          {
+            "en": "Now Leo rides his red bicycle to school in only ten minutes.",
+            "es": "Ahora Leo va en su bicicleta roja a la escuela en solo diez minutos."
+          },
+          {
+            "en": "On Sunday afternoons, he rides by the river with his friends.",
+            "es": "Los domingos por la tarde, pasea junto al río con sus amigos."
+          },
+          {
+            "en": "He feels proud because he worked hard for his dream.",
+            "es": "Se siente orgulloso porque trabajó duro por su sueño."
+          },
+          {
+            "en": "The red bicycle makes every morning brighter.",
+            "es": "La bicicleta roja hace que cada mañana sea más alegre."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "quiet",
+          "es": "tranquilo",
+          "ipa": "/ˈkwaɪət/"
+        },
+        {
+          "en": "bicycle",
+          "es": "bicicleta",
+          "ipa": "/ˈbaɪsɪkəl/"
+        },
+        {
+          "en": "save",
+          "es": "ahorrar",
+          "ipa": "/seɪv/"
+        },
+        {
+          "en": "neighbor",
+          "es": "vecino",
+          "ipa": "/ˈneɪbər/"
+        },
+        {
+          "en": "jar",
+          "es": "frasco",
+          "ipa": "/dʒɑːr/"
+        },
+        {
+          "en": "proud",
+          "es": "orgulloso",
+          "ipa": "/praʊd/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How long did Leo walk to school at the start?",
+          "options": [
+            "Ten minutes",
+            "Thirty minutes",
+            "One hour"
+          ],
+          "answer": "Thirty minutes"
+        },
+        {
+          "q": "Where did Leo keep his coins?",
+          "options": [
+            "In a blue glass jar",
+            "Under his bed",
+            "In a red bag"
+          ],
+          "answer": "In a blue glass jar"
+        },
+        {
+          "q": "How fast can Leo get to school now?",
+          "options": [
+            "In five minutes",
+            "In ten minutes",
+            "In twenty minutes"
+          ],
+          "answer": "In ten minutes"
+        }
+      ]
+    },
+    {
+      "id": "ls_a2_1",
+      "type": "long_story",
+      "level": "A2",
+      "emoji": "🌧️",
+      "title": "The Rainy Night at the Station",
+      "title_es": "La noche lluviosa en la estación",
+      "summary_es": "Clara pierde el último tren bajo la lluvia, pero conoce a alguien que cambia su noche.",
+      "topic": "Viajes y encuentros",
+      "minutes": 5,
+      "paragraphs": [
+        [
+          {
+            "en": "It was already nine o’clock when Clara arrived at the central train station.",
+            "es": "Ya eran las nueve cuando Clara llegó a la estación central de trenes."
+          },
+          {
+            "en": "Heavy rain was falling outside, and her umbrella had broken ten minutes earlier.",
+            "es": "Afuera caía una lluvia intensa y su paraguas se había roto diez minutos antes."
+          },
+          {
+            "en": "She looked up at the departure board and saw bad news.",
+            "es": "Miró hacia el tablero de salidas y vio malas noticias."
+          },
+          {
+            "en": "The last train to her town had left five minutes ago.",
+            "es": "El último tren hacia su pueblo había salido hacía cinco minutos."
+          }
+        ],
+        [
+          {
+            "en": "Clara sat on a wooden bench near the small café and sighed.",
+            "es": "Clara se sentó en una banca de madera cerca de la pequeña cafetería y suspiró."
+          },
+          {
+            "en": "Her phone battery was almost dead, and no taxis were waiting outside.",
+            "es": "La batería de su teléfono estaba casi agotada y no había taxis esperando afuera."
+          },
+          {
+            "en": "An elderly woman sitting beside her noticed Clara’s wet coat.",
+            "es": "Una mujer mayor sentada a su lado notó el abrigo mojado de Clara."
+          },
+          {
+            "en": "She offered Clara a paper cup of hot tea and a warm smile.",
+            "es": "Le ofreció a Clara un vaso de cartón con té caliente y una sonrisa cálida."
+          }
+        ],
+        [
+          {
+            "en": "They started talking about books, music, and places they had visited.",
+            "es": "Empezaron a hablar sobre libros, música y lugares que habían visitado."
+          },
+          {
+            "en": "The woman, whose name was Beatriz, was a retired music teacher.",
+            "es": "La mujer, llamada Beatriz, era una profesora de música jubilada."
+          },
+          {
+            "en": "Suddenly, Beatriz’s son arrived at the station to pick his mother up.",
+            "es": "De pronto, el hijo de Beatriz llegó a la estación para recoger a su madre."
+          },
+          {
+            "en": "When he heard Clara’s situation, he kindly offered her a ride home.",
+            "es": "Cuando escuchó la situación de Clara, amablemente le ofreció llevarla a casa."
+          }
+        ],
+        [
+          {
+            "en": "During the short drive, the three of them laughed like old friends.",
+            "es": "Durante el corto trayecto, los tres rieron como viejos amigos."
+          },
+          {
+            "en": "When Clara reached her front door, the rain had finally stopped.",
+            "es": "Cuando Clara llegó a la puerta de su casa, la lluvia por fin había parado."
+          },
+          {
+            "en": "She thanked them warmly and promised to meet Beatriz for coffee next week.",
+            "es": "Les dio las gracias con entusiasmo y prometió reunirse con Beatriz para tomar café la próxima semana."
+          },
+          {
+            "en": "Sometimes missing a train leads to an unexpected gift.",
+            "es": "A veces perder un tren conduce a un regalo inesperado."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "departure",
+          "es": "salida",
+          "ipa": "/dɪˈpɑːrtʃər/"
+        },
+        {
+          "en": "umbrella",
+          "es": "paraguas",
+          "ipa": "/ʌmˈbrɛlə/"
+        },
+        {
+          "en": "bench",
+          "es": "banca",
+          "ipa": "/bɛntʃ/"
+        },
+        {
+          "en": "retired",
+          "es": "jubilada",
+          "ipa": "/rɪˈtaɪərd/"
+        },
+        {
+          "en": "ride",
+          "es": "aventón / trayecto en auto",
+          "ipa": "/raɪd/"
+        },
+        {
+          "en": "unexpected",
+          "es": "inesperado",
+          "ipa": "/ˌʌnɪkˈspɛktɪd/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why was Clara stuck at the station?",
+          "options": [
+            "She missed the last train",
+            "The station was closed",
+            "She forgot her ticket"
+          ],
+          "answer": "She missed the last train"
+        },
+        {
+          "q": "What did Beatriz offer Clara?",
+          "options": [
+            "An umbrella",
+            "Hot tea",
+            "A train ticket"
+          ],
+          "answer": "Hot tea"
+        },
+        {
+          "q": "How did Clara get home?",
+          "options": [
+            "On a late bus",
+            "Beatriz’s son drove her",
+            "She walked in the rain"
+          ],
+          "answer": "Beatriz’s son drove her"
+        }
+      ]
+    },
+    {
+      "id": "ls_b1_1",
+      "type": "long_story",
+      "level": "B1",
+      "emoji": "📻",
+      "title": "The Midnight Radio Show",
+      "title_es": "El programa de radio de medianoche",
+      "summary_es": "Un locutor nocturno descubre que sus oyentes silenciosos forman una verdadera comunidad.",
+      "topic": "Comunicación y ciudad",
+      "minutes": 5,
+      "paragraphs": [
+        [
+          {
+            "en": "For three years, Mateo hosted a small local radio show from midnight until two in the morning.",
+            "es": "Durante tres años, Mateo presentó un pequeño programa de radio local desde la medianoche hasta las dos de la madrugada."
+          },
+          {
+            "en": "He played calm jazz records and read short reflections between songs.",
+            "es": "Ponía discos de jazz tranquilo y leía reflexiones breves entre las canciones."
+          },
+          {
+            "en": "Because the studio was quiet at that hour, he often wondered if anyone was truly listening.",
+            "es": "Como el estudio estaba en silencio a esa hora, a menudo se preguntaba si alguien realmente lo escuchaba."
+          },
+          {
+            "en": "Usually, the studio phone line stayed completely silent all night long.",
+            "es": "Por lo general, la línea telefónica del estudio permanecía completamente en silencio toda la noche."
+          }
+        ],
+        [
+          {
+            "en": "One Tuesday, a winter storm knocked out the internet across half the neighborhood.",
+            "es": "Un martes, una tormenta invernal dejó sin internet a la mitad del vecindario."
+          },
+          {
+            "en": "With streaming apps unavailable, people dusted off old battery radios in their kitchens.",
+            "es": "Sin aplicaciones de streaming disponibles, la gente desempolvó viejas radios de pilas en sus cocinas."
+          },
+          {
+            "en": "Mateo decided to open the phone lines and ask listeners what kept them awake.",
+            "es": "Mateo decidió abrir las líneas telefónicas y preguntar a los oyentes qué los mantenía despiertos."
+          },
+          {
+            "en": "Within five minutes, the small red light on his desk began blinking nonstop.",
+            "es": "En cinco minutos, la pequeña luz roja de su escritorio comenzó a parpadear sin parar."
+          }
+        ],
+        [
+          {
+            "en": "A baker called while preparing fresh bread for the dawn rush.",
+            "es": "Un panadero llamó mientras preparaba pan fresco para la hora pico del amanecer."
+          },
+          {
+            "en": "A nurse described watching the snow fall from the hospital break room.",
+            "es": "Una enfermera describió cómo veía caer la nieve desde la sala de descanso del hospital."
+          },
+          {
+            "en": "An architecture student admitted she listened every night while finishing her models.",
+            "es": "Una estudiante de arquitectura admitió que escuchaba cada noche mientras terminaba sus maquetas."
+          },
+          {
+            "en": "Each caller thanked Mateo for making the lonely night feel warmer.",
+            "es": "Cada persona que llamó agradeció a Mateo por hacer que la noche solitaria se sintiera más cálida."
+          }
+        ],
+        [
+          {
+            "en": "When the power finally returned at dawn, Mateo stepped outside into the crisp air.",
+            "es": "Cuando la electricidad por fin volvió al amanecer, Mateo salió al aire fresco."
+          },
+          {
+            "en": "He passed the bakery on his corner and noticed the baker waving through the glass.",
+            "es": "Pasó frente a la panadería de su esquina y notó al panadero saludándolo a través del vidrio."
+          },
+          {
+            "en": "For the first time, Mateo realized his voice had quietly connected dozens of neighbors.",
+            "es": "Por primera vez, Mateo comprendió que su voz había conectado discretamente a decenas de vecinos."
+          },
+          {
+            "en": "The next midnight, he switched on the microphone with a completely new sense of purpose.",
+            "es": "A la medianoche siguiente, encendió el micrófono con un sentido de propósito completamente nuevo."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "hosted",
+          "es": "presentó / condujo",
+          "ipa": "/ˈhoʊstɪd/"
+        },
+        {
+          "en": "storm",
+          "es": "tormenta",
+          "ipa": "/stɔːrm/"
+        },
+        {
+          "en": "blinking",
+          "es": "parpadeando",
+          "ipa": "/ˈblɪŋkɪŋ/"
+        },
+        {
+          "en": "baker",
+          "es": "panadero",
+          "ipa": "/ˈbeɪkər/"
+        },
+        {
+          "en": "dawn",
+          "es": "amanecer",
+          "ipa": "/dɔːn/"
+        },
+        {
+          "en": "purpose",
+          "es": "propósito",
+          "ipa": "/ˈpɜːrpəs/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did more people tune into Mateo’s radio show on Tuesday?",
+          "options": [
+            "A storm knocked out the internet",
+            "He gave away concert tickets",
+            "It was a national holiday"
+          ],
+          "answer": "A storm knocked out the internet"
+        },
+        {
+          "q": "Who were among the callers that night?",
+          "options": [
+            "A baker, a nurse, and a student",
+            "Two pilots and a chef",
+            "Only his family members"
+          ],
+          "answer": "A baker, a nurse, and a student"
+        },
+        {
+          "q": "How did Mateo feel at the end of the story?",
+          "options": [
+            "Renewed with a sense of purpose",
+            "Ready to quit his job",
+            "Annoyed by the phone calls"
+          ],
+          "answer": "Renewed with a sense of purpose"
+        }
+      ]
+    },
+    {
+      "id": "ls_b2_1",
+      "type": "long_story",
+      "level": "B2",
+      "emoji": "🧭",
+      "title": "The Mapmaker’s Apprentice",
+      "title_es": "La aprendiz del cartógrafo",
+      "summary_es": "Nora aprende que los mejores mapas no solo muestran caminos, sino historias que el tiempo intenta borrar.",
+      "topic": "Historia y oficio",
+      "minutes": 6,
+      "paragraphs": [
+        [
+          {
+            "en": "When Nora accepted an internship at the city archive, she expected to spend months scanning dusty receipts.",
+            "es": "Cuando Nora aceptó una pasantía en el archivo de la ciudad, esperaba pasar meses escaneando recibos polvorientos."
+          },
+          {
+            "en": "Instead, the head archivist assigned her to catalog a forgotten drawer of nineteenth-century coastal maps.",
+            "es": "En cambio, el archivista jefe le asignó catalogar un cajón olvidado de mapas costeros del siglo XIX."
+          },
+          {
+            "en": "Most of the sheets were faded, yet one parchment stood out because tiny pencil notes covered its margins.",
+            "es": "La mayoría de las láminas estaban descoloridas, pero un pergamino destacaba porque diminutas notas a lápiz cubrían sus márgenes."
+          },
+          {
+            "en": "Whoever drew it had marked shipwrecks, shifting sandbars, and small lighthouses that no longer existed.",
+            "es": "Quien lo dibujó había marcado naufragios, bancos de arena cambiantes y pequeños faros que ya no existían."
+          }
+        ],
+        [
+          {
+            "en": "Curious about the handwriting, Nora cross-referenced the dates with old harbor logs.",
+            "es": "Intrigada por la caligrafía, Nora cruzó las fechas con antiguos registros del puerto."
+          },
+          {
+            "en": "She discovered that the draftsman had been a young apprentice who walked the coastline after every major storm.",
+            "es": "Descubrió que el dibujante había sido un joven aprendiz que recorría la costa después de cada gran tormenta."
+          },
+          {
+            "en": "While official surveyors relied on rigid averages, the apprentice recorded how the tide actually behaved.",
+            "es": "Mientras los agrimensores oficiales dependían de promedios rígidos, el aprendiz registraba cómo se comportaba realmente la marea."
+          },
+          {
+            "en": "His stubborn attention to detail had saved several fishing boats from running aground.",
+            "es": "Su obstinada atención al detalle había salvado a varios barcos pesqueros de encallar."
+          }
+        ],
+        [
+          {
+            "en": "Nora spent three weeks digitizing the map at high resolution and transcribing every margin note.",
+            "es": "Nora pasó tres semanas digitalizando el mapa en alta resolución y transcribiendo cada nota al margen."
+          },
+          {
+            "en": "She noticed that modern flood zones matched the apprentice’s forgotten warnings almost to the meter.",
+            "es": "Notó que las zonas de inundación modernas coincidían casi al metro con las advertencias olvidadas del aprendiz."
+          },
+          {
+            "en": "When she presented her findings to the urban planning committee, the room fell completely silent.",
+            "es": "Cuando presentó sus hallazgos ante el comité de planificación urbana, la sala quedó en completo silencio."
+          },
+          {
+            "en": "Engineers immediately realized they had overlooked natural drainage channels hidden beneath newer streets.",
+            "es": "Los ingenieros comprendieron de inmediato que habían pasado por alto canales naturales de drenaje ocultos bajo calles más nuevas."
+          }
+        ],
+        [
+          {
+            "en": "Two months later, the city revised its coastal barrier design based on that single sheet of paper.",
+            "es": "Dos meses después, la ciudad revisó el diseño de su barrera costera basándose en aquella sola hoja de papel."
+          },
+          {
+            "en": "Nora’s internship ended, yet she stayed on to lead a digital preservation project for local sailors’ charts.",
+            "es": "La pasantía de Nora terminó, pero se quedó para dirigir un proyecto de preservación digital de cartas náuticas locales."
+          },
+          {
+            "en": "She had learned that progress rarely requires inventing everything from scratch.",
+            "es": "Había aprendido que el progreso rara vez exige inventar todo desde cero."
+          },
+          {
+            "en": "Often, the wisest path forward begins by listening carefully to people who paid close attention before us.",
+            "es": "A menudo, el camino más sabio hacia adelante empieza escuchando con atención a quienes observaron con cuidado antes que nosotros."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "archive",
+          "es": "archivo",
+          "ipa": "/ˈɑːrkaɪv/"
+        },
+        {
+          "en": "parchment",
+          "es": "pergamino",
+          "ipa": "/ˈpɑːrtʃmənt/"
+        },
+        {
+          "en": "tide",
+          "es": "marea",
+          "ipa": "/taɪd/"
+        },
+        {
+          "en": "stubborn",
+          "es": "obstinado",
+          "ipa": "/ˈstʌbərn/"
+        },
+        {
+          "en": "overlooked",
+          "es": "pasaron por alto",
+          "ipa": "/ˌoʊvərˈlʊkt/"
+        },
+        {
+          "en": "preservation",
+          "es": "preservación",
+          "ipa": "/ˌprɛzərˈveɪʃən/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What made one coastal map stand out to Nora?",
+          "options": [
+            "Tiny pencil notes in the margins",
+            "Gold ink illustrations",
+            "A royal signature on the back"
+          ],
+          "answer": "Tiny pencil notes in the margins"
+        },
+        {
+          "q": "How did the apprentice gather accurate data?",
+          "options": [
+            "By walking the coastline after storms",
+            "By copying foreign atlases",
+            "By interviewing passengers at hotels"
+          ],
+          "answer": "By walking the coastline after storms"
+        },
+        {
+          "q": "Why was Nora’s discovery valuable to modern engineers?",
+          "options": [
+            "It revealed overlooked drainage channels in flood zones",
+            "It showed where buried treasure was located",
+            "It lowered the cost of steel bridges"
+          ],
+          "answer": "It revealed overlooked drainage channels in flood zones"
+        }
+      ]
+    },
+    {
+      "id": "ls_c1_1",
+      "type": "long_story",
+      "level": "C1",
+      "emoji": "🎻",
+      "title": "The Acoustics of Silence",
+      "title_es": "La acústica del silencio",
+      "summary_es": "Un restaurador de violines descubre por qué las pausas casi imperceptibles definen tanto la música como la conversación.",
+      "topic": "Arte y percepción",
+      "minutes": 6,
+      "paragraphs": [
+        [
+          {
+            "en": "For forty years, Julian had repaired stringed instruments in a narrow workshop overlooking a cobblestone courtyard.",
+            "es": "Durante cuarenta años, Julian había reparado instrumentos de cuerda en un estrecho taller con vista a un patio empedrado."
+          },
+          {
+            "en": "Musicians trusted him not merely for his steady hands, but for an ear capable of detecting microscopic flaws in resonance.",
+            "es": "Los músicos confiaban en él no solo por su pulso firme, sino por un oído capaz de detectar fallos microscópicos en la resonancia."
+          },
+          {
+            "en": "Whenever a violinist complained that an instrument sounded harsh, Julian rarely adjusted the strings first.",
+            "es": "Cada vez que un violinista se quejaba de que un instrumento sonaba áspero, Julian rara vez ajustaba primero las cuerdas."
+          },
+          {
+            "en": "Instead, he examined the hollow interior, knowing that clarity depends on the geometry of empty space.",
+            "es": "En cambio, examinaba el interior hueco, sabiendo que la claridad depende de la geometría del espacio vacío."
+          }
+        ],
+        [
+          {
+            "en": "One autumn afternoon, a young cellist named Maya brought him a cello that had belonged to her late grandfather.",
+            "es": "Una tarde de otoño, una joven violonchelista llamada Maya le llevó un chelo que había pertenecido a su difunto abuelo."
+          },
+          {
+            "en": "Although the varnish remained immaculate, the sound seemed strangely muted, as though trapped beneath heavy velvet.",
+            "es": "Aunque el barniz seguía impecable, el sonido parecía extrañamente apagado, como atrapado bajo un terciopelo pesado."
+          },
+          {
+            "en": "Moreover, Maya confessed she was preparing for a decisive audition yet felt paralyzed by comparisons with seasoned performers.",
+            "es": "Además, Maya confesó que se preparaba para una audición decisiva, pero se sentía paralizada al compararse con intérpretes veteranos."
+          },
+          {
+            "en": "Julian listened without interrupting, allowing the quiet hum of the street outside to settle between her sentences.",
+            "es": "Julian escuchó sin interrumpir, dejando que el suave murmullo de la calle se asentara entre sus frases."
+          }
+        ],
+        [
+          {
+            "en": "Upon inspecting the soundpost with a small mirror, Julian spotted a hairline shift caused by seasonal humidity.",
+            "es": "Al inspeccionar el alma del chelo con un pequeño espejo, Julian detectó un desplazamiento mínimo causado por la humedad estacional."
+          },
+          {
+            "en": "With patient precision, he nudged the maple dowel two millimeters until the spruce top could breathe freely again.",
+            "es": "Con paciente precisión, movió la espiga de arce dos milímetros hasta que la tapa de abeto pudo respirar libremente de nuevo."
+          },
+          {
+            "en": "When Maya drew her bow across the C string, a rich, unforced warmth filled every corner of the studio.",
+            "es": "Cuando Maya pasó el arco por la cuerda do, una calidez rica y natural llenó cada rincón del taller."
+          },
+          {
+            "en": "Yet as she rushed into a rapid passage, Julian gently raised his hand and asked her to pause before the final phrase.",
+            "es": "Sin embargo, cuando se apresuró en un pasaje rápido, Julian levantó suavemente la mano y le pidió que hiciera una pausa antes de la frase final."
+          }
+        ],
+        [
+          {
+            "en": "That single second of deliberate silence transformed the melody from a technical exercise into a genuine confession.",
+            "es": "Ese único segundo de silencio deliberado transformó la melodía de un ejercicio técnico en una confesión genuina."
+          },
+          {
+            "en": "Julian explained that listeners remember tension and release far more vividly than sheer velocity.",
+            "es": "Julian le explicó que los oyentes recuerdan la tensión y la liberación con mucha más intensidad que la pura velocidad."
+          },
+          {
+            "en": "By the time Maya walked out into the evening light, she carried not only a restored instrument, but a calmer way of breathing.",
+            "es": "Cuando Maya salió hacia la luz del atardecer, llevaba no solo un instrumento restaurado, sino una manera más serena de respirar."
+          },
+          {
+            "en": "In music, as in language, it is often the unhurried interval that gives every surrounding note its weight.",
+            "es": "En la música, como en el lenguaje, a menudo es el intervalo sin prisa lo que da peso a cada nota que lo rodea."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "resonance",
+          "es": "resonancia",
+          "ipa": "/ˈrɛzənəns/"
+        },
+        {
+          "en": "flaws",
+          "es": "imperfecciones / fallos",
+          "ipa": "/flɔːz/"
+        },
+        {
+          "en": "muted",
+          "es": "apagado / amortiguado",
+          "ipa": "/ˈmjuːtɪd/"
+        },
+        {
+          "en": "seasoned",
+          "es": "experimentado / veterano",
+          "ipa": "/ˈsiːzənd/"
+        },
+        {
+          "en": "sheer",
+          "es": "puro / mero",
+          "ipa": "/ʃɪr/"
+        },
+        {
+          "en": "interval",
+          "es": "intervalo",
+          "ipa": "/ˈɪntərvəl/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Maya’s cello initially sound muted?",
+          "options": [
+            "A humidity-caused shift in the soundpost",
+            "Broken strings from travel",
+            "Damaged exterior varnish"
+          ],
+          "answer": "A humidity-caused shift in the soundpost"
+        },
+        {
+          "q": "What did Julian ask Maya to change in her playing?",
+          "options": [
+            "To pause deliberately before the final phrase",
+            "To play the rapid passage much faster",
+            "To use a heavier bow"
+          ],
+          "answer": "To pause deliberately before the final phrase"
+        },
+        {
+          "q": "What parallel does the ending draw between music and language?",
+          "options": [
+            "Unhurried pauses give meaning and weight to what surrounds them",
+            "Speed always impresses an audience",
+            "Instruments require constant replacement"
+          ],
+          "answer": "Unhurried pauses give meaning and weight to what surrounds them"
+        }
+      ]
+    },
+    {
+      "id": "art_a1_1",
+      "type": "article",
+      "level": "A1",
+      "emoji": "☕",
+      "title": "Ten Minutes of English Every Morning",
+      "title_es": "Diez minutos de inglés cada mañana",
+      "summary_es": "Por qué leer un texto corto cada mañana funciona mejor que estudiar mucho una sola vez.",
+      "topic": "Hábitos y aprendizaje",
+      "minutes": 3,
+      "paragraphs": [
+        [
+          {
+            "en": "Many people want to learn English, but they feel they have no time.",
+            "es": "Muchas personas quieren aprender inglés, pero sienten que no tienen tiempo."
+          },
+          {
+            "en": "They wait for a free weekend to study for two hours.",
+            "es": "Esperan un fin de semana libre para estudiar durante dos horas."
+          },
+          {
+            "en": "Usually, that free weekend never comes, and they feel tired.",
+            "es": "Por lo general, ese fin de semana libre nunca llega y se sienten cansados."
+          },
+          {
+            "en": "There is a much easier way to build a strong habit.",
+            "es": "Existe una forma mucho más sencilla de crear un hábito sólido."
+          }
+        ],
+        [
+          {
+            "en": "Try reading in English for just ten minutes every morning.",
+            "es": "Intenta leer en inglés durante solo diez minutos cada mañana."
+          },
+          {
+            "en": "You can read a short story while you drink your morning coffee.",
+            "es": "Puedes leer un cuento corto mientras tomas tu café de la mañana."
+          },
+          {
+            "en": "Listen to the audio at the same time to train your ear.",
+            "es": "Escucha el audio al mismo tiempo para entrenar tu oído."
+          },
+          {
+            "en": "When you see a new word, tap it and save three or four words per day.",
+            "es": "Cuando veas una palabra nueva, tócala y guarda tres o cuatro palabras al día."
+          }
+        ],
+        [
+          {
+            "en": "Ten minutes a day equals more than sixty hours in one year.",
+            "es": "Diez minutos al día equivalen a más de sesenta horas en un año."
+          },
+          {
+            "en": "Your brain remembers words better when you meet them inside a story.",
+            "es": "Tu cerebro recuerda mejor las palabras cuando las encuentras dentro de una historia."
+          },
+          {
+            "en": "Soon, full sentences begin to feel natural and clear.",
+            "es": "Pronto, las oraciones completas empiezan a sentirse naturales y claras."
+          },
+          {
+            "en": "Small daily steps always beat big plans that never start.",
+            "es": "Los pequeños pasos diarios siempre superan a los grandes planes que nunca empiezan."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "habit",
+          "es": "hábito",
+          "ipa": "/ˈhæbɪt/"
+        },
+        {
+          "en": "while",
+          "es": "mientras",
+          "ipa": "/waɪl/"
+        },
+        {
+          "en": "train",
+          "es": "entrenar",
+          "ipa": "/treɪn/"
+        },
+        {
+          "en": "brain",
+          "es": "cerebro",
+          "ipa": "/breɪn/"
+        },
+        {
+          "en": "natural",
+          "es": "natural",
+          "ipa": "/ˈnætʃrəl/"
+        },
+        {
+          "en": "steps",
+          "es": "pasos",
+          "ipa": "/stɛps/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many minutes a day does the article suggest?",
+          "options": [
+            "Ten minutes",
+            "Two hours",
+            "Forty minutes"
+          ],
+          "answer": "Ten minutes"
+        },
+        {
+          "q": "Why does reading help your brain remember words?",
+          "options": [
+            "You meet them inside a story",
+            "You memorize long lists",
+            "You skip difficult sentences"
+          ],
+          "answer": "You meet them inside a story"
+        },
+        {
+          "q": "How much time does ten minutes a day equal in one year?",
+          "options": [
+            "More than sixty hours",
+            "About five hours",
+            "Ten hours"
+          ],
+          "answer": "More than sixty hours"
+        }
+      ]
+    },
+    {
+      "id": "art_a2_1",
+      "type": "article",
+      "level": "A2",
+      "emoji": "🎧",
+      "title": "How Your Ear Learns New Sounds",
+      "title_es": "Cómo tu oído aprende nuevos sonidos",
+      "summary_es": "Consejos prácticos para dejar de traducir palabra por palabra al escuchar inglés.",
+      "topic": "Escucha y pronunciación",
+      "minutes": 4,
+      "paragraphs": [
+        [
+          {
+            "en": "Have you ever understood an English text easily, yet felt lost when someone spoke it?",
+            "es": "¿Alguna vez entendiste un texto en inglés con facilidad, pero te sentiste perdido cuando alguien lo habló?"
+          },
+          {
+            "en": "This happens because reading and listening use different habits in your brain.",
+            "es": "Esto ocurre porque leer y escuchar usan hábitos distintos en tu cerebro."
+          },
+          {
+            "en": "On paper, every word has clear spaces around it.",
+            "es": "En el papel, cada palabra tiene espacios claros a su alrededor."
+          },
+          {
+            "en": "In real speech, however, people connect words smoothly together.",
+            "es": "En el habla real, sin embargo, las personas conectan las palabras de forma fluida."
+          }
+        ],
+        [
+          {
+            "en": "For example, “pick it up” often sounds like one fast word: “pick-it-up.”",
+            "es": "Por ejemplo, “pick it up” suele sonar como una sola palabra rápida: “pick-it-up”."
+          },
+          {
+            "en": "If you only study silent flashcards, your ear never hears those connections.",
+            "es": "Si solo estudias tarjetas en silencio, tu oído nunca escucha esas conexiones."
+          },
+          {
+            "en": "That is why reading while listening to audio is such a smart method.",
+            "es": "Por eso leer mientras escuchas audio es un método tan inteligente."
+          },
+          {
+            "en": "First, listen to a short paragraph without looking at the translation.",
+            "es": "Primero, escucha un párrafo corto sin mirar la traducción."
+          }
+        ],
+        [
+          {
+            "en": "Next, read the same lines slowly and repeat one sentence aloud.",
+            "es": "Después, lee las mismas líneas despacio y repite una oración en voz alta."
+          },
+          {
+            "en": "Your mouth learns the rhythm, and your ear recognizes the melody faster next time.",
+            "es": "Tu boca aprende el ritmo y tu oído reconoce la melodía más rápido la próxima vez."
+          },
+          {
+            "en": "Do not worry if you miss a few small words at the beginning.",
+            "es": "No te preocupes si pierdes algunas palabras pequeñas al principio."
+          },
+          {
+            "en": "With steady practice, spoken English stops sounding fast and starts sounding clear.",
+            "es": "Con práctica constante, el inglés hablado deja de sonar rápido y empieza a sonar claro."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "speech",
+          "es": "habla / discurso",
+          "ipa": "/spiːtʃ/"
+        },
+        {
+          "en": "smoothly",
+          "es": "con fluidez / suavemente",
+          "ipa": "/ˈsmuːðli/"
+        },
+        {
+          "en": "silent",
+          "es": "silencioso",
+          "ipa": "/ˈsaɪlənt/"
+        },
+        {
+          "en": "rhythm",
+          "es": "ritmo",
+          "ipa": "/ˈrɪðəm/"
+        },
+        {
+          "en": "melody",
+          "es": "melodía",
+          "ipa": "/ˈmɛlədi/"
+        },
+        {
+          "en": "steady",
+          "es": "constante",
+          "ipa": "/ˈstɛdi/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can spoken English sound harder than written English?",
+          "options": [
+            "Speakers connect words smoothly together",
+            "Spoken English uses completely different grammar",
+            "People never use short words"
+          ],
+          "answer": "Speakers connect words smoothly together"
+        },
+        {
+          "q": "What does the article recommend doing first with a short paragraph?",
+          "options": [
+            "Listen without looking at the translation",
+            "Memorize every grammar rule",
+            "Translate it word by word"
+          ],
+          "answer": "Listen without looking at the translation"
+        },
+        {
+          "q": "How does repeating a sentence aloud help?",
+          "options": [
+            "Your mouth learns the rhythm and your ear recognizes it faster",
+            "It makes you read twice as long",
+            "It replaces listening practice"
+          ],
+          "answer": "Your mouth learns the rhythm and your ear recognizes it faster"
+        }
+      ]
+    },
+    {
+      "id": "art_b1_1",
+      "type": "article",
+      "level": "B1",
+      "emoji": "🧠",
+      "title": "Why Reading Rewires Your Brain",
+      "title_es": "Por qué leer reconfigura tu cerebro",
+      "summary_es": "Cómo la lectura diaria en otro idioma fortalece la memoria, la empatía y la comprensión auditiva.",
+      "topic": "Ciencia y aprendizaje",
+      "minutes": 4,
+      "paragraphs": [
+        [
+          {
+            "en": "Unlike speaking, reading is not an ability humans were born with; our brains had to invent it.",
+            "es": "A diferencia de hablar, leer no es una capacidad con la que nacemos los humanos; nuestro cerebro tuvo que inventarla."
+          },
+          {
+            "en": "Whenever you read in a second language, networks for vision, sound, and meaning work together.",
+            "es": "Cada vez que lees en un segundo idioma, las redes de la visión, el sonido y el significado trabajan juntas."
+          },
+          {
+            "en": "Even silent reading activates areas linked to pronunciation and inner speech.",
+            "es": "Incluso la lectura silenciosa activa áreas vinculadas a la pronunciación y al habla interna."
+          },
+          {
+            "en": "As a result, reading regularly prepares your mind to understand spoken conversations more effortlessly.",
+            "es": "Como resultado, leer con regularidad prepara tu mente para entender conversaciones habladas con menos esfuerzo."
+          }
+        ],
+        [
+          {
+            "en": "Research in language acquisition also highlights the power of “extensive reading.”",
+            "es": "La investigación sobre adquisición de idiomas también destaca el poder de la “lectura extensiva”."
+          },
+          {
+            "en": "Instead of stopping at every unfamiliar word with a heavy grammar book, you read texts matched to your level.",
+            "es": "En lugar de detenerte en cada palabra desconocida con un libro pesado de gramática, lees textos acordes a tu nivel."
+          },
+          {
+            "en": "Context clues help you guess roughly eighty percent of new meanings naturally.",
+            "es": "Las pistas del contexto te ayudan a deducir de forma natural alrededor del ochenta por ciento de los significados nuevos."
+          },
+          {
+            "en": "When you do check a word, you attach it to a vivid scene rather than an isolated list.",
+            "es": "Cuando sí consultas una palabra, la asocias con una escena vívida en lugar de una lista aislada."
+          }
+        ],
+        [
+          {
+            "en": "Over weeks, repeated exposure builds automatic recognition.",
+            "es": "Con el paso de las semanas, la exposición repetida construye reconocimiento automático."
+          },
+          {
+            "en": "Phrases like “make up your mind” or “on the other hand” stop needing mental translation.",
+            "es": "Frases como “make up your mind” o “on the other hand” dejan de necesitar traducción mental."
+          },
+          {
+            "en": "Pairing reading with audio speeds up this process because you connect spelling directly to sound.",
+            "es": "Combinar lectura con audio acelera este proceso porque conectas la escritura directamente con el sonido."
+          },
+          {
+            "en": "Little by little, English shifts from a subject you study into a tool you genuinely live in.",
+            "es": "Poco a poco, el inglés pasa de ser una materia que estudias a una herramienta en la que realmente vives."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "rewires",
+          "es": "reconfigura",
+          "ipa": "/ˌriːˈwaɪərz/"
+        },
+        {
+          "en": "networks",
+          "es": "redes",
+          "ipa": "/ˈnɛtwɜːrks/"
+        },
+        {
+          "en": "effortlessly",
+          "es": "sin esfuerzo",
+          "ipa": "/ˈɛfərtləsli/"
+        },
+        {
+          "en": "clues",
+          "es": "pistas",
+          "ipa": "/kluːz/"
+        },
+        {
+          "en": "vivid",
+          "es": "vívida",
+          "ipa": "/ˈvɪvɪd/"
+        },
+        {
+          "en": "exposure",
+          "es": "exposición",
+          "ipa": "/ɪkˈspoʊʒər/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does even silent reading activate in the brain?",
+          "options": [
+            "Areas linked to pronunciation and inner speech",
+            "Only visual memory",
+            "Nothing related to language"
+          ],
+          "answer": "Areas linked to pronunciation and inner speech"
+        },
+        {
+          "q": "What is the main idea of “extensive reading”?",
+          "options": [
+            "Reading enjoyable texts matched to your level",
+            "Translating every sentence word by word",
+            "Studying only dictionary tables"
+          ],
+          "answer": "Reading enjoyable texts matched to your level"
+        },
+        {
+          "q": "Why does pairing reading with audio speed up learning?",
+          "options": [
+            "It connects spelling directly to sound",
+            "It skips unfamiliar vocabulary",
+            "It doubles the length of articles"
+          ],
+          "answer": "It connects spelling directly to sound"
+        }
+      ]
+    },
+    {
+      "id": "art_b2_1",
+      "type": "article",
+      "level": "B2",
+      "emoji": "🏙️",
+      "title": "Designing Cities for Fifteen-Minute Walks",
+      "title_es": "Diseñar ciudades para caminatas de quince minutos",
+      "summary_es": "Por qué muchos urbanistas proponen barrios donde lo esencial esté a quince minutos a pie o en bici.",
+      "topic": "Sociedad y urbanismo",
+      "minutes": 5,
+      "paragraphs": [
+        [
+          {
+            "en": "For decades, modern cities were organized around a simple assumption: people live in one district and work in another.",
+            "es": "Durante décadas, las ciudades modernas se organizaron en torno a una suposición simple: la gente vive en un distrito y trabaja en otro."
+          },
+          {
+            "en": "Highways expanded to carry commuters across town, yet longer commutes quietly stole hours from family life and sleep.",
+            "es": "Las autopistas se ampliaron para trasladar a quienes viajaban por la ciudad, pero los trayectos más largos robaron horas a la vida familiar y al sueño."
+          },
+          {
+            "en": "In response, urban planners have revived an older, remarkably human idea known as the fifteen-minute city.",
+            "es": "En respuesta, los urbanistas han revivido una idea más antigua y notablemente humana conocida como la ciudad de los quince minutos."
+          },
+          {
+            "en": "Its core principle is straightforward: daily essentials should sit within a short walk or bike ride from home.",
+            "es": "Su principio central es sencillo: lo esencial de cada día debería quedar a una corta caminata o paseo en bicicleta desde casa."
+          }
+        ],
+        [
+          {
+            "en": "Rather than isolating offices in quiet towers and shops in distant malls, neighborhoods mix housing, clinics, parks, and markets.",
+            "es": "En lugar de aislar oficinas en torres vacías y tiendas en centros comerciales lejanos, los barrios mezclan viviendas, clínicas, parques y mercados."
+          },
+          {
+            "en": "When streets prioritize shade trees and wide sidewalks, walking becomes pleasant rather than exhausting.",
+            "es": "Cuando las calles priorizan árboles con sombra y aceras amplias, caminar se vuelve agradable en lugar de agotador."
+          },
+          {
+            "en": "Local businesses also benefit because residents linger in neighborhood cafés instead of rushing straight onto highways.",
+            "es": "Los negocios locales también se benefician porque los vecinos pasan tiempo en cafés del barrio en lugar de correr directo hacia las autopistas."
+          },
+          {
+            "en": "Critics rightly caution, however, that walkable districts must remain affordable so lower-income families are not priced out.",
+            "es": "Sin embargo, los críticos advierten con razón que los distritos caminables deben seguir siendo asequibles para no expulsar a las familias de menores ingresos."
+          }
+        ],
+        [
+          {
+            "en": "Cities from Paris to Bogotá have tested variations of this approach with encouraging early results.",
+            "es": "Ciudades desde París hasta Bogotá han probado variantes de este enfoque con primeros resultados alentadores."
+          },
+          {
+            "en": "Schoolyards open to neighbors on weekends, and underused parking lanes turn into vibrant pocket gardens.",
+            "es": "Los patios escolares se abren a los vecinos los fines de semana y los carriles de estacionamiento subutilizados se convierten en vibrantes jardines de bolsillo."
+          },
+          {
+            "en": "None of these changes ban cars overnight; instead, they give residents genuine freedom to leave the keys on the table.",
+            "es": "Ninguno de estos cambios prohíbe los autos de la noche a la mañana; en cambio, da a los habitantes libertad real para dejar las llaves sobre la mesa."
+          },
+          {
+            "en": "Ultimately, the goal is not merely shorter travel times, but stronger everyday connections among neighbors.",
+            "es": "En última instancia, la meta no es solo acortar los traslados, sino fortalecer los vínculos cotidianos entre vecinos."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "commuters",
+          "es": "viajeros diarios al trabajo",
+          "ipa": "/kəˈmjuːtərz/"
+        },
+        {
+          "en": "sidewalks",
+          "es": "aceras / banquetas",
+          "ipa": "/ˈsaɪdwɔːks/"
+        },
+        {
+          "en": "linger",
+          "es": "quedarse / demorarse con calma",
+          "ipa": "/ˈlɪŋɡər/"
+        },
+        {
+          "en": "affordable",
+          "es": "asequible",
+          "ipa": "/əˈfɔːrdəbəl/"
+        },
+        {
+          "en": "vibrant",
+          "es": "vibrante",
+          "ipa": "/ˈvaɪbrənt/"
+        },
+        {
+          "en": "merely",
+          "es": "meramente / simplemente",
+          "ipa": "/ˈmɪrli/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the main principle of the fifteen-minute city?",
+          "options": [
+            "Daily essentials are within a short walk or bike ride",
+            "All cars are banned inside city limits",
+            "Offices and homes must stay separated"
+          ],
+          "answer": "Daily essentials are within a short walk or bike ride"
+        },
+        {
+          "q": "What warning do critics raise about walkable districts?",
+          "options": [
+            "They must stay affordable for lower-income families",
+            "Trees make sidewalks too narrow",
+            "Shops close too early in the evening"
+          ],
+          "answer": "They must stay affordable for lower-income families"
+        },
+        {
+          "q": "What is one way cities adapt existing spaces?",
+          "options": [
+            "Turning underused parking lanes into pocket gardens",
+            "Closing schoolyards permanently",
+            "Building wider highways downtown"
+          ],
+          "answer": "Turning underused parking lanes into pocket gardens"
+        }
+      ]
+    },
+    {
+      "id": "art_c1_1",
+      "type": "article",
+      "level": "C1",
+      "emoji": "🌊",
+      "title": "The Architecture of Attention",
+      "title_es": "La arquitectura de la atención",
+      "summary_es": "Un ensayo sobre cómo recuperar la lectura profunda en un entorno digital diseñado para fragmentar la concentración.",
+      "topic": "Cultura digital y cognición",
+      "minutes": 5,
+      "paragraphs": [
+        [
+          {
+            "en": "Every historical era reshapes not only what humans think about, but how long they are willing to dwell on a single thought.",
+            "es": "Cada época histórica moldea no solo aquello sobre lo que piensan los humanos, sino cuánto tiempo están dispuestos a detenerse en una sola idea."
+          },
+          {
+            "en": "In an economy where human focus is continuously auctioned to the highest bidder, distraction is rarely accidental.",
+            "es": "En una economía donde la atención humana se subasta continuamente al mejor postor, la distracción rara vez es accidental."
+          },
+          {
+            "en": "Digital feeds are calibrated to reward novelty over depth, nudging our minds toward restless skimming.",
+            "es": "Los flujos digitales están calibrados para premiar la novedad sobre la profundidad, empujando nuestra mente hacia una lectura superficial e inquieta."
+          },
+          {
+            "en": "Over time, this habit bleeds into offline life, making sustained concentration feel surprisingly uncomfortable.",
+            "es": "Con el tiempo, este hábito se filtra en la vida fuera de línea, haciendo que la concentración sostenida resulte sorprendentemente incómoda."
+          }
+        ],
+        [
+          {
+            "en": "Deep reading offers a quiet counterweight precisely because a well-crafted text refuses to surrender its nuance at a glance.",
+            "es": "La lectura profunda ofrece un contrapeso silencioso precisamente porque un texto bien construido se niega a revelar sus matices de un vistazo."
+          },
+          {
+            "en": "Following an intricate argument from premise to conclusion exercises working memory and tolerance for ambiguity.",
+            "es": "Seguir un argumento complejo desde la premisa hasta la conclusión ejercita la memoria de trabajo y la tolerancia a la ambigüedad."
+          },
+          {
+            "en": "When we encounter unfamiliar phrasing in a second language, that productive friction slows us down even further.",
+            "es": "Cuando encontramos expresiones desconocidas en un segundo idioma, esa fricción productiva nos desacelera aún más."
+          },
+          {
+            "en": "Paradoxically, pausing to decode a subtle verb or metaphor anchors the idea far more durably than passive scrolling.",
+            "es": "Paradójicamente, detenerse a descifrar un verbo sutil o una metáfora fija la idea de forma mucho más duradera que deslizar la pantalla pasivamente."
+          }
+        ],
+        [
+          {
+            "en": "Reclaiming attention does not demand abandoning modern tools; rather, it calls for deliberate boundaries.",
+            "es": "Recuperar la atención no exige abandonar las herramientas modernas; más bien, requiere límites deliberados."
+          },
+          {
+            "en": "Choosing a single essay over twenty fragmented headlines restores agency over what occupies our inner life.",
+            "es": "Elegir un solo ensayo por encima de veinte titulares fragmentados devuelve el control sobre lo que ocupa nuestra vida interior."
+          },
+          {
+            "en": "Listening alongside reading reinforces that stillness by turning comprehension into a rhythmic, multisensory practice.",
+            "es": "Escuchar mientras se lee refuerza esa calma al convertir la comprensión en una práctica rítmica y multisensorial."
+          },
+          {
+            "en": "In the end, what we consistently pay attention to quietly becomes the texture of our days.",
+            "es": "Al final, aquello a lo que prestamos atención de forma constante se convierte discretamente en la textura de nuestros días."
+          }
+        ]
+      ],
+      "glossary": [
+        {
+          "en": "dwell",
+          "es": "detenerse / profundizar",
+          "ipa": "/dwɛl/"
+        },
+        {
+          "en": "calibrated",
+          "es": "calibrado",
+          "ipa": "/ˈkælɪbreɪtɪd/"
+        },
+        {
+          "en": "skimming",
+          "es": "lectura superficial / por encima",
+          "ipa": "/ˈskɪmɪŋ/"
+        },
+        {
+          "en": "nuance",
+          "es": "matiz",
+          "ipa": "/ˈnuːɑːns/"
+        },
+        {
+          "en": "ambiguity",
+          "es": "ambigüedad",
+          "ipa": "/ˌæmbɪˈɡjuːəti/"
+        },
+        {
+          "en": "agency",
+          "es": "autonomía / capacidad de decisión",
+          "ipa": "/ˈeɪdʒənsi/"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does the author call distraction in digital feeds “rarely accidental”?",
+          "options": [
+            "Feeds are designed to reward novelty and capture attention",
+            "Users deliberately break their own concentration",
+            "Reading articles takes less energy than scrolling"
+          ],
+          "answer": "Feeds are designed to reward novelty and capture attention"
+        },
+        {
+          "q": "What cognitive benefits does deep reading exercise?",
+          "options": [
+            "Working memory and tolerance for ambiguity",
+            "Instant reaction speed",
+            "Multitasking across dozens of tabs"
+          ],
+          "answer": "Working memory and tolerance for ambiguity"
+        },
+        {
+          "q": "What does the author recommend to reclaim attention?",
+          "options": [
+            "Setting deliberate boundaries rather than abandoning all modern tools",
+            "Deleting every book and audio app",
+            "Reading only short headlines"
+          ],
+          "answer": "Setting deliberate boundaries rather than abandoning all modern tools"
+        }
+      ]
+    }
+  ]
+}

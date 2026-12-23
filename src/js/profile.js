@@ -1,183 +1,258 @@
-/* Perfil — Unified Progress + Settings hub with instant level switcher. */
+/* Profile, CEFR level control, adaptive readiness breakdown, reading/listening stats, badges, cloud sync & settings. */
 import { el, clear, toast, escapeHtml } from './ui.js';
 import { t, setLang, applyTranslations } from './i18n.js';
 import { getState, setState, resetState } from './store.js';
-import { levels } from './data.js';
-import { navigate } from './router.js';
-import { progress } from './views.js';
+import { getAllReadings } from './data.js';
+import { LEVELS, computeLevelStatus, recommendedSpeedForLevel, setManualLevel } from './progression.js';
+import { BADGES, badgeName } from './gamification.js';
 import { cloudEnabled, getUser, onUser, signIn, signOutCloud } from './cloud.js';
+import { navigate } from './router.js';
 
-let authSub = false;
+let authSubAttached = false;
 
-export function profile(params, view) {
-  let activeTab = (params && params.tab) === 'settings' ? 'settings' : 'progress';
+export async function renderProfile(_params, view) {
+  const targetView = view || document.getElementById('view');
+
+  let allReadings = [];
+  try {
+    allReadings = await getAllReadings();
+  } catch {
+    allReadings = [];
+  }
 
   function render() {
     const s = getState();
     const user = getUser();
-    clear(view);
-
-    /* ---- Top Profile Summary Card ---- */
+    const status = computeLevelStatus(s, allReadings);
     const displayUser = user ? (user.email || user.displayName || 'Google') : t('profile.guest');
-    const header = el(`
-      <div class="studio-card">
-        <div class="row" style="justify-content:space-between;align-items:center">
-          <div>
-            <h1 class="topbar__title" style="margin:0">👤 ${t('nav.profile')}</h1>
-            <div class="topbar__sub">${escapeHtml(displayUser)}</div>
+
+    const completedReadings = Object.values(s.readingProgress || {}).filter((p) => p && p.completed).length;
+    const savedWords = Object.values(s.savedVocab || {});
+    const masteredWords = savedWords.filter((w) => w && (w.mastery === 'mastered' || (w.box || 1) >= 3)).length;
+
+    const ps = s.practiceStats || {};
+    const listenAcc = ps.listeningTotal > 0 ? Math.round((ps.listeningCorrect / ps.listeningTotal) * 100) : 0;
+    const pronAcc = ps.pronunciationTotal > 0 ? Math.round((ps.pronunciationCorrect / ps.pronunciationTotal) * 100) : 0;
+
+    const effectiveSpeed = s.slowAudio
+      ? 0.7
+      : (s.readerPrefs && typeof s.readerPrefs.speed === 'number' && s.readerPrefs.speed > 0
+        ? s.readerPrefs.speed
+        : recommendedSpeedForLevel(status.recommendedLevel));
+
+    clear(targetView);
+
+    const root = el(`
+      <div>
+        <div class="studio-card">
+          <div class="row" style="justify-content:space-between;align-items:center">
+            <div>
+              <h1 class="topbar__title" style="margin:0">👤 ${escapeHtml(t('profile.title'))}</h1>
+              <div class="topbar__sub">${escapeHtml(displayUser)}</div>
+            </div>
+            <span class="badge pill" style="font-size:0.95rem;padding:5px 14px">${escapeHtml(status.level)}</span>
           </div>
-          <span class="badge pill">${escapeHtml(s.level)}</span>
         </div>
-        <div class="row" style="margin-top:12px;gap:6px" id="lvl-pills"></div>
-      </div>`);
 
-    const lvlPills = header.querySelector('#lvl-pills');
-    levels().forEach((L) => {
-      const chip = el(`<button class="level-chip ${s.level === L ? 'is-active' : ''}">${L}</button>`);
+        <div class="studio-card">
+          <div style="font-weight:800;margin-bottom:4px">${escapeHtml(t('profile.levelTitle'))}</div>
+          <p class="muted" style="font-size:var(--fs-sm);margin:0 0 12px">${escapeHtml(t('profile.levelDesc'))}</p>
+          <div class="row" id="profile-level-chips" style="gap:8px;margin-bottom:14px"></div>
+          <button type="button" class="btn btn--ghost btn--block" id="profile-retake-quiz">🎯 ${escapeHtml(t('profile.retakeQuiz'))}</button>
+        </div>
+
+        <div class="studio-card" data-testid="profile-readiness">
+          <div class="row" style="justify-content:space-between;align-items:center;margin-bottom:10px">
+            <div>
+              <div style="font-weight:800">${escapeHtml(t('home.readiness'))}</div>
+              <div class="muted" style="font-size:var(--fs-xs);margin-top:2px">
+                ${escapeHtml(t('home.recommendedLevel'))}: <strong>${escapeHtml(status.recommendedLevel)}</strong> · 🔊 ${effectiveSpeed.toFixed(2).replace(/\.00$/, '.0')}x
+              </div>
+            </div>
+            <div class="ring" style="--pct:${status.readinessPct}%">
+              <div class="ring__inner">${status.readinessPct}%</div>
+            </div>
+          </div>
+
+          <div class="memrow">
+            <span class="memrow__name">📖 ${escapeHtml(t('home.readingsMetric'))}</span>
+            <span class="memrow__track"><span class="memrow__fill" style="width:${Math.min(100, Math.round((status.readingsDone / status.readingsTarget) * 100))}%;background:var(--c-primary)"></span></span>
+            <span class="memrow__val">${status.readingsDone}/${status.readingsTarget}</span>
+          </div>
+          <div class="memrow">
+            <span class="memrow__name">🗂️ ${escapeHtml(t('home.vocabMetric'))}</span>
+            <span class="memrow__track"><span class="memrow__fill" style="width:${Math.min(100, Math.round((status.vocabMastered / status.vocabTarget) * 100))}%;background:var(--c-indigo)"></span></span>
+            <span class="memrow__val">${status.vocabMastered}/${status.vocabTarget}</span>
+          </div>
+          <div class="memrow">
+            <span class="memrow__name">🎧 ${escapeHtml(t('home.practiceMetric'))}</span>
+            <span class="memrow__track"><span class="memrow__fill" style="width:${Math.min(100, Math.round((status.practicePassed / status.practiceTarget) * 100))}%;background:var(--c-accent)"></span></span>
+            <span class="memrow__val">${status.practicePassed}/${status.practiceTarget}</span>
+          </div>
+        </div>
+
+        <h2 class="h2">${escapeHtml(t('profile.statsTitle'))}</h2>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat__num">${completedReadings}</div>
+            <div class="stat__label">📖 ${escapeHtml(t('home.readingsMetric'))}</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">${savedWords.length}</div>
+            <div class="stat__label">🗂️ ${escapeHtml(t('nav.vocab'))} (${masteredWords})</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">${s.xp || 0}</div>
+            <div class="stat__label">⚡ XP · 🔥 ${s.streak || 0}</div>
+          </div>
+        </div>
+
+        <div class="grid grid--2" style="margin-bottom:16px">
+          <div class="stat">
+            <div class="stat__num">${ps.listeningSessions ? listenAcc + '%' : '—'}</div>
+            <div class="stat__label">🎧 ${escapeHtml(t('practice.listeningTab'))} (${ps.listeningSessions || 0})</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">${ps.pronunciationSessions ? pronAcc + '%' : '—'}</div>
+            <div class="stat__label">🗣️ ${escapeHtml(t('practice.pronunciationTab'))} (${ps.pronunciationSessions || 0})</div>
+          </div>
+        </div>
+
+        <h2 class="h2">${escapeHtml(t('profile.badgesTitle'))}</h2>
+        <div class="grid grid--auto" style="margin-bottom:16px" id="profile-badges"></div>
+
+        <h2 class="h2">${escapeHtml(t('profile.settingsTitle'))}</h2>
+        <div class="card">
+          <div class="setting-row">
+            <span>🌙 ${escapeHtml(t('profile.theme'))}</span>
+            <label class="switch">
+              <input type="checkbox" id="prof-dark" ${s.theme === 'dark' ? 'checked' : ''} />
+              <span class="switch__slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <span>🐢 ${escapeHtml(t('profile.slowAudio'))}</span>
+            <label class="switch">
+              <input type="checkbox" id="prof-slow" ${s.slowAudio ? 'checked' : ''} />
+              <span class="switch__slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <span>🌐 ${escapeHtml(t('profile.language'))}</span>
+            <select class="select" id="prof-lang">
+              <option value="es" ${s.lang === 'es' ? 'selected' : ''}>Español</option>
+              <option value="en" ${s.lang === 'en' ? 'selected' : ''}>English</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card" id="profile-cloud-card"></div>
+
+        <div class="card">
+          <button type="button" class="btn btn--block" id="profile-reset-btn" style="background:var(--c-danger);box-shadow:none">
+            ${escapeHtml(t('profile.reset'))}
+          </button>
+        </div>
+      </div>
+    `);
+
+    const chipsWrap = root.querySelector('#profile-level-chips');
+    LEVELS.forEach((L) => {
+      const chip = el(`
+        <button type="button" class="level-chip ${s.level === L ? 'is-active' : ''}" data-testid="profile-level-chip" data-level="${L}">
+          ${L}
+        </button>
+      `);
       chip.onclick = () => {
-        setState({ level: L });
-        toast(`${t('home.level')}: ${L}`);
+        setManualLevel(L);
+        toast(`${t('home.activeLevel')}: ${L}`);
         render();
       };
-      lvlPills.appendChild(chip);
+      chipsWrap.appendChild(chip);
     });
-    view.appendChild(header);
 
-    /* ---- Segmented Tab Switcher ---- */
-    const tabs = el(`
-      <div class="seg-tabs" role="tablist">
-        <button class="seg-tab ${activeTab === 'progress' ? 'is-active' : ''}" id="p-prog" role="tab" aria-selected="${activeTab === 'progress'}">
-          📈 ${t('nav.progress')}
-        </button>
-        <button class="seg-tab ${activeTab === 'settings' ? 'is-active' : ''}" id="p-set" role="tab" aria-selected="${activeTab === 'settings'}">
-          ⚙️ ${t('nav.settings')}
-        </button>
-      </div>`);
-    tabs.querySelector('#p-prog').onclick = () => { activeTab = 'progress'; renderBody(); updateTabState(); };
-    tabs.querySelector('#p-set').onclick = () => { activeTab = 'settings'; renderBody(); updateTabState(); };
-    view.appendChild(tabs);
+    root.querySelector('#profile-retake-quiz').onclick = () => navigate('/quiz');
 
-    const body = el(`<div id="profile-body"></div>`);
-    view.appendChild(body);
+    const badgesWrap = root.querySelector('#profile-badges');
+    const unlockedSet = new Set(s.badges || []);
+    BADGES.forEach((b) => {
+      const unlocked = unlockedSet.has(b.id);
+      badgesWrap.appendChild(el(`
+        <div class="badge-tile ${unlocked ? '' : 'is-locked'}">
+          <div class="badge-tile__icon">${b.icon}</div>
+          <div class="badge-tile__name">${escapeHtml(badgeName(b))}</div>
+        </div>
+      `));
+    });
 
-    function updateTabState() {
-      const pBtn = tabs.querySelector('#p-prog');
-      const sBtn = tabs.querySelector('#p-set');
-      pBtn.classList.toggle('is-active', activeTab === 'progress');
-      sBtn.classList.toggle('is-active', activeTab === 'settings');
-      pBtn.setAttribute('aria-selected', String(activeTab === 'progress'));
-      sBtn.setAttribute('aria-selected', String(activeTab === 'settings'));
-    }
+    root.querySelector('#prof-dark').onchange = (e) => {
+      const th = e.target.checked ? 'dark' : 'light';
+      setState({ theme: th });
+      document.documentElement.dataset.theme = th;
+      const appNode = document.getElementById('app');
+      if (appNode) appNode.dataset.theme = th;
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', th === 'dark' ? '#0D0F14' : '#0F9D58');
+    };
 
-    async function renderBody() {
-      clear(body);
-      if (activeTab === 'progress') {
-        await progress({}, body);
-      } else {
-        renderSettings(body);
-      }
-    }
+    root.querySelector('#prof-slow').onchange = (e) => {
+      setState({ slowAudio: e.target.checked });
+      render();
+    };
 
-    function renderSettings(container) {
-      const st = getState();
-      const card = el(`<div class="card"></div>`);
+    root.querySelector('#prof-lang').onchange = (e) => {
+      setLang(e.target.value);
+      render();
+    };
 
-      // Theme
-      const dark = el(`
-        <div class="setting-row">
-          <span>${t('settings.theme')}</span>
-          <label class="switch"><input type="checkbox" id="dark" ${st.theme === 'dark' ? 'checked' : ''}><span class="switch__slider"></span></label>
-        </div>`);
-      dark.querySelector('#dark').onchange = (e) => {
-        const th = e.target.checked ? 'dark' : 'light';
-        setState({ theme: th });
-        document.documentElement.dataset.theme = th;
-        document.getElementById('app').dataset.theme = th;
-        document.querySelector('meta[name="theme-color"]').setAttribute('content', th === 'dark' ? '#0D0F14' : '#0F9D58');
+    const cloudCard = root.querySelector('#profile-cloud-card');
+    cloudCard.appendChild(el(`<strong>☁️ ${escapeHtml(t('auth.account'))}</strong>`));
+    if (!cloudEnabled()) {
+      cloudCard.appendChild(el(`<p class="muted" style="margin:8px 0 0">${escapeHtml(t('auth.notConfigured'))}</p>`));
+    } else if (user) {
+      cloudCard.appendChild(el(`<p style="margin:8px 0">${escapeHtml(t('auth.signedInAs'))}<br><strong>${escapeHtml(user.email || user.displayName || 'Google')}</strong></p>`));
+      cloudCard.appendChild(el(`<p class="muted" style="margin:0 0 10px">${escapeHtml(t('auth.synced'))}</p>`));
+      const signOutBtn = el(`<button type="button" class="btn btn--ghost btn--block">${escapeHtml(t('auth.signOut'))}</button>`);
+      signOutBtn.onclick = async () => {
+        await signOutCloud();
+        location.reload();
       };
-      card.appendChild(dark);
+      cloudCard.appendChild(signOutBtn);
+    } else {
+      cloudCard.appendChild(el(`<p class="muted" style="margin:8px 0">${escapeHtml(t('auth.syncDesc'))}</p>`));
+      const signInBtn = el(`<button type="button" class="btn btn--block">${escapeHtml(t('auth.signIn'))}</button>`);
+      signInBtn.onclick = async () => {
+        signInBtn.disabled = true;
+        const r = await signIn();
+        if (!r.ok && r.reason !== 'unavailable') toast(t('auth.error'));
+        signInBtn.disabled = false;
+      };
+      cloudCard.appendChild(signInBtn);
+    }
 
-      // Slow audio
-      const slow = el(`
-        <div class="setting-row">
-          <span>🐢 ${t('settings.slowAudio')}</span>
-          <label class="switch"><input type="checkbox" id="slow" ${st.slowAudio ? 'checked' : ''}><span class="switch__slider"></span></label>
-        </div>`);
-      slow.querySelector('#slow').onchange = (e) => setState({ slowAudio: e.target.checked });
-      card.appendChild(slow);
+    root.querySelector('#profile-reset-btn').onclick = () => {
+      if (!confirm(t('profile.resetConfirm'))) return;
+      resetState();
+      document.documentElement.dataset.theme = 'light';
+      const appNode = document.getElementById('app');
+      if (appNode) appNode.dataset.theme = 'light';
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', '#0F9D58');
+      applyTranslations();
+      navigate('/quiz');
+    };
 
-      // Language
-      const lang = el(`
-        <div class="setting-row">
-          <span>${t('settings.language')}</span>
-          <select class="select" id="lang">
-            <option value="es" ${st.lang === 'es' ? 'selected' : ''}>Español</option>
-            <option value="en" ${st.lang === 'en' ? 'selected' : ''}>English</option>
-          </select>
-        </div>`);
-      lang.querySelector('#lang').onchange = (e) => {
-        setLang(e.target.value);
+    targetView.appendChild(root);
+  }
+
+  if (!authSubAttached) {
+    authSubAttached = true;
+    onUser(() => {
+      const cur = location.hash.replace(/^#/, '');
+      if (cur.startsWith('/profile') || cur.startsWith('/settings') || cur.startsWith('/progress')) {
         render();
-      };
-      card.appendChild(lang);
-      container.appendChild(card);
-
-      // Account / Cloud sync
-      const acc = el(`<div class="card"></div>`);
-      acc.appendChild(el(`<strong>☁️ ${t('auth.account')}</strong>`));
-      if (!cloudEnabled()) {
-        acc.appendChild(el(`<p class="muted" style="margin:8px 0 0">${t('auth.notConfigured')}</p>`));
-      } else if (user) {
-        acc.appendChild(el(`<p style="margin:8px 0">${t('auth.signedInAs')}<br><strong>${escapeHtml(user.email || user.displayName || 'Google')}</strong></p>`));
-        acc.appendChild(el(`<p class="muted" style="margin:0 0 8px">${t('auth.synced')}</p>`));
-        const out = el(`<button class="btn btn--ghost btn--block">${t('auth.signOut')}</button>`);
-        out.onclick = async () => { await signOutCloud(); location.reload(); };
-        acc.appendChild(out);
-      } else {
-        acc.appendChild(el(`<p class="muted" style="margin:8px 0">${t('auth.syncDesc')}</p>`));
-        const inBtn = el(`<button class="btn btn--block">${t('auth.signIn')}</button>`);
-        inBtn.onclick = async () => {
-          inBtn.disabled = true;
-          const r = await signIn();
-          if (!r.ok && r.reason !== 'unavailable') toast(t('auth.error'));
-        };
-        acc.appendChild(inBtn);
       }
-      container.appendChild(acc);
-
-      // Actions
-      const actions = el(`<div class="card"></div>`);
-      const retake = el(`<button class="btn btn--ghost btn--block" style="margin-bottom:10px">${t('settings.retakeQuiz')}</button>`);
-      retake.onclick = () => navigate('/quiz');
-      const reset = el(`<button class="btn btn--block" style="background:var(--c-danger);box-shadow:none">${t('settings.reset')}</button>`);
-      reset.onclick = () => {
-        if (confirm(t('settings.reset.confirm'))) {
-          resetState();
-          document.documentElement.dataset.theme = 'light';
-          document.getElementById('app').dataset.theme = 'light';
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0F9D58');
-          applyTranslations();
-          navigate('/quiz');
-        }
-      };
-      actions.appendChild(retake);
-      actions.appendChild(reset);
-      container.appendChild(actions);
-
-      container.appendChild(el(`<p class="muted center" style="margin-top:16px">EngFlow · Studio 2.0 · ${t('settings.about')}: PWA offline para aprender inglés.</p>`));
-    }
-
-    if (!authSub) {
-      authSub = true;
-      onUser(() => {
-        const cur = location.hash.replace(/^#/, '');
-        if (cur.startsWith('/profile') || cur.startsWith('/settings') || cur.startsWith('/progress')) {
-          render();
-        }
-      });
-    }
-
-    renderBody();
+    });
   }
 
   render();

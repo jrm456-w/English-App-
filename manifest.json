@@ -1,7 +1,7 @@
 {
   "name": "EngFlow – Learn English",
   "short_name": "EngFlow",
-  "description": "Aprende inglés para hispanohablantes: lecciones, juegos y práctica de pronunciación, 100% offline.",
+  "description": "Aprende inglés leyendo cuentos y artículos, escuchando audios reales y dominando vocabulario en contexto.",
   "lang": "es",
   "dir": "ltr",
   "start_url": "./index.html",

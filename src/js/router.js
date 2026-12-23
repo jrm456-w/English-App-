@@ -1,23 +1,26 @@
-/* Tiny hash-based router. Routes: #/home, #/learn, #/games, #/unit/:level/:id,
-   #/game/:type/:level/:id, #/progress, #/settings, #/quiz */
+/* Clean hash-based router for Reading & Listening Studio.
+   Primary routes: #/home, #/library, #/vocab, #/profile
+   Secondary routes: #/quiz, #/import, #/read/:id */
+import { cancelAllAudio } from './speech.js';
+
 const routes = [];
 let notFound = null;
 
 export function route(pattern, handler) {
-  // pattern like '/game/:type/:level/:id'
   const parts = pattern.split('/').filter(Boolean);
   routes.push({ parts, handler });
 }
 
-export function setNotFound(fn) { notFound = fn; }
-
-export function navigate(path) {
-  if (location.hash === '#' + path) handle();
-  else location.hash = path;
+export function setNotFound(fn) {
+  notFound = fn;
 }
 
-/* Simple in-app history stack so "Back" returns to the previous screen
-   (not always Home), consistently across every section. */
+export function navigate(path) {
+  const target = path.startsWith('/') ? path : '/' + path;
+  if (location.hash === '#' + target) handle();
+  else location.hash = target;
+}
+
 const histStack = [];
 let prevPath = null;
 let goingBack = false;
@@ -47,42 +50,51 @@ function match(hashPath) {
 }
 
 export function handle() {
-  const hashPath = location.hash.replace(/^#/, '') || '/home';
-  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-  // Maintain the back stack (skip when we're navigating back).
+  const rawHash = location.hash.replace(/^#/, '');
+  const hashPath = rawHash || '/home';
+  cancelAllAudio();
+
   if (!goingBack && prevPath !== null && prevPath !== hashPath) {
     histStack.push(prevPath);
     if (histStack.length > 50) histStack.shift();
   }
   goingBack = false;
   prevPath = hashPath;
+
   const m = match(hashPath);
   const view = document.getElementById('view');
-  view.scrollTop = 0;
+  if (view) view.scrollTop = 0;
   window.scrollTo(0, 0);
+
   if (m) m.handler(m.params, view);
   else if (notFound) notFound(view);
+
   updateActiveNav(hashPath);
 }
 
 function updateActiveNav(hashPath) {
   const top = hashPath.split('/').filter(Boolean)[0] || 'home';
-  // Every route maps cleanly to one of the 4 primary Studio tabs.
   const tabMap = {
-    home: 'home', quiz: 'home', material: 'home',
-    practice: 'practice', learn: 'practice', unit: 'practice', lesson: 'practice',
-    games: 'practice', game: 'practice', stories: 'practice', story: 'practice',
-    reflex: 'practice', ear: 'practice', room: 'practice', speak: 'practice',
-    pronunciation: 'practice', pron: 'practice', convo: 'practice', chat: 'practice',
-    adventure: 'practice', functions: 'practice', prep: 'practice', daily: 'practice',
-    review: 'practice', study: 'practice', grammar: 'practice', exam: 'practice',
-    explore: 'practice',
-    notebook: 'notebook', dictionary: 'notebook',
-    profile: 'profile', progress: 'profile', settings: 'profile'
+    home: 'home',
+    quiz: 'home',
+    library: 'library',
+    read: 'library',
+    import: 'library',
+    stories: 'library',
+    story: 'library',
+    vocab: 'vocab',
+    notebook: 'vocab',
+    dictionary: 'vocab',
+    profile: 'profile',
+    progress: 'profile',
+    settings: 'profile'
   };
-  const active = tabMap[top] || top;
-  document.querySelectorAll('.nav__item').forEach((el) => {
-    el.classList.toggle('is-active', el.dataset.route === active);
+  const active = tabMap[top] || 'home';
+  document.querySelectorAll('.nav__item').forEach((node) => {
+    const isActive = node.dataset.route === active;
+    node.classList.toggle('is-active', isActive);
+    if (isActive) node.setAttribute('aria-current', 'page');
+    else node.removeAttribute('aria-current');
   });
 }
 
