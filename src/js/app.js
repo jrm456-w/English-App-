@@ -6,7 +6,6 @@ import { renderHome } from './home.js';
 import { renderLibrary } from './library.js';
 import { renderProfile } from './profile.js';
 import { renderPlacement } from './placement.js';
-import { renderImporter } from './importer.js';
 import { isOnline, onNetChange } from './net.js';
 import { touchStreak, onBadge, badgeName } from './gamification.js';
 import { cloudEnabled, waitForAuth, wasAuthorized, signIn, onUser, onAccessDenied, autoStart } from './cloud.js';
@@ -50,7 +49,7 @@ route('/library', (p, v) => requireOnboard(() => renderLibrary(p, v)));
 route('/vocab', (p, v) => requireOnboard(() => loadAndRenderVocab(p, v)));
 route('/profile', (p, v) => requireOnboard(() => renderProfile(p, v)));
 route('/quiz', (p, v) => renderPlacement(p, v));
-route('/import', (p, v) => requireOnboard(() => renderImporter(p, v)));
+route('/import', () => requireOnboard(() => navigate('/library')));
 route('/read/:id', (p, v) => requireOnboard(() => loadAndRenderReader(p, v)));
 
 /* ---- Legacy Redirects ---- */

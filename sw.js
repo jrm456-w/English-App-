@@ -1,5 +1,5 @@
 /* EngFlow Service Worker — Cache-First for static assets & curated reading data */
-const CACHE_VERSION = 'engflow-v50';
+const CACHE_VERSION = 'engflow-v51';
 const OFFLINE_URL = './offline.html';
 
 // Everything needed to run the reading & listening app offline after first load.
@@ -25,7 +25,6 @@ const PRECACHE_URLS = [
   './src/js/placement.js',
   './src/js/home.js',
   './src/js/library.js',
-  './src/js/importer.js',
   './src/js/profile.js',
   './src/js/reader.js',
   './src/js/readingPractice.js',

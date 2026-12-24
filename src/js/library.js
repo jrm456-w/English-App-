@@ -1,13 +1,12 @@
-/* Curated & Custom Reading Library with type/level filtering, search, challenge tags, and custom text deletion. */
-import { el, clear, toast, escapeHtml } from './ui.js';
+/* Curated Reading Library with type/level filtering, search, and challenge tags. */
+import { el, clear, escapeHtml } from './ui.js';
 import { t } from './i18n.js';
-import { getState, update } from './store.js';
+import { getState } from './store.js';
 import { getAllReadings } from './data.js';
 import { LEVELS, computeLevelStatus } from './progression.js';
 import { navigate } from './router.js';
 
-function typeLabel(type, source) {
-  if (source === 'custom') return t('library.typeCustom');
+function typeLabel(type) {
   if (type === 'long_story') return t('library.typeLong');
   if (type === 'article') return t('library.typeArticle');
   return t('library.typeShort');
@@ -35,7 +34,6 @@ export async function renderLibrary(_params, view) {
           <h1 class="topbar__title">📚 ${escapeHtml(t('library.title'))}</h1>
           <div class="topbar__sub">${escapeHtml(t('library.subtitle'))}</div>
         </div>
-        <button type="button" class="btn btn--small" id="library-import-btn">${escapeHtml(t('library.importBtn'))}</button>
       </div>
 
       <div class="studio-card" style="padding:16px">
@@ -49,14 +47,11 @@ export async function renderLibrary(_params, view) {
     </div>
   `);
 
-  root.querySelector('#library-import-btn').onclick = () => navigate('/import');
-
   const typeDefs = [
     { key: 'all', label: t('library.typeAll') },
     { key: 'short_story', label: t('library.typeShort') },
     { key: 'long_story', label: t('library.typeLong') },
-    { key: 'article', label: t('library.typeArticle') },
-    { key: 'custom', label: t('library.typeCustom') }
+    { key: 'article', label: t('library.typeArticle') }
   ];
 
   const levelDefs = ['all', ...LEVELS];
@@ -105,8 +100,7 @@ export async function renderLibrary(_params, view) {
     const q = searchQuery.trim().toLowerCase();
 
     const filtered = allReadings.filter((r) => {
-      if (activeType === 'custom' && r.source !== 'custom') return false;
-      if (activeType !== 'all' && activeType !== 'custom' && r.type !== activeType) return false;
+      if (activeType !== 'all' && r.type !== activeType) return false;
       if (activeLevel !== 'all' && r.level !== activeLevel) return false;
       if (q) {
         const hay = `${r.title || ''} ${r.title_es || ''} ${r.topic || ''} ${r.summary_es || ''}`.toLowerCase();
@@ -131,7 +125,7 @@ export async function renderLibrary(_params, view) {
       const isRec = r.level === status.recommendedLevel && !isDone;
 
       const card = el(`
-        <div class="card card--tap" data-testid="library-card" data-id="${escapeHtml(r.id)}" data-type="${escapeHtml(r.type)}" data-level="${escapeHtml(r.level)}" data-source="${escapeHtml(r.source || 'curated')}" tabindex="0" role="button" style="margin-bottom:0">
+        <div class="card card--tap" data-testid="library-card" data-id="${escapeHtml(r.id)}" data-type="${escapeHtml(r.type)}" data-level="${escapeHtml(r.level)}" data-source="curated" tabindex="0" role="button" style="margin-bottom:0">
           <div class="row" style="justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:nowrap">
             <div class="row" style="gap:12px;align-items:flex-start;flex-wrap:nowrap;flex:1;min-width:0">
               <div style="font-size:1.85rem;line-height:1;flex-shrink:0">${escapeHtml(r.emoji || '📖')}</div>
@@ -148,14 +142,13 @@ export async function renderLibrary(_params, view) {
 
           <div class="row" style="justify-content:space-between;align-items:center;margin-top:12px;gap:8px">
             <div class="row" style="gap:6px">
-              <span class="badge">${escapeHtml(typeLabel(r.type, r.source))}</span>
+              <span class="badge">${escapeHtml(typeLabel(r.type))}</span>
               <span class="badge">⏱ ${r.minutes || 2} ${escapeHtml(t('common.minutes'))}</span>
               ${isDone ? `<span class="badge" style="color:var(--c-success);background:rgba(22,163,74,0.12);border-color:transparent">✓ ${escapeHtml(t('library.completedTag'))}</span>` : ''}
               ${isInProg ? `<span class="badge" style="color:var(--c-primary);background:var(--c-primary-soft);border-color:transparent">▶ ${escapeHtml(t('library.inProgressTag'))}</span>` : ''}
               ${isRec ? `<span class="badge" style="color:var(--c-primary);background:var(--c-primary-soft);border-color:transparent">★ ${escapeHtml(t('library.recommendedTag'))}</span>` : ''}
               ${isChallenge ? `<span class="badge" style="color:var(--c-accent);background:var(--c-accent-soft);border-color:transparent">⚡ ${escapeHtml(t('library.challengeTag'))}</span>` : ''}
             </div>
-            ${r.source === 'custom' ? `<button type="button" class="btn btn--ghost btn--small lib-del-btn" aria-label="${escapeHtml(t('library.deleteCustom'))}">${escapeHtml(t('common.delete'))}</button>` : ''}
           </div>
         </div>
       `);
@@ -168,20 +161,6 @@ export async function renderLibrary(_params, view) {
           openReading();
         }
       };
-
-      const delBtn = card.querySelector('.lib-del-btn');
-      if (delBtn) {
-        delBtn.onclick = async (e) => {
-          e.stopPropagation();
-          if (!confirm(t('library.deleteConfirm'))) return;
-          update((st) => {
-            st.customTexts = (st.customTexts || []).filter((c) => c.id !== r.id);
-          });
-          allReadings = await getAllReadings();
-          toast(t('common.delete'));
-          renderCards();
-        };
-      }
 
       listWrap.appendChild(card);
     });

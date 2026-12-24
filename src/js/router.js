@@ -35,7 +35,8 @@ export function goBack(fallback = '/home') {
 }
 
 function match(hashPath) {
-  const segs = hashPath.split('/').filter(Boolean);
+  const cleanPath = String(hashPath || '').split('?')[0];
+  const segs = cleanPath.split('/').filter(Boolean);
   for (const r of routes) {
     if (r.parts.length !== segs.length) continue;
     const params = {};
@@ -73,7 +74,8 @@ export function handle() {
 }
 
 function updateActiveNav(hashPath) {
-  const top = hashPath.split('/').filter(Boolean)[0] || 'home';
+  const cleanPath = String(hashPath || '').split('?')[0];
+  const top = cleanPath.split('/').filter(Boolean)[0] || 'home';
   const tabMap = {
     home: 'home',
     quiz: 'home',

@@ -75,6 +75,7 @@ export async function renderReader(params, view) {
   );
   let activeMode = 'read'; // 'read' | 'practice' | 'quiz'
   let isPlaying = false;
+  let loopSentence = false;
   let playbackToken = 0;
   let cancelSpeakCb = null;
   let showTypoPanel = false;
@@ -231,6 +232,7 @@ export async function renderReader(params, view) {
         <button type="button" class="btn btn--small" id="reader-play">${t('reader.play')}</button>
         <button type="button" class="btn btn--ghost btn--small" id="reader-prev" aria-label="${escapeHtml(t('common.prev'))}">⏮</button>
         <button type="button" class="btn btn--ghost btn--small" id="reader-next" aria-label="${escapeHtml(t('common.next'))}">⏭</button>
+        <button type="button" class="btn btn--ghost btn--small btn--loop" id="reader-loop" aria-pressed="false" title="${escapeHtml(t('reader.loop'))}" aria-label="${escapeHtml(t('reader.loop'))}">🔁</button>
         <button type="button" class="btn btn--ghost btn--small" id="reader-stop" aria-label="${escapeHtml(t('reader.stop'))}">⏹️</button>
       </div>
       <div class="reader-audio-bar__meta">
@@ -295,6 +297,21 @@ export async function renderReader(params, view) {
 
   inspectorRail.appendChild(inspectorEmptyHint);
   inspectorRail.appendChild(inspectorEl);
+
+  // Pre-Reading Vocabulary Warm-Up (collapsible)
+  let warmupEl = null;
+  if (Array.isArray(reading.glossary) && reading.glossary.length > 0) {
+    warmupEl = el(`
+      <details class="studio-card reader-warmup">
+        <summary class="reader-warmup__summary">
+          <span>🗝️ ${escapeHtml(t('reader.warmupTitle'))}</span>
+          <span class="badge">${Math.min(8, reading.glossary.length)}</span>
+        </summary>
+        <div class="warmup-grid" id="warmup-grid"></div>
+      </details>`);
+    mainCol.appendChild(warmupEl);
+  }
+
   mainCol.appendChild(proseEl);
   layout.appendChild(mainCol);
   layout.appendChild(inspectorRail);
@@ -376,7 +393,9 @@ export async function renderReader(params, view) {
       sObj.en,
       () => {
         if (myToken !== playbackToken || !isPlaying || !shell.isConnected) return;
-        if (bounded + 1 < sentences.length) {
+        if (loopSentence) {
+          playFrom(bounded);
+        } else if (bounded + 1 < sentences.length) {
           playFrom(bounded + 1);
         } else {
           isPlaying = false;
@@ -414,6 +433,14 @@ export async function renderReader(params, view) {
     activeSentenceIdx += 1;
     updateAudioControls();
     if (isPlaying) playFrom(activeSentenceIdx);
+  };
+
+  const loopBtn = audioBar.querySelector('#reader-loop');
+  loopBtn.onclick = () => {
+    loopSentence = !loopSentence;
+    loopBtn.classList.toggle('is-active', loopSentence);
+    loopBtn.setAttribute('aria-pressed', String(loopSentence));
+    toast(loopSentence ? `🔁 ${t('reader.loop')}` : t('reader.stop'));
   };
 
   audioBar.querySelector('#reader-stop').onclick = () => {
@@ -557,11 +584,15 @@ export async function renderReader(params, view) {
       saveWordToVocab(selectedEntry || { word }, {
         id: reading.id,
         title: displayTitle,
-        level: reading.level
+        level: reading.level,
+        contextEn: selectedSentenceObj?.en || '',
+        contextEs: selectedSentenceObj?.es || ''
       });
       toast(`${t('inspector.saved')}: ${word}`);
     }
     refreshInspectorSaveUI(word);
+    refreshWordHighlights();
+    renderWarmup();
   };
 
   inspectorEl.querySelector('#wi-mastery-select').onchange = (e) => {
@@ -571,12 +602,76 @@ export async function renderReader(params, view) {
       saveWordToVocab(selectedEntry || { word }, {
         id: reading.id,
         title: displayTitle,
-        level: reading.level
+        level: reading.level,
+        contextEn: selectedSentenceObj?.en || '',
+        contextEs: selectedSentenceObj?.es || ''
       });
     }
     setWordMastery(word, e.target.value);
     refreshInspectorSaveUI(word);
+    refreshWordHighlights();
+    renderWarmup();
   };
+
+  function refreshWordHighlights() {
+    const saved = getState().savedVocab || {};
+    proseEl.querySelectorAll('.r-word').forEach((btn) => {
+      btn.classList.remove('r-word--new', 'r-word--learning', 'r-word--mastered');
+      const key = btn.dataset.word;
+      const entry = key ? saved[key] : null;
+      if (entry) {
+        const m = entry.mastery || 'new';
+        btn.classList.add(`r-word--${m}`);
+      }
+    });
+  }
+
+  function renderWarmup() {
+    if (!warmupEl) return;
+    const grid = warmupEl.querySelector('#warmup-grid');
+    if (!grid) return;
+    clear(grid);
+    const saved = getState().savedVocab || {};
+    reading.glossary.slice(0, 8).forEach((g) => {
+      const { clean } = normalizeWordToken(g.en);
+      const isSaved = !!(clean && saved[clean]);
+      const item = el(`
+        <div class="warmup-item">
+          <div style="flex:1;min-width:0">
+            <div class="row" style="gap:6px;align-items:baseline">
+              <strong>${escapeHtml(g.en)}</strong>
+              ${g.ipa ? `<span class="muted" style="font-size:0.78rem">${escapeHtml(g.ipa)}</span>` : ''}
+            </div>
+            ${g.es ? `<div class="muted" style="font-size:0.84rem">${escapeHtml(g.es)}</div>` : ''}
+          </div>
+          <div class="row" style="gap:6px;flex-shrink:0">
+            <button type="button" class="btn btn--ghost btn--small" data-act="say" aria-label="${escapeHtml(t('common.listen'))}">🔊</button>
+            <button type="button" class="btn btn--small ${isSaved ? 'btn--ghost' : ''}" data-act="save">${isSaved ? '✓' : '+'}</button>
+          </div>
+        </div>`);
+      item.querySelector('[data-act="say"]').onclick = () => playWordAudio({ word: clean || g.en });
+      item.querySelector('[data-act="save"]').onclick = () => {
+        if (!clean) return;
+        if (getState().savedVocab?.[clean]) {
+          removeWordFromVocab(clean);
+        } else {
+          const hitSent = sentences.find((s) => s.en && s.en.toLowerCase().includes(clean));
+          saveWordToVocab({ word: clean, ipa: g.ipa || '', es: g.es || '' }, {
+            id: reading.id,
+            title: displayTitle,
+            level: reading.level,
+            contextEn: hitSent?.en || '',
+            contextEs: hitSent?.es || ''
+          });
+          toast(`${t('inspector.saved')}: ${clean}`);
+        }
+        refreshWordHighlights();
+        renderWarmup();
+        if (selectedEntry?.word === clean) refreshInspectorSaveUI(clean);
+      };
+      grid.appendChild(item);
+    });
+  }
 
   function renderProseSentences() {
     clear(proseEl);
@@ -626,6 +721,8 @@ export async function renderReader(params, view) {
     }
 
     highlightActiveSentence(false);
+    refreshWordHighlights();
+    renderWarmup();
   }
 
   function refreshCompletionButton() {

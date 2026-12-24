@@ -417,6 +417,8 @@ export function saveWordToVocab(entry, readingMeta = {}) {
       level: entry?.level || readingMeta?.level || prev?.level || st.level || 'A1',
       sourceId: readingMeta?.id || prev?.sourceId || '',
       sourceTitle: readingMeta?.title || readingMeta?.title_es || prev?.sourceTitle || '',
+      contextEn: readingMeta?.contextEn || entry?.exampleEn || prev?.contextEn || '',
+      contextEs: readingMeta?.contextEs || prev?.contextEs || '',
       box: prev?.box || 1,
       mastery: prev?.mastery || 'new',
       due: prev?.due || localDate(),
@@ -475,4 +477,43 @@ export function setWordMastery(cleanWord, mastery) {
     }
   }
   return updated;
+}
+
+/* Leitner Spaced Repetition (SRS) review grading. */
+export function reviewWordSrs(cleanWord, remembered) {
+  const { clean } = normalizeWordToken(cleanWord);
+  if (!clean) return null;
+  const BOX_DAYS = { 1: 1, 2: 2, 3: 4, 4: 8, 5: 16 };
+  let updated = null;
+  let nextDays = 1;
+
+  update((st) => {
+    st.savedVocab = st.savedVocab || {};
+    const prev = st.savedVocab[clean];
+    if (!prev) return;
+    const prevBox = Math.min(5, Math.max(1, Number(prev.box) || 1));
+    const nextBox = remembered ? Math.min(5, prevBox + 1) : 1;
+    const mastery = nextBox >= 4 ? 'mastered' : nextBox >= 2 ? 'learning' : 'new';
+    nextDays = BOX_DAYS[nextBox] || 1;
+    const d = new Date();
+    d.setDate(d.getDate() + nextDays);
+    updated = {
+      ...prev,
+      box: nextBox,
+      mastery,
+      due: localDate(d),
+      lastReviewedAt: Date.now()
+    };
+    st.savedVocab[clean] = updated;
+  });
+
+  if (updated) {
+    const cachedLib = getCachedLibrary();
+    if (cachedLib.length > 0) {
+      evaluateProgression(cachedLib);
+    } else {
+      loadLibrary().then((lib) => evaluateProgression(lib)).catch(() => {});
+    }
+  }
+  return updated ? { item: updated, days: nextDays } : null;
 }

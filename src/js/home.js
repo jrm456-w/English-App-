@@ -152,8 +152,9 @@ export async function renderHome(_params, view) {
       ` : ''}
 
       <div class="grid grid--2" style="margin-bottom:16px">
-        <button type="button" class="btn btn--ghost" id="home-import-btn" style="justify-content:flex-start;padding:14px 16px">
-          📝 ${escapeHtml(t('home.importText'))}
+        <button type="button" class="btn btn--ghost" id="home-review-btn" style="justify-content:space-between;padding:14px 16px">
+          <span>🎧 ${escapeHtml(t('home.reviewVocab'))}</span>
+          ${dueCount > 0 ? `<span class="badge pill">${dueCount}</span>` : ''}
         </button>
         <button type="button" class="btn btn--ghost" id="home-placement-btn" style="justify-content:flex-start;padding:14px 16px">
           🎯 ${escapeHtml(t('home.retakePlacement'))}
@@ -214,7 +215,7 @@ export async function renderHome(_params, view) {
     };
   }
 
-  root.querySelector('#home-import-btn').onclick = () => navigate('/import');
+  root.querySelector('#home-review-btn').onclick = () => navigate(savedEntries.length > 0 ? '/vocab?review=1' : '/vocab');
   root.querySelector('#home-placement-btn').onclick = () => navigate('/quiz');
   root.querySelector('#home-stat-library').onclick = () => navigate('/library');
   root.querySelector('#home-stat-vocab').onclick = () => navigate('/vocab');

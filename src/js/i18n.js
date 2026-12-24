@@ -90,6 +90,7 @@ const DICT = {
     'home.recommendedReading': 'Lectura recomendada para hoy',
     'home.openReader': 'Leer y escuchar',
     'home.importText': 'Importar o pegar texto',
+    'home.reviewVocab': 'Repasar vocabulario',
     'home.browseLibrary': 'Explorar biblioteca',
     'home.retakePlacement': 'Validar / cambiar nivel',
     'home.vocabDue': 'Palabras por repasar',
@@ -152,6 +153,8 @@ const DICT = {
     'reader.showTranslations': 'Mostrar traducción en español',
     'reader.tapHint': 'Toca cualquier palabra del texto para ver su significado, pronunciación y guardarla.',
     'reader.glossaryTitle': 'Vocabulario clave de la lectura',
+    'reader.warmupTitle': 'Palabras clave antes de leer',
+    'reader.loop': 'Repetir oración',
 
     // Word Inspector
     'inspector.title': 'Palabra seleccionada',
@@ -211,6 +214,9 @@ const DICT = {
     'vocab.reviewDone': '¡Repaso de vocabulario completado!',
     'vocab.know': 'La domino',
     'vocab.stillLearning': 'Seguir practicando',
+    'vocab.listenSentence': 'Escuchar frase',
+    'vocab.nextReviewDays': 'Próximo repaso en',
+    'vocab.days': 'días',
 
     // Profile (#/profile)
     'profile.title': 'Perfil y progreso',
@@ -315,6 +321,7 @@ const DICT = {
     'home.recommendedReading': "Today's recommended reading",
     'home.openReader': 'Read & listen',
     'home.importText': 'Import or paste text',
+    'home.reviewVocab': 'Review vocabulary',
     'home.browseLibrary': 'Browse library',
     'home.retakePlacement': 'Check / change level',
     'home.vocabDue': 'Words to review',
@@ -377,6 +384,8 @@ const DICT = {
     'reader.showTranslations': 'Show Spanish translations',
     'reader.tapHint': 'Tap any word in the text to look up its meaning, pronunciation, and save it.',
     'reader.glossaryTitle': 'Key vocabulary in this reading',
+    'reader.warmupTitle': 'Key words before reading',
+    'reader.loop': 'Loop sentence',
 
     // Word Inspector
     'inspector.title': 'Selected word',
@@ -436,6 +445,9 @@ const DICT = {
     'vocab.reviewDone': 'Vocabulary review complete!',
     'vocab.know': 'Mastered',
     'vocab.stillLearning': 'Keep practicing',
+    'vocab.listenSentence': 'Listen sentence',
+    'vocab.nextReviewDays': 'Next review in',
+    'vocab.days': 'days',
 
     // Profile (#/profile)
     'profile.title': 'Profile & progress',

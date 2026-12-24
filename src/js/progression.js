@@ -31,9 +31,6 @@ function buildReadingLevelMap(state, library) {
       if (r && r.id) map.set(r.id, r.level || 'A1');
     }
   }
-  for (const r of state?.customTexts || []) {
-    if (r && r.id && !map.has(r.id)) map.set(r.id, r.level || 'A1');
-  }
   return map;
 }
 

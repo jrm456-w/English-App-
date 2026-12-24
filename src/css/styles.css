@@ -669,3 +669,49 @@ a { color: inherit; text-decoration: none; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ============================================================
+   Active Reading Upgrades: Word Highlights, Warm-Up, Loop & Context SRS
+   ============================================================ */
+.r-word--new {
+  background: rgba(245, 158, 11, 0.14);
+  border-bottom: 2px solid var(--c-warning);
+  border-radius: 4px;
+}
+.r-word--learning {
+  background: var(--c-indigo-soft);
+  border-bottom: 2px solid var(--c-indigo);
+  border-radius: 4px;
+}
+.r-word--mastered {
+  background: rgba(15, 157, 88, 0.10);
+  border-radius: 4px;
+}
+
+.reader-warmup { padding: 14px 16px; margin-bottom: var(--sp-3); }
+.reader-warmup__summary {
+  display: flex; align-items: center; justify-content: space-between;
+  font-weight: 800; font-size: var(--fs-sm); cursor: pointer; list-style: none;
+}
+.reader-warmup__summary::-webkit-details-marker { display: none; }
+.warmup-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px; margin-top: 12px;
+}
+.warmup-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 10px 12px; border-radius: var(--radius-sm);
+  background: var(--c-surface-2); border: 1px solid var(--c-border);
+}
+
+.btn--loop.is-active {
+  background: var(--c-primary-soft); color: var(--c-primary);
+  border-color: var(--c-primary);
+}
+
+.vocab-context {
+  margin-top: 6px; padding: 6px 10px;
+  border-left: 3px solid var(--c-primary);
+  background: var(--c-surface-2); border-radius: 0 8px 8px 0;
+  font-style: italic; font-size: 0.85rem; color: var(--c-text-muted);
+}

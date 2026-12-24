@@ -1,6 +1,4 @@
-/* Loads and caches curated readings, custom texts, placement test, and offline lexicon. */
-import { getState } from './store.js';
-
+/* Loads and caches curated readings, placement test, and offline lexicon. */
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const cache = {};
 let cachedLibrary = null;
@@ -46,16 +44,7 @@ export async function loadLibrary() {
 }
 
 export async function getAllReadings() {
-  const curated = await loadLibrary();
-  const customRaw = getState().customTexts || [];
-  const custom = customRaw.map((item) => normalizeReading({
-    ...item,
-    emoji: item.emoji || '📝',
-    title_es: item.title_es || item.title,
-    summary_es: item.summary_es || '',
-    topic: item.topic || 'Texto propio'
-  }, 'custom'));
-  return [...custom, ...curated];
+  return loadLibrary();
 }
 
 export async function getReading(id) {

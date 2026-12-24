@@ -1,6 +1,6 @@
 /* Vocabulary Hub: Saved Words from readings, mastery cycling, inline listening+recall review,
    and Dictionary lookup (offline lexicon + online enrichment). */
-import { el, clear, toast, escapeHtml, shuffle } from './ui.js';
+import { el, clear, toast, escapeHtml, shuffle, localDate } from './ui.js';
 import { t } from './i18n.js';
 import { getState } from './store.js';
 import { loadLexicon, loadLibrary } from './data.js';
@@ -9,10 +9,11 @@ import {
   playWordAudio,
   saveWordToVocab,
   removeWordFromVocab,
-  setWordMastery
+  setWordMastery,
+  reviewWordSrs
 } from './dictionaryService.js';
 import { addXp, touchStreak } from './gamification.js';
-import { cancelAllAudio } from './speech.js';
+import { speak, cancelAllAudio } from './speech.js';
 
 function masteryLabel(m) {
   if (m === 'mastered') return t('inspector.masteryMastered');
@@ -36,7 +37,7 @@ export async function renderVocab(params, view) {
   let savedQuery = '';
   let dictQuery = '';
   let dictResult = null;
-  let inReview = false;
+  let inReview = !!(params?.review || location.hash.includes('review=1'));
 
   const [lexicon] = await Promise.all([
     loadLexicon().catch(() => []),
@@ -180,6 +181,7 @@ export async function renderVocab(params, view) {
                   ${item.es ? `<span>${escapeHtml(item.es)}</span>` : `<span class="muted">—</span>`}
                 </div>
                 ${item.defEn ? `<div class="muted" style="font-size:0.85rem;margin-top:4px">${escapeHtml(item.defEn)}</div>` : ''}
+                ${item.contextEn ? `<div class="vocab-context">“${escapeHtml(item.contextEn)}”</div>` : ''}
                 ${item.sourceId ? `<div style="margin-top:6px"><a href="#/read/${encodeURIComponent(item.sourceId)}" class="vocab-source-link">${escapeHtml(t('vocab.fromReading'))} ${escapeHtml(item.sourceTitle || item.sourceId)}</a></div>` : ''}
               </div>
               <div class="row" style="gap:6px;flex-shrink:0;align-items:center">
@@ -221,10 +223,12 @@ export async function renderVocab(params, view) {
 
   function renderReviewSession(body) {
     const allSaved = Object.values(getState().savedVocab || {});
-    const prioritized = [
-      ...shuffle(allSaved.filter((w) => (w.mastery || 'new') !== 'mastered')),
-      ...shuffle(allSaved.filter((w) => w.mastery === 'mastered'))
-    ].slice(0, 10);
+    const today = localDate();
+    const dueNow = shuffle(allSaved.filter((w) => !w.due || w.due <= today));
+    const dueSet = new Set(dueNow.map((w) => w.word));
+    const notMastered = shuffle(allSaved.filter((w) => !dueSet.has(w.word) && (w.mastery || 'new') !== 'mastered'));
+    const rest = shuffle(allSaved.filter((w) => !dueSet.has(w.word) && w.mastery === 'mastered'));
+    const prioritized = [...dueNow, ...notMastered, ...rest].slice(0, 10);
 
     if (prioritized.length === 0) {
       inReview = false;
@@ -255,31 +259,38 @@ export async function renderVocab(params, view) {
       }
 
       const item = prioritized[idx];
+      const boxLabel = `SRS ${item.box || 1}/5`;
       const card = el(`
         <div class="card">
           <div class="row" style="justify-content:space-between;margin-bottom:12px">
-            <span class="badge">${idx + 1} / ${prioritized.length}</span>
+            <div class="row" style="gap:6px">
+              <span class="badge">${idx + 1} / ${prioritized.length}</span>
+              <span class="badge pill">${escapeHtml(boxLabel)}</span>
+            </div>
             <button type="button" class="btn btn--ghost btn--small" id="review-exit">${t('common.close')}</button>
           </div>
           <div class="flashcard ${revealed ? 'is-flipped' : ''}" id="vocab-flashcard">
             <div class="flashcard__inner">
               <div class="flashcard__face">
-                <div>
+                <div style="max-width:100%">
                   <div style="font-size:1.75rem">${escapeHtml(item.word)}</div>
                   ${item.ipa ? `<div class="muted" style="font-size:0.95rem;margin-top:6px">${escapeHtml(item.ipa)}</div>` : ''}
+                  ${item.contextEn ? `<div class="vocab-context" style="font-size:0.92rem;font-weight:500;margin-top:12px">“${escapeHtml(item.contextEn)}”</div>` : ''}
                 </div>
               </div>
               <div class="flashcard__face flashcard__face--back">
-                <div>
+                <div style="max-width:100%">
                   <div>${escapeHtml(item.es || item.defEn || item.word)}</div>
-                  ${item.defEn && item.es ? `<div style="font-size:0.88rem;opacity:0.9;margin-top:8px;font-weight:500">${escapeHtml(item.defEn)}</div>` : ''}
+                  ${item.defEn && item.es ? `<div style="font-size:0.88rem;opacity:0.92;margin-top:8px;font-weight:500">${escapeHtml(item.defEn)}</div>` : ''}
+                  ${item.contextEs ? `<div style="font-size:0.86rem;opacity:0.9;margin-top:10px;font-style:italic;font-weight:500">“${escapeHtml(item.contextEs)}”</div>` : ''}
                 </div>
               </div>
             </div>
           </div>
-          <div class="row" style="justify-content:center;gap:10px;margin-top:12px">
-            <button type="button" class="btn btn--ghost" id="review-play">${t('common.listen')}</button>
-            <button type="button" class="btn btn--ghost" id="review-slow">${t('common.slow')}</button>
+          <div class="row" style="justify-content:center;gap:8px;margin-top:12px">
+            <button type="button" class="btn btn--ghost btn--small" id="review-play">🔊 ${t('common.listen')}</button>
+            <button type="button" class="btn btn--ghost btn--small" id="review-slow">🐢 ${t('common.slow')}</button>
+            ${item.contextEn ? `<button type="button" class="btn btn--ghost btn--small" id="review-ctx-play">💬 ${t('vocab.listenSentence')}</button>` : ''}
           </div>
           <div class="row" style="justify-content:center;gap:10px;margin-top:14px">
             <button type="button" class="btn btn--ghost" id="review-learning">${t('vocab.stillLearning')}</button>
@@ -298,16 +309,20 @@ export async function renderVocab(params, view) {
       };
       card.querySelector('#review-play').onclick = () => playWordAudio(item);
       card.querySelector('#review-slow').onclick = () => playWordAudio(item, { slow: true });
+      const ctxBtn = card.querySelector('#review-ctx-play');
+      if (ctxBtn) ctxBtn.onclick = () => speak(item.contextEn);
 
       card.querySelector('#review-learning').onclick = () => {
-        setWordMastery(item.word, 'learning');
+        reviewWordSrs(item.word, false);
+        toast(`🔁 ${t('vocab.nextReviewDays')} 1 ${t('vocab.days')}`);
         addXp(1);
         idx += 1;
         revealed = false;
         drawCard();
       };
       card.querySelector('#review-know').onclick = () => {
-        setWordMastery(item.word, 'mastered');
+        const res = reviewWordSrs(item.word, true);
+        if (res) toast(`✓ ${t('vocab.nextReviewDays')} ${res.days} ${t('vocab.days')}`);
         masteredCount += 1;
         addXp(3);
         idx += 1;
